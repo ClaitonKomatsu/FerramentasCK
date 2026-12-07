@@ -109,6 +109,7 @@
             display: flex;
             gap: 8px;
             width: 100%;
+            align-items: stretch;
         }
 
         .audio-btn {
@@ -121,7 +122,7 @@
             color: white;
             font-weight: bold;
             font-size: 0.95rem;
-            padding: 10px 15px;
+            padding: 10px 12px;
             border: none;
             border-radius: 8px;
             cursor: pointer;
@@ -137,6 +138,21 @@
             transform: scale(0.98);
         }
 
+        .speed-select {
+            padding: 10px 10px;
+            font-size: 0.92rem;
+            font-weight: 700;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            background-color: #ffffff;
+            color: var(--text-color);
+            outline: none;
+            cursor: pointer;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            min-width: 82px;
+            text-align: center;
+        }
+
         .stop-audio-btn {
             display: none;
             align-items: center;
@@ -146,7 +162,7 @@
             color: white;
             font-weight: bold;
             font-size: 0.95rem;
-            padding: 10px 16px;
+            padding: 10px 14px;
             border: none;
             border-radius: 8px;
             cursor: pointer;
@@ -423,6 +439,14 @@
                     </svg>
                     <span id="audioBtnLabel">Ouvir Conteúdo</span>
                 </button>
+                <select id="audioSpeedSelect" class="speed-select" title="Velocidade da leitura" aria-label="Velocidade da leitura">
+                    <option value="0.75">0.75x</option>
+                    <option value="1" selected>1.0x</option>
+                    <option value="1.25">1.25x</option>
+                    <option value="1.5">1.5x</option>
+                    <option value="1.75">1.75x</option>
+                    <option value="2">2.0x</option>
+                </select>
                 <button id="audioStopBtn" class="stop-audio-btn" type="button" title="Parar leitura">
                     <svg class="btn-icon" viewBox="0 0 24 24">
                         <path d="M6 6h12v12H6z"/>
@@ -443,190 +467,6 @@
 
     <script>
         const appData = [
-            {
-                date: "2026-11-28",
-                displayDate: "28 de Novembro de 2026",
-                textoBiblicoRef: "Romanos 8:32",
-                textoBiblico: "Ele nem mesmo poupou o seu próprio Filho.",
-                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/45/8#v=45008032",
-                termoPesquisaSugerido: "Amor de Jeová Resgate",
-                examine: "Não devemos achar que Jeová não tem sentimentos só porque ele é o Todo-Poderoso! Ele nos criou com a capacidade de sentir emoções. E já que a Bíblia diz que fomos criados à imagem dele, isso quer dizer que ele também tem sentimentos. A Bíblia fala de ocasiões em que Jeová se sentiu “magoado” e ‘triste’. (Sal. 78:40, 41) Ele deve ter sofrido muito ao ver seu Filho ser torturado e sofrer uma morte lenta e dolorosa! O resgate nos ensina que ninguém nos ama mais do que Jeová — nem mesmo nosso melhor amigo ou alguém da nossa família. (Rom. 8:32, 38, 39) O amor de Jeová por nós é maior que o amor que temos por nós mesmos. Pense no seguinte: Você quer viver para sempre? Jeová quer isso ainda mais. Você quer que seus pecados sejam perdoados? Jeová quer mais ainda. Ele só pede que mostremos gratidão pelo resgate, tenhamos fé e que sejamos obedientes. O resgate realmente é um presente maravilhoso que mostra o quanto Jeová nos ama. — Ecl. 3:11.",
-                examineFonte: "w25.01 22 §§ 8-9",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w25.01+22",
-                resumo: "O sacrifício de Jesus revela a profundidade dos sentimentos de Jeová e comprova que ninguém nos ama mais do que nosso Pai celestial, que deseja intensamente nosso perdão e vida eterna.",
-                comentario: "A entrega do Filho unigênito custou imensa dor emocional ao próprio Criador, demonstrando que o amor divino supera qualquer vínculo humano e garante todas as bênçãos aos que exercem fé no resgate.",
-                curiosidade: "A expressão 'não poupou o seu próprio Filho' em Romanos 8:32 evoca o relato de Abraão e Isaque em Gênesis 22:16, mostrando que Jeová cumpriu de forma plena aquilo que havia pedido simbolicamente a Abraão.",
-                bomExemplo: "Abraão, que confiou plenamente no amor e na justiça de Jeová ao estar disposto a entregar seu amado filho Isaque em obediência à ordem divina.",
-                mauExemplo: "Os israelitas rebeldes no deserto que, mesmo diante de provas constantes de amor, magoavam o coração de Jeová com sua falta de fé e ingratidão.",
-                sobreJeova: "Jeová é um Deus profundamente afetuoso e sensível; o Seu amor por nós é maior do que o amor que temos por nós mesmos.",
-                paraMeditacao: "Reconheço o quanto o resgate custou emocionalmente para Jeová? Como posso demonstrar diariamente minha gratidão e obediência a esse amor tão grande?",
-                aplicacaoPessoal: "Meditar em oração sobre o sacrifício de Jeová e Jesus, permitindo que essa certeza dissipe sentimentos de insegurança ou baixa autoestima.",
-                aplicacaoMinisterio: "Ajudar os moradores no campo a compreender que Deus não é distante ou insensível, mas um Pai amoroso que pagou o maior preço possível para nos salvar.",
-                fraseImpacto: "Ninguém no universo nos ama mais do que Jeová, que entregou seu Filho amado para nos dar vida eterna!",
-                videoTitle: "O Resgate — Uma Indescritível Dádiva",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb-136_5_VIDEO"
-            },
-            {
-                date: "2026-11-29",
-                displayDate: "29 de Novembro de 2026",
-                textoBiblicoRef: "Efésios 5:10",
-                textoBiblico: "Certifiquem-se sempre do que agrada ao Senhor.",
-                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/49/5#v=49005010",
-                termoPesquisaSugerido: "Andar pela fé não pela vista",
-                examine: "Todos nós tomamos algumas decisões baseadas no que vemos, ouvimos e sentimos. Mas nem sempre dá para confiar nessas coisas. Se andarmos apenas pela vista, uma hora ou outra vamos acabar tomando uma decisão que Jeová não aprova. (Ecl. 11:9; Mat. 24:37-39) Mas se andarmos pela fé, vamos tomar decisões que ‘agradam ao Senhor’. Além disso, seguir os conselhos de Deus vai nos dar paz interior e verdadeira felicidade. (Sal. 16:8, 9; Isa. 48:17, 18) E se continuarmos andando pela fé, vamos poder viver para sempre. (2 Cor. 4:18) Como podemos saber se estamos andando pela fé ou pela vista? Basicamente, precisamos nos perguntar: O que eu levo em conta ao tomar uma decisão? Será que penso apenas nas coisas que consigo ver? Ou será que tomo decisões levando em conta os conselhos de Jeová?",
-                examineFonte: "w25.03 20-21 §§ 3-4",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w25.03+20",
-                resumo: "Tomar decisões guiadas pelos princípios da Bíblia e pela fé, em vez das aparências imediatas, resulta em paz interior, aprovação divina e vida eterna.",
-                comentario: "Nossos sentidos físicos são limitados e podem nos enganar diante de atrativos passageiros; andar pela fé significa avaliar cada escolha à luz da sabedoria eterna de Jeová.",
-                curiosidade: "Na carta aos Efésios, a expressão grega traduzida como 'certifiquem-se' (dokimázontes) era usada para descrever o teste cuidadoso de metais preciosos ou moedas para comprovar sua autenticidade e pureza.",
-                bomExemplo: "Moisés, que recusou os tesouros visíveis do Egito por enxergar com os olhos da fé Aquele que é invisível e a recompensa futura.",
-                mauExemplo: "Ló, que ao escolher onde morar deixou-se guiar apenas pelo que seus olhos viam na campina bem regada próxima à perversa cidade de Sodoma.",
-                sobreJeova: "Jeová conhece o futuro e sabe exatamente o que promove nossa felicidade duradoura; Seus conselhos são seguros e nunca falham.",
-                paraMeditacao: "Ao enfrentar escolhas sobre trabalho, lazer ou amizades, consulto primeiro os princípios de Jeová ou me deixo levar apenas pelas aparências e vantagens imediatas?",
-                aplicacaoPessoal: "Antes de tomar qualquer decisão relevante nesta semana, parar para pesquisar princípios da Bíblia relacionados e orar pedindo discernimento a Jeová.",
-                aplicacaoMinisterio: "Incentivar os estudantes da Bíblia a confiar nas orientações práticas de Deus mesmo quando parentes ou amigos pressionam por escolhas imediatistas.",
-                fraseImpacto: "Quem toma decisões guiado pela fé enxerga além das aparências e conquista paz e vida eterna!",
-                videoTitle: "Faça o que agrada a Jeová",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201803_7_VIDEO"
-            },
-            {
-                date: "2026-11-30",
-                displayDate: "30 de Novembro de 2026",
-                textoBiblicoRef: "1 Tessalonicenses 5:13",
-                textoBiblico: "Sejam pacíficos uns com os outros.",
-                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/52/5#v=52005013",
-                termoPesquisaSugerido: "Paz na congregação atrair outros",
-                examine: "Cada um de nós pode fazer algo muito importante para ajudar outros a querer entrar no paraíso espiritual: podemos imitar a Jeová. Ele não força ninguém a fazer parte da sua organização. Em vez disso, Jeová ‘atrai’ as pessoas de maneira bondosa. (João 6:44; Jer. 31:3) É por isso que, depois de aprender sobre as qualidades de Jeová e sua personalidade, é impossível uma pessoa sincera não querer ser amiga dele. Mas como nossas qualidades e nossa boa conduta podem atrair mais pessoas para o paraíso espiritual? Uma maneira é tratando nossos irmãos e irmãs com amor e bondade. Nas primeiras vezes que uma pessoa vem ao Salão do Reino, nós queremos que ela se sinta como aqueles que provavelmente assistiram às reuniões na antiga congregação de Corinto. Eles disseram: “Deus está realmente entre vocês.” (1 Cor. 14:24, 25; Zac. 8:23) Para causar esse efeito nas pessoas, precisamos sempre seguir o conselho encontrado no texto de hoje.",
-                examineFonte: "w24.04 24 §§ 16-17",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.04+24",
-                resumo: "O amor genuíno, a bondade e a paz entre os irmãos tornam a congregação um ambiente acolhedor que comprova a presença de Deus e atrai pessoas sinceras para o paraíso espiritual.",
-                comentario: "Assim como Jeová atrai as pessoas com amor leal sem forçar ninguém, o espírito pacífico e fraternal dentro do Salão do Reino serve como um poderoso testemunho vivo da adoração verdadeira.",
-                curiosidade: "Na antiga congregação de Corinto, os visitantes que entravam nas reuniões cristãs ficavam profundamente tocados pela ordem, clareza e amor fraternal, levando-os a reconhecer espontaneamente a presença de Deus ali.",
-                bomExemplo: "Barnabé, cujo próprio nome significa 'Filho de Consolo', que promoveu a paz e o acolhimento na congregação ao estender a mão a Saulo de Tarso quando outros ainda tinham receio.",
-                mauExemplo: "Diótrefes, que por amor à proeminência rejeitava os irmãos visitantes e perturbava a paz e a hospitalidade da congregação.",
-                sobreJeova: "Jeová é o Deus de paz que jamais obriga alguém a servi-Lo, mas atrai corações sinceros por meio de Suas qualidades sublimes e do amor de Seu povo.",
-                paraMeditacao: "A minha atitude para com os irmãos promove a paz e a união na congregação? Quando visitantes chegam ao Salão do Reino, eles sentem caloroso amor cristão?",
-                aplicacaoPessoal: "Resolver rapidamente qualquer pequeno mal-entendido com irmãos e esforçar-me para acolher com atenção quem visita o Salão do Reino pela primeira vez.",
-                aplicacaoMinisterio: "Convidar calorosamente os estudantes e interessados para assistirem às reuniões congregacionais, destacando o ambiente pacífico e acolhedor que encontrarão.",
-                fraseImpacto: "A paz e o amor entre os irmãos são a prova viva de que Deus realmente está entre nós!",
-                videoTitle: "“Felizes os Pacificadores”",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwbvod26_18_VIDEO"
-            },
-            {
-                date: "2026-12-01",
-                displayDate: "01 de Dezembro de 2026",
-                textoBiblicoRef: "Lucas 24:45",
-                textoBiblico: "Ele abriu a mente deles para que compreendessem o significado das Escrituras.",
-                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/42/24#v=42024045",
-                termoPesquisaSugerido: "Compreender as Escrituras Emaús",
-                examine: "Os discípulos de Jesus acreditavam na Palavra de Deus e se esforçavam muito para obedecer a Jeová. (João 17:6) Mesmo assim, eles ficaram confusos quando Jesus foi morto como se fosse um criminoso. Jesus sabia que os discípulos tinham fé e amavam a Jeová, mas ele percebeu que eles precisavam entender melhor as Escrituras. (Luc. 9:44, 45; João 20:9) Então, ele os ajudou a entender melhor o significado daquilo que tinham lido. Veja como ele fez isso quando apareceu para os dois discípulos que estavam indo para Emaús. Jesus não disse logo de início quem ele era. Em vez disso, ele fez perguntas para os discípulos. Por quê? Talvez porque ele quisesse dar a oportunidade para eles contarem o que estavam sentindo. E foi exatamente isso que aconteceu. Eles disseram que achavam que Jesus se tornaria rei em Israel e livraria os judeus de Roma. (Luc. 24:18-27) Depois, Jesus usou as Escrituras para ajudá-los a entender que muitas profecias já tinham se cumprido. Mais tarde, naquela mesma noite, ele encontrou outros discípulos e também explicou o significado daquelas profecias. — Luc. 24:33-48.",
-                examineFonte: "w24.10 14 §§ 9-10",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.10+14",
-                resumo: "Jesus ajudou seus discípulos a superar a confusão e fortalecer a fé fazendo perguntas bondosas, ouvindo seus sentimentos e explicando com paciência o cumprimento das Escrituras.",
-                comentario: "O método de ensino de Cristo na estrada para Emaús mostra que, para ajudar outros a compreender a verdade da Bíblia, é essencial ouvir com empatia antes de raciocinar com base nas profecias.",
-                curiosidade: "A aldeia de Emaús ficava a cerca de 11 quilômetros (60 estádios) de Jerusalém, uma caminhada de aproximadamente duas horas que permitiu a Jesus desenvolver uma conversa profunda e esclarecedora com os dois discípulos.",
-                bomExemplo: "Jesus Cristo, que ouviu pacientemente as frustrações e expectativas dos discípulos no caminho para Emaús antes de abrir a mente deles com as Escrituras.",
-                mauExemplo: "Os fariseus e escribas que conheciam as letras das Escrituras, mas por orgulho e preconceito recusaram-se a aceitar o cumprimento das profecias messiânicas.",
-                sobreJeova: "Jeová deseja que compreendamos plenamente Sua Palavra e propósito, provendo ensino claro e paciente para dissipar nossas dúvidas e fortalecer nossa fé.",
-                paraMeditacao: "Ao ensinar outros, tenho o hábito de fazer perguntas e ouvir com paciência o que pensam antes de apresentar textos bíblicos? Busco entender o significado profundo do que leio na Bíblia?",
-                aplicacaoPessoal: "Ao ler relatos e profecias da Bíblia esta semana, pesquisar o contexto e o cumprimento para que o coração arda de apreço pela Palavra de Deus.",
-                aplicacaoMinisterio: "Usar perguntas bem pensadas e ouvir atentamente os moradores e estudantes, ajudando-os a raciocinar diretamente com as Escrituras.",
-                fraseImpacto: "Quando ouvimos com empatia e ensinamos com as Escrituras, o coração das pessoas arde de fé e entendimento!",
-                videoTitle: "Como ser um bom ouvinte?",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwbvod25_16_VIDEO"
-            },
-            {
-                date: "2026-12-02",
-                displayDate: "02 de Dezembro de 2026",
-                textoBiblicoRef: "João 8:28",
-                textoBiblico: "Não faço nada de minha própria iniciativa, mas falo aquilo que o Pai me ensinou.",
-                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/43/8#v=43008028",
-                termoPesquisaSugerido: "Organização de Jeová Escrituras",
-                examine: "Jesus aprendeu com seu Pai o que fazer e o que dizer. Seguindo o exemplo de Jesus, a organização de Jeová usa a Bíblia para nos ensinar o que é certo e o que é errado; assim podemos viver do modo que agrada a Jeová. (2 Tim. 3:16, 17) E sempre somos lembrados de ler a Bíblia e aplicar o que aprendemos. É muito bom para nós quando estudamos a Bíblia usando nossas publicações. Por exemplo, podemos comparar as orientações que recebemos da organização com o que a Bíblia diz. Assim, ao ver que essas orientações estão baseadas nas Escrituras, nossa confiança na organização de Jeová aumenta. (Rom. 12:2) Jesus pregava “as boas novas do Reino de Deus”. (Luc. 4:43, 44) Além de ele mesmo pregar, Jesus disse que seus discípulos também deveriam pregar sobre o Reino. (Luc. 9:1, 2; 10:8, 9) Hoje, todos que seguem a orientação da organização de Jeová pregam a mensagem do Reino, não importa o lugar em que vivem.",
-                examineFonte: "w24.04 9 §§ 5-7",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.04+9",
-                resumo: "Assim como Jesus transmitia fielmente o que aprendeu do Pai, a organização de Jeová baseia todo o seu ensino e a obra mundial de pregação do Reino estritamente na Palavra de Deus.",
-                comentario: "Comprovar pessoalmente que cada orientação recebida da organização de Jeová está alicerçada nas Escrituras fortalece nossas convicções e nos une na mesma obra que Jesus iniciou.",
-                curiosidade: "Antes de vir à Terra, durante eras incontáveis ao lado de seu Pai no céu, o Filho primogênito recebeu instrução direta de Jeová, o que explica por que suas palavras na Terra refletiam com exatidão a sabedoria divina.",
-                bomExemplo: "Os judeus de Bereia no primeiro século, que receberam a palavra com o maior anelo mental e examinavam cuidadosamente as Escrituras todos os dias para confirmar o que ouviam.",
-                mauExemplo: "Os líderes religiosos judaicos dos dias de Jesus, que invalidavam a Palavra de Deus para manter suas próprias tradições humanas.",
-                sobreJeova: "Jeová é o Grandioso Instrutor que não nos deixa sem direção; por meio de Sua Palavra e de Sua organização, Ele nos ensina tudo o que precisamos para agradá-Lo.",
-                paraMeditacao: "Tenho o hábito de conferir na Bíblia os textos citados nas reuniões e publicações para fortalecer minha convicção pessoal? Participo com zelo na pregação do Reino conforme orientado?",
-                aplicacaoPessoal: "Ao preparar as reuniões congregacionais desta semana, abrir e ler os textos bíblicos mencionados nos parágrafos para ver a base escritural de cada ponto.",
-                aplicacaoMinisterio: "Mostrar aos moradores e estudantes que nossas crenças e conselhos vêm diretamente da Bíblia, e não de ideias humanas.",
-                fraseImpacto: "Quando comprovamos na Bíblia cada ensino recebido, nossa confiança na organização de Jeová se torna inabalável!",
-                videoTitle: "Siga os requisitos de Jeová e obedeça à orientação teocrática",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb-093_11_VIDEO"
-            },
-            {
-                date: "2026-12-03",
-                displayDate: "03 de Dezembro de 2026",
-                textoBiblicoRef: "Josué 1:16",
-                textoBiblico: "Faremos tudo o que você nos ordenou e iremos aonde quer que nos envie.",
-                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/6/1#v=6001016",
-                termoPesquisaSugerido: "Confiar na organização de Jeová",
-                examine: "Confie na organização de Jeová. No passado, Jeová usou Moisés e depois Josué para dar instrução ao Seu povo. (Jos. 1:17) Os israelitas eram abençoados quando reconheciam esses homens como representantes de Jeová. Centenas de anos depois, quando a congregação cristã foi formada, eram os 12 apóstolos que orientavam o povo de Deus. (Atos 8:14, 15) Depois, esse grupo aumentou e incluiu outros anciãos em Jerusalém. Por seguirem a orientação que recebiam desses homens fiéis, “as congregações eram fortalecidas na fé e cresciam a cada dia”. (Atos 16:4, 5) Hoje, nós também somos muito abençoados quando seguimos as orientações da organização de Jeová.",
-                examineFonte: "w24.07 10 § 10",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.07+10",
-                resumo: "Desde os dias de Moisés, Josué e do corpo governante do primeiro século até hoje, Jeová abençoa seu povo com união e crescimento quando obedece às orientações da sua organização.",
-                comentario: "Reconhecer os representantes designados por Jeová e cooperar prontamente com suas instruções preserva a ordem teocrática e atrai as bênçãos de Deus sobre a congregação.",
-                curiosidade: "As tribos de Rubem, Gade e a meia tribo de Manassés já haviam recebido sua herança a leste do rio Jordão, mas prometeram lealdade total a Josué e cruzaram o rio armadas para ajudar seus irmãos a conquistar a Terra Prometida.",
-                bomExemplo: "Os israelitas nos dias de Josué e as congregações do primeiro século, que acataram de bom grado as orientações dos homens designados por Jeová e experimentaram paz e progresso espiritual.",
-                mauExemplo: "Corá, Datã e Abirão, que questionaram a autoridade concedida por Jeová a Moisés e Arão, sofrendo graves consequências por sua rebeldia.",
-                sobreJeova: "Jeová é um Deus de ordem que sempre guia seu povo de maneira organizada, respaldando e abençoando aqueles que humildemente cooperam com suas provisões.",
-                paraMeditacao: "Como reajo quando recebo uma orientação dos anciãos locais ou da organização de Jeová? Coopero com prontidão e confiança?",
-                aplicacaoPessoal: "Apoiar de coração as decisões e arranjos da congregação, incentivando outros a fazerem o mesmo.",
-                aplicacaoMinisterio: "Ajudar os estudantes da Bíblia a compreender como Jeová sempre organizou seus adoradores no passado e como Ele dirige seu povo hoje.",
-                fraseImpacto: "A obediência pronta às orientações da organização de Jeová traz proteção, união e crescimento espiritual!",
-                videoTitle: "Aceite mudanças com fé e confiança",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb-096_4_VIDEO"
-            },
-            {
-                date: "2026-12-04",
-                displayDate: "04 de Dezembro de 2026",
-                textoBiblicoRef: "Atos 13:22",
-                textoBiblico: "Encontrei Davi, filho de Jessé, um homem que agrada ao meu coração.",
-                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/44/13#v=44013022",
-                termoPesquisaSugerido: "Arrependimento de Davi Natã",
-                examine: "Jeová amava tanto o rei Davi que chegou a dizer que ele era ‘um homem que agradava ao seu coração’. Mas Davi cometeu pecados muito sérios, como adultério e assassinato. De acordo com a Lei mosaica, Davi teria que ser morto. (Lev. 20:10; Núm. 35:31) Mesmo assim, Jeová quis ajudar o rei Davi a se arrepender. Ele tomou a iniciativa de enviar seu profeta Natã para visitar o rei, embora Davi ainda não tivesse mostrado nenhum sinal de arrependimento. Natã usou uma ilustração feita sob medida para tocar o coração de Davi, e isso funcionou. Davi percebeu que tinha magoado muito a Jeová e se arrependeu. (2 Sam. 12:1-14) Ele até escreveu um salmo mostrando que estava arrependido de verdade. (Sal. 51, cabeçalho) Muitos que cometeram pecados sérios se identificam com o que leem nesse salmo e se arrependem. Como você se sente quando pensa no amor que Jeová mostrou por Davi ao ajudá-lo a se arrepender?",
-                examineFonte: "w24.08 10 § 9",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.08+10",
-                resumo: "Mesmo quando o rei Davi cometeu pecados gravíssimos, Jeová tomou a iniciativa amorosa de enviar o profeta Natã para despertar seu arrependimento sincero e restaurar sua amizade.",
-                comentario: "O modo como Jeová lidou com Davi demonstra que a misericórdia divina não ignora o pecado, mas busca ativamente tocar o coração do pecador para levá-lo à contrição verdadeira.",
-                curiosidade: "A ilustração contada pelo profeta Natã sobre o homem rico que tomou a única cordeirinha estimada de um homem pobre apelou diretamente ao passado de Davi como pastor de ovelhas e ao seu senso de justiça.",
-                bomExemplo: "O rei Davi, que ao ser confrontado por Natã não apresentou desculpas nem culpou outros, mas admitiu humildemente seu pecado contra Jeová e se arrependeu de coração.",
-                mauExemplo: "O rei Saul, que ao ser corrigido pelo profeta Samuel tentou justificar sua desobediência e preocupou-se mais com sua imagem diante do povo do que com o desagrado de Jeová.",
-                sobreJeova: "Jeová é misericordioso e paciente; Ele toma a iniciativa de ajudar aqueles que erraram a cair em si e a recuperar um coração puro.",
-                paraMeditacao: "Quando recebo um conselho baseado na Bíblia, reajo com a humildade de Davi? Confio plenamente na disposição de Jeová de perdoar os que se arrependem sinceramente?",
-                aplicacaoPessoal: "Ao cometer qualquer erro, confessar prontamente a Jeová em oração sincera, aceitando de bom grado a ajuda amorosa dos anciãos se necessário.",
-                aplicacaoMinisterio: "Consolar pessoas que se sentem indignas do amor de Deus por causa de erros passados, mostrando pelo exemplo de Davi e do Salmo 51 como Jeová perdoa os arrependidos.",
-                fraseImpacto: "Jeová toma a iniciativa de tocar o coração de quem errou para oferecer misericórdia e restauração!",
-                videoTitle: "Encare a culpa de maneira equilibrada",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201907_9_VIDEO"
-            },
-            {
-                date: "2026-12-05",
-                displayDate: "05 de Dezembro de 2026",
-                textoBiblicoRef: "Romanos 12:2",
-                textoBiblico: "Comprovem por si mesmos a boa, aceitável e perfeita vontade de Deus.",
-                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/45/12#v=45012002",
-                termoPesquisaSugerido: "Ajudar filhos desenvolver convicções",
-                examine: "Muitas pessoas dizem que criar um filho não é fácil. Se você é pai ou mãe, parabéns por todo o seu esforço em ajudar seu filho a desenvolver uma forte fé! (Deut. 6:6, 7) Com o passar do tempo, seu filho talvez comece a questionar nossas crenças baseadas na Bíblia, incluindo o que ela diz sobre o que é certo e errado. De início, as perguntas que seu filho faz talvez sejam um pouco assustadoras. Pode parecer que, em vez de progredir em sentido espiritual, ele esteja dando um passo para trás. Mas, na verdade, para o seu filho desenvolver suas próprias convicções, ele precisa encontrar as respostas a essas perguntas. (1 Cor. 13:11) Então, não precisa se preocupar. Em vez disso, aproveite essas oportunidades para ajudar seu filho a desenvolver a capacidade de raciocínio.",
-                examineFonte: "w24.12 14 §§ 1-2",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.12+14",
-                resumo: "Os questionamentos dos filhos sobre crenças e padrões bíblicos não são motivo de alarme, mas oportunidades valiosas para os pais treinarem a capacidade de raciocínio deles e edificarem convicções próprias.",
-                comentario: "A fé genuína não é herdada automaticamente; quando os pais acolhem com calma as dúvidas dos filhos e os ensinam a pesquisar a Bíblia, preparam-nos para defender a verdade com firmeza.",
-                curiosidade: "Em 1 Coríntios 13:11, o apóstolo Paulo destacou que o amadurecimento envolve deixar para trás o modo de raciocinar de criança, passando a compreender as razões profundas por trás dos princípios de Deus.",
-                bomExemplo: "Loide e Eunice, avó e mãe de Timóteo, que o instruíram nos escritos sagrados desde a infância, ajudando-o a desenvolver uma fé sem hipocrisia.",
-                mauExemplo: "Os pais israelitas infiéis dos dias de Neemias, que negligenciaram a instrução espiritual dos filhos a ponto de estes nem sequer saberem falar o idioma do povo de Deus.",
-                sobreJeova: "Jeová deseja que cada servo, incluindo os jovens, O adore por convicção própria e entendimento, e não apenas por hábito ou tradição familiar.",
-                paraMeditacao: "Recebo com paciência e interesse as perguntas sinceras dos jovens sobre a Bíblia? Ajudo-os a raciocinar e encontrar respostas nas publicações oficiais em vez de apenas dar respostas prontas?",
-                aplicacaoPessoal: "Reservar tempo na Adoração em Família para abordar dúvidas práticas do dia a dia, ensinando os jovens a usar ferramentas como o Guia de Pesquisa.",
-                aplicacaoMinisterio: "Ao dirigir estudos bíblicos com jovens ou adultos, fazer perguntas que os ajudem a raciocinar e comprovar por si mesmos a sabedoria dos padrões de Jeová.",
-                fraseImpacto: "Perguntas sinceras bem orientadas transformam dúvidas em convicções sólidas na verdade!",
-                videoTitle: "Como usar ao máximo nossa capacidade mental",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwbvod24_34_VIDEO"
-            },
             {
                 date: "2026-12-06",
                 displayDate: "06 de Dezembro de 2026",
@@ -856,6 +696,121 @@
                 fraseImpacto: "Quem se deixa guiar pelos conselhos de Jeová hoje colhe paz agora e glória eterna no futuro!",
                 videoTitle: "Jeová guia o seu povo",
                 videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201703_13_VIDEO"
+            },
+            {
+                date: "2026-12-16",
+                displayDate: "16 de Dezembro de 2026",
+                textoBiblicoRef: "Hebreus 13:5",
+                textoBiblico: "Que o seu modo de vida seja livre do amor ao dinheiro.",
+                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/58/13#v=58013005",
+                termoPesquisaSugerido: "Livre do amor ao dinheiro generosidade",
+                examine: "Nos tempos bíblicos, alguns se aproveitavam daqueles que eram pobres emprestando dinheiro com juros tão altos que eles não conseguiriam pagar. Além disso, alguns juízes aceitavam suborno para condenar pessoas inocentes. Mas Jeová odeia quando as pessoas fazem essas coisas. (Eze. 22:12) Seria bom pararmos para pensar em qual é o nosso ponto de vista sobre o dinheiro. Pergunte-se: ‘Será que eu fico pensando em dinheiro e em tudo que eu poderia comprar? Se alguém me empresta dinheiro, será que eu demoro para pagar achando que não vai fazer falta para a outra pessoa? Eu me sinto mais importante que outros só porque tenho mais dinheiro? Eu tenho dificuldade em ser generoso com outros? Será que eu acho que alguém é materialista só porque tem dinheiro? Eu tenho mais amizade com pessoas ricas e dou pouca atenção para os pobres?’ Se quisermos continuar sendo amigos de Jeová, devemos ter cuidado para não amarmos o dinheiro. Jeová nunca vai nos abandonar se amarmos mais a ele do que o dinheiro!",
+                examineFonte: "w24.06 12-13 §§ 17-18",
+                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.06+12",
+                resumo: "Manter uma visão equilibrada sobre o dinheiro, sem ganância, parcialidade social ou atraso em compromissos financeiros, preserva nossa integridade e a amizade com Jeová.",
+                comentario: "Para sermos hóspedes na tenda de Jeová, precisamos refletir Sua imparcialidade e generosidade, tratando todos os irmãos com igual carinho e honrando pontualmente nossas obrigações financeiras.",
+                curiosidade: "Sob a Lei mosaica, os israelitas eram proibidos de cobrar juros de um irmão israelita empobrecido, demonstrando que Jeová exige compaixão e justiça nas relações econômicas entre seus adoradores.",
+                bomExemplo: "Zaqueu, que após conhecer a Jesus arrependeu-se de qualquer extorsão passada, comprometeu-se a dar metade de seus bens aos pobres e restituir quatro vezes mais a quem tivesse prejudicado.",
+                mauExemplo: "Os juízes e cobradores gananciosos do antigo Israel condenados em Ezequiel 22:12, que aceitavam suborno e exploravam os necessitados com juros abusivos.",
+                sobreJeova: "Jeová detesta a exploração financeira e o favoritismo baseado em riqueza, mas promete jamais abandonar os que colocam o amor a Ele acima dos bens materiais.",
+                paraMeditacao: "Dou a mesma atenção calorosa a todos os irmãos da congregação, independentemente da condição financeira deles? Honro com pontualidade qualquer empréstimo ou compromisso assumido?",
+                aplicacaoPessoal: "Examinar minhas atitudes e conversas para garantir que o dinheiro seja apenas um meio para servir a Jeová e ajudar outros, nunca um motivo de orgulho ou ansiedade.",
+                aplicacaoMinisterio: "Mostrar às pessoas preocupadas com a instabilidade financeira a promessa consoladora de Hebreus 13:5 de que Deus nunca abandona os que confiam Nele.",
+                fraseImpacto: "Quando amamos mais a Jeová do que o dinheiro, temos a garantia de que Ele nunca nos abandonará!",
+                videoTitle: "O amor ao dinheiro",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb-101_11_VIDEO"
+            },
+            {
+                date: "2026-12-17",
+                displayDate: "17 de Dezembro de 2026",
+                textoBiblicoRef: "Salmo 119:101",
+                textoBiblico: "Recuso-me a andar em um caminho mau, para guardar a tua palavra.",
+                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/19/119#v=19119101",
+                termoPesquisaSugerido: "Odiar o mal amar o bem Salmo 119",
+                examine: "Para nos proteger das tentações, precisamos alimentar os pensamentos bons. Se aprendermos a ‘odiar o mal e amar o bem’, estaremos fortalecendo nossa determinação de fazer o que é certo. (Amós 5:15) Quando nos concentramos em fazer o que é certo, ficamos mais fortes para resistir a uma tentação. Devemos estar ocupados com atividades espirituais. Quando assistimos às reuniões e participamos na pregação, fortalecemos nosso desejo de agradar a Jeová. (Mat. 28:19, 20; Heb. 10:24, 25) Ao ler, estudar e meditar na Palavra de Deus, fortalecemos nosso amor pelo que é bom e nosso ódio pelo que é mau. (Jos. 1:8; Sal. 1:2, 3; 119:97) Lembre-se do que Jesus disse a seus discípulos: “Orem continuamente para que não caiam em tentação.” (Mat. 26:41) Sendo assim, vamos usar a ajuda que Jeová nos dá e fortalecer nossa decisão de agradá-lo. — Tia. 4:8.",
+                examineFonte: "w24.07 17 §§ 14-16",
+                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.07+17",
+                resumo: "Encher a mente com bons pensamentos por meio da leitura da Bíblia, das reuniões, da pregação e da oração contínua fortalece nosso ódio pelo mal e nos protege das tentações.",
+                comentario: "Resistir ao pecado exige mais do que apenas evitar o que é errado; exige cultivar ativo amor pelos padrões justos de Jeová através de uma rotina espiritual vibrante e constante.",
+                curiosidade: "O Salmo 119 é um acróstico alfabético composto por 22 estrofes de 8 versículos cada, no qual quase todos os 176 versículos exaltam o valor protetor da lei, dos lembretes e da palavra de Jeová.",
+                bomExemplo: "O salmista que escreveu o Salmo 119, que meditava continuamente na lei de Deus e recusava firmemente qualquer vereda falsa para manter seu coração puro.",
+                mauExemplo: "Os discípulos no jardim de Getsêmani naquela noite crítica, que adormeceram em vez de orar continuamente conforme Jesus havia instruído.",
+                sobreJeova: "Jeová nos equipa com ferramentas espirituais poderosas — Sua Palavra, a oração, as reuniões e o ministério — para nos ajudar a vencer qualquer tentação.",
+                paraMeditacao: "A minha rotina diária de leitura da Bíblia e oração está forte o suficiente para me ajudar a rejeitar imediatamente qualquer tentação?",
+                aplicacaoPessoal: "Manter regularidade na leitura diária da Bíblia e na meditação, pedindo a Jeová em oração que molde meus desejos para amar o bem e odiar o mal.",
+                aplicacaoMinisterio: "Incentivar os estudantes da Bíblia a desenvolver o hábito de orar e ler a Palavra de Deus todos os dias para vencerem hábitos antigos.",
+                fraseImpacto: "Uma mente cheia da Palavra de Deus não deixa espaço para as tentações deste mundo!",
+                videoTitle: "Seu prazer está na lei de Jeová",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201507_2_VIDEO"
+            },
+            {
+                date: "2026-12-18",
+                displayDate: "18 de Dezembro de 2026",
+                textoBiblicoRef: "Salmo 32:8",
+                textoBiblico: "Eu darei a você perspicácia e o instruirei no caminho em que deve andar. Eu o aconselharei com os meus olhos fixos em você.",
+                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/19/32#v=19032008",
+                termoPesquisaSugerido: "Treinar outros generosidade",
+                examine: "Tente imitar a Jeová quando for treinar outros. Lembre-se que Jeová é muito generoso ao dividir o que sabe. Da mesma forma, nós compartilhamos tudo o que já sabemos com aqueles que estão aprendendo. Nós não deixamos de ensinar a outros o que sabemos com medo de tomarem nosso lugar. E nem devemos pensar: ‘Ninguém nunca me treinou! Ele que se vire.’ Nenhum servo de Jeová deveria pensar dessa maneira. Em vez disso, ficamos felizes não só de compartilhar aquilo que sabemos, ‘mas também de dar tudo de nós’ para aqueles a quem treinamos. (1 Tes. 2:8) Nossa esperança é que eles, “por sua vez, estarão qualificados para ensinar outros”. (2 Tim. 2:1, 2) Se todos nós formos generosos e ensinarmos aquilo que sabemos, vamos criar uma corrente de generosidade que resultará em alegria para todos.",
+                examineFonte: "w24.09 29 §§ 12-13",
+                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.09+29",
+                resumo: "Imitar a generosidade de Jeová ao compartilhar sem reservas nossa experiência e treinamento com outros fortalece a congregação e cria uma corrente contínua de alegria e capacitação.",
+                comentario: "Na organização de Jeová, o conhecimento e as habilidades não são guardados por ciúme ou insegurança, mas transmitidos com carinho para que novos irmãos fiquem plenamente habilitados a servir e ensinar.",
+                curiosidade: "A corrente de ensino descrita pelo apóstolo Paulo em 2 Timóteo 2:2 abrange quatro gerações espirituais: Paulo ensinou Timóteo, que deveria confiar essas verdades a homens fiéis, os quais, por sua vez, ensinariam a outros.",
+                bomExemplo: "O apóstolo Paulo e Barnabé, que dedicaram tempo e afeto para treinar jovens como Timóteo e João Marcos, preparando-os para assumir grandes responsabilidades.",
+                mauExemplo: "Os escribas e fariseus do primeiro século, que monopolizavam o conhecimento religioso para se sentirem superiores e fechavam o acesso ao entendimento para o povo comum.",
+                sobreJeova: "Jeová é um Instrutor generoso e paciente que observa seus servos com carinho e compartilha abertamente Sua sabedoria e perspicácia.",
+                paraMeditacao: "Compartilho com alegria e paciência o que aprendi nas minhas designações e no ministério? Estou ajudando outros a progredir espiritualmente?",
+                aplicacaoPessoal: "Convidar um publicador mais novo ou menos experiente para trabalhar junto no ministério ou compartilhar dicas práticas de estudo e preparação.",
+                aplicacaoMinisterio: "Treinar os estudantes da Bíblia desde o início para que saibam explicar de maneira simples aos familiares e amigos o que estão aprendendo.",
+                fraseImpacto: "Compartilhar com generosidade o que sabemos multiplica a alegria e fortalece toda a congregação!",
+                videoTitle: "Qualidades de um bom instrutor",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb-101_5_VIDEO"
+            },
+            {
+                date: "2026-12-19",
+                displayDate: "19 de Dezembro de 2026",
+                textoBiblicoRef: "Romanos 12:5",
+                textoBiblico: "Individualmente, somos membros que pertencem uns aos outros.",
+                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/45/12#v=45012005",
+                termoPesquisaSugerido: "Cada membro importante congregação",
+                examine: "Alguns irmãos acham que não têm nenhuma habilidade especial que possa ser usada na congregação. Se você pensa assim, não fique desanimado. Com certeza, você tem qualidades que podem ser muito úteis. O que você acha de ler as palavras de Paulo em 1 Coríntios 12:12-30 e orar sobre isso? Nesse texto, Paulo deixa claro que cada servo de Jeová — e isso inclui você — é muito importante e necessário para a congregação. Então, faça o que estiver ao seu alcance para servir a Jeová e para ajudar os irmãos. Pode ter certeza que, quando os anciãos forem dar alguma designação para você, eles vão levar em conta o que você consegue fazer. (Rom. 12:4-8) Todo cristão deve fortalecer sua amizade com Jeová, estar disposto a servir outros com alegria e dar um bom exemplo na sua conduta.",
+                examineFonte: "w24.11 17 §§ 12-13",
+                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.11+17",
+                resumo: "Cada servo de Jeová possui qualidades valiosas e desempenha um papel indispensável na congregação, sendo apreciado por sua disposição em servir com alegria e bom exemplo.",
+                comentario: "Assim como cada parte do corpo humano tem uma função vital, a congregação funciona em harmonia quando cada irmão e irmã oferece o seu melhor dentro das suas próprias circunstâncias.",
+                curiosidade: "Em 1 Coríntios 12, o apóstolo Paulo ilustrou a interdependência dos cristãos mostrando que até os membros do corpo que parecem mais fracos ou menos vistosos são absolutamente necessários para o bem-estar do todo.",
+                bomExemplo: "Dorcas (Tabita), na congregação de Jope, que usou suas habilidades práticas de costura para fazer roupas para as viúvas necessitadas, tornando-se profundamente querida por todos.",
+                mauExemplo: "O escravo da parábola dos talentos que recebeu apenas um talento e, por se comparar e subestimar sua capacidade, deixou de usá-lo no serviço de seu senhor.",
+                sobreJeova: "Jeová conhece individualmente cada um dos seus servos, valoriza nossas qualidades únicas e nos dá lugar de honra em Sua família espiritual.",
+                paraMeditacao: "Reconheço o valor que tenho para Jeová e para a congregação sem me comparar com outros? Coloco minhas qualidades e disposição ao serviço dos irmãos?",
+                aplicacaoPessoal: "Ler 1 Coríntios 12:12-30 com oração e identificar maneiras práticas de apoiar minha congregação com alegria esta semana.",
+                aplicacaoMinisterio: "Encorajar pessoas que se sentem inseguras ou sem valor, mostrando que na congregação cristã cada pessoa é amada e útil aos olhos de Deus.",
+                fraseImpacto: "Na congregação de Jeová, ninguém é dispensável: cada servo é precioso e necessário!",
+                videoTitle: "Todos os membros são necessários",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201701_11_VIDEO"
+            },
+            {
+                date: "2026-12-20",
+                displayDate: "20 de Dezembro de 2026",
+                textoBiblicoRef: "1 Samuel 1:10",
+                textoBiblico: "Ela começou a orar a Jeová e a chorar sem parar.",
+                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/9/1#v=9001010",
+                termoPesquisaSugerido: "Ana oração lágrimas consolo Jeová",
+                examine: "Ana enfrentou vários problemas que a fizeram derramar lágrimas de tristeza. Um desses problemas era que o marido de Ana tinha outra esposa, chamada Penina, que a odiava. Como se isso já não bastasse, Ana não podia ter filhos, enquanto Penina tinha vários filhos. (1 Sam. 1:1, 2) Penina passava o tempo todo humilhando Ana porque ela era estéril. Ana ficou tão triste que “ela chorava e não comia”, e o seu coração ficou ‘muito angustiado’. (1 Sam. 1:6, 7, 10) O que Ana fez para se sentir melhor? Uma coisa que a ajudou foi ir até o centro da adoração pura, o tabernáculo. Lá, ela implorou para Jeová ‘olhar para a sua aflição e se lembrar dela’. (1 Sam. 1:11) Jeová viu o sofrimento dela, ouviu o seu choro e depois a abençoou dando filhos a ela. — 1 Sam. 1:19, 20; 2:21.",
+                examineFonte: "w24.12 21 §§ 5-7",
+                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.12+21",
+                resumo: "Mesmo sob profunda angústia e humilhação, Ana buscou consolo na adoração pura e derramou seu coração em oração a Jeová, que ouviu seu clamor e transformou sua tristeza em bênçãos.",
+                comentario: "O exemplo de Ana ensina que, nas horas de maior dor emocional, não devemos nos afastar das reuniões nem reter nossas lágrimas, mas abrir o coração a Jeová com plena confiança em Sua compaixão.",
+                curiosidade: "Quando o sumo sacerdote Eli observou Ana orando em Siló, apenas seus lábios se moviam sem que se ouvisse som algum, evidenciando o quão íntima, silenciosa e profunda era aquela súplica de coração.",
+                bomExemplo: "Ana, que não revidou as provocações de Penina nem deixou de ir ao tabernáculo, mas confiou sua dor a Jeová em oração fervorosa e recuperou a paz.",
+                mauExemplo: "Penina, que usou sua própria bênção de ter filhos para humilhar e provocar cruelmente sua companheira em um momento de vulnerabilidade.",
+                sobreJeova: "Jeová é um Deus compassivo e atento que enxerga nossas lágrimas silenciosas, compreende nossa angústia íntima e nos fortalece no tempo devido.",
+                paraMeditacao: "Quando enfrento situações que me causam grande tristeza ou angústia, sigo o exemplo de Ana de não faltar às reuniões e derramar tudo em oração a Jeová?",
+                aplicacaoPessoal: "Manter-me firme na assistência às reuniões mesmo em dias difíceis e abrir o coração sem reservas a Jeová em oração.",
+                aplicacaoMinisterio: "Compartilhar a história de Ana com pessoas que passam por dores familiares ou emocionais, mostrando como a oração sincera a Deus traz alívio verdadeiro.",
+                fraseImpacto: "Quando derramamos nossas lágrimas diante de Jeová em oração, Ele ouve o nosso clamor e nos dá paz!",
+                videoTitle: "Que o meu clamor por ajuda te alcance",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwbmw_201511_1_VIDEO"
             }
         ];
 
@@ -866,6 +821,7 @@
         const synth = window.speechSynthesis;
         let isSpeaking = false;
         let isPaused = false;
+        let currentSpeechRate = 1.0;
 
         function updateAudioUI(state) {
             const label = document.getElementById("audioBtnLabel");
@@ -1051,33 +1007,14 @@
                    `Frase de impacto: ${spokenFraseImpacto}.`;
         }
 
-        function toggleAudioPlayback() {
-            if (!('speechSynthesis' in window)) {
-                alert("Desculpe, o seu navegador não suporta leitura de texto em voz alta.");
-                return;
-            }
-
-            if (isSpeaking && !isPaused) {
-                synth.pause();
-                isPaused = true;
-                updateAudioUI("paused");
-                return;
-            }
-
-            if (isSpeaking && isPaused) {
-                synth.resume();
-                isPaused = false;
-                updateAudioUI("playing");
-                return;
-            }
-
+        function startSpeechPlayback() {
             if (!currentSelectedData) return;
 
             synth.cancel();
             const textToRead = buildAudioText(currentSelectedData);
             const utterance = new SpeechSynthesisUtterance(textToRead);
             utterance.lang = "pt-BR";
-            utterance.rate = 1.0;
+            utterance.rate = currentSpeechRate;
             utterance.pitch = 1.0;
 
             const voices = synth.getVoices();
@@ -1105,6 +1042,29 @@
             };
 
             synth.speak(utterance);
+        }
+
+        function toggleAudioPlayback() {
+            if (!('speechSynthesis' in window)) {
+                alert("Desculpe, o seu navegador não suporta leitura de texto em voz alta.");
+                return;
+            }
+
+            if (isSpeaking && !isPaused) {
+                synth.pause();
+                isPaused = true;
+                updateAudioUI("paused");
+                return;
+            }
+
+            if (isSpeaking && isPaused) {
+                synth.resume();
+                isPaused = false;
+                updateAudioUI("playing");
+                return;
+            }
+
+            startSpeechPlayback();
         }
 
         function formatDateToISO(d) {
@@ -1157,6 +1117,7 @@
             const select = document.getElementById("dateSelector");
             const shareBtn = document.getElementById("whatsappShareBtn");
             const audioPlayPauseBtn = document.getElementById("audioPlayPauseBtn");
+            const audioSpeedSelect = document.getElementById("audioSpeedSelect");
             const audioStopBtn = document.getElementById("audioStopBtn");
 
             select.innerHTML = "";
@@ -1225,6 +1186,14 @@
                 currentSelectedData = daysToUse[selectedIndex].dayData;
                 renderContent(currentSelectedData);
                 updateWolButtonVisibility();
+            });
+
+            audioSpeedSelect.addEventListener("change", (e) => {
+                currentSpeechRate = parseFloat(e.target.value) || 1.0;
+                // Se já estiver reproduzindo, reinicia imediatamente aplicando a nova velocidade
+                if (isSpeaking && !isPaused) {
+                    startSpeechPlayback();
+                }
             });
 
             shareBtn.addEventListener("click", shareToWhatsApp);
