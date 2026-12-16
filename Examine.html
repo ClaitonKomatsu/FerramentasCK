@@ -238,6 +238,16 @@
             text-align: justify;
         }
 
+        .examine-bible-link {
+            color: var(--accent-color);
+            font-weight: 600;
+            text-decoration: underline;
+        }
+
+        .examine-bible-link:hover {
+            color: var(--wol-btn-hover);
+        }
+
         .examine-source-link {
             color: var(--accent-color);
             font-weight: 700;
@@ -248,6 +258,20 @@
 
         .examine-source-link:hover {
             color: var(--wol-btn-hover);
+        }
+
+        .rare-word-link {
+            color: #1d4ed8;
+            text-decoration: underline dotted;
+            text-underline-offset: 3px;
+            font-weight: 600;
+            cursor: help;
+        }
+
+        .rare-word-link:hover {
+            color: #1e40af;
+            background-color: #eff6ff;
+            border-radius: 3px;
         }
 
         .biblical-text {
@@ -353,10 +377,18 @@
         }
 
         /* Estilos do Quadro de Pesquisa */
+        .suggested-words-title {
+            display: block;
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: var(--accent-color);
+            margin-top: 8px;
+            margin-bottom: 6px;
+        }
+
         .search-container {
             display: flex;
             gap: 10px;
-            margin-top: 10px;
             flex-wrap: nowrap;
         }
 
@@ -468,219 +500,12 @@
     <script>
         const appData = [
             {
-                date: "2026-12-06",
-                displayDate: "06 de Dezembro de 2026",
-                textoBiblicoRef: "Hebreus 10:39",
-                textoBiblico: "Somos dos que têm fé para preservar a vida.",
-                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/58/10#v=58010039",
-                termoPesquisaSugerido: "Fugir para as montanhas Jerusalém",
-                examine: "Os cristãos hebreus precisariam ter uma fé forte para sobreviver à tribulação na Judeia. (Heb. 10:37, 38) Jesus tinha avisado aos seus seguidores que eles teriam que fugir para as montanhas quando vissem Jerusalém cercada por exércitos. Tanto os cristãos que viviam na cidade como os que viviam na zona rural teriam que seguir esse conselho. (Luc. 21:20-24) Naquela época, quando um exército ameaçava atacar, as pessoas que viviam na zona rural normalmente buscavam proteção dentro da cidade, que era cercada por muralhas. Então, fugir para as montanhas parecia não fazer sentido e por isso era necessário ter muita fé. Os cristãos hebreus também precisariam confiar nos homens que Jesus estava usando para orientar a congregação. Os que estavam na liderança provavelmente deram instruções específicas sobre como e quando fugir. — Heb. 13:17.",
-                examineFonte: "w24.09 10 §§ 9-10",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.09+10",
-                resumo: "A sobrevivência dos cristãos do primeiro século dependeu de obedecerem com fé às instruções proféticas de Jesus e da liderança congregacional, mesmo quando pareciam contrárias à lógica humana.",
-                comentario: "Assim como fugir de uma cidade murada para as montanhas exigiu confiança absoluta em Cristo no ano 66 EC, nossa sobrevivência na grande tribulação exigirá obediência pronta às instruções da organização de Jeová.",
-                curiosidade: "Em 66 EC, o general romano Céstio Galo cercou Jerusalém e chegou a minar a muralha do templo, mas retirou suas tropas inesperadamente sem motivo militar aparente, abrindo a janela exata para os cristãos obedientes fugirem para Pela, nas montanhas.",
-                bomExemplo: "Os cristãos judeus em Jerusalém e na Judeia no primeiro século, que abandonaram casas, propriedades e costumes locais para obedecer prontamente ao aviso de Jesus e preservar a vida.",
-                mauExemplo: "Os judeus incrédulos que ignoraram o aviso profético de Jesus e buscaram refúgio dentro das muralhas de Jerusalém, perecendo no cerco romano de 70 EC.",
-                sobreJeova: "Jeová sempre avisa seu povo com antecedência e fornece instruções claras e salvadoras por meio de Cristo e de sua organização.",
-                paraMeditacao: "Fortaleço hoje minha confiança nas orientações da organização de Jeová para estar pronto a obedecer sem hesitar durante a grande tribulação?",
-                aplicacaoPessoal: "Praticar a obediência pronta às orientações que recebemos hoje da congregação e do escravo fiel e prudente, mesmo em detalhes que pareçam simples.",
-                aplicacaoMinisterio: "Mostrar como o cumprimento exato da profecia de Jesus sobre Jerusalém prova a confiabilidade da Bíblia e nos dá certeza de que as profecias para o nosso tempo também se cumprirão.",
-                fraseImpacto: "A fé que obedece às instruções de Jeová hoje garante a preservação da nossa vida amanhã!",
-                videoTitle: "Você Está Preparado?",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwbvod26_10_VIDEO"
-            },
-            {
-                date: "2026-12-07",
-                displayDate: "07 de Dezembro de 2026",
-                textoBiblicoRef: "Efésios 4:8",
-                textoBiblico: "Ele deu dádivas em homens.",
-                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/49/4#v=49004008",
-                termoPesquisaSugerido: "Jesus treinou discípulos dádivas",
-                examine: "Quando estava na Terra, Jesus fez exatamente o que Jeová pediu para ele. (João 17:4) Mas Jesus não era do tipo que dizia: “Se você quer bem feito, faça você mesmo.” Ele treinou outras pessoas. Ele confiava nos seus discípulos e deu a eles a responsabilidade de pregar, ensinar as boas novas e cuidar das ovelhas preciosas de Jeová. Jesus deu a seus discípulos alguns conselhos que eles precisavam ouvir, mas fez isso de maneira bondosa. Alguns deles tinham a tendência de duvidar, e ele deu conselhos sobre isso. (Luc. 24:25-27; João 20:27) Jesus também disse para se concentrarem mais em cuidar do povo de Jeová do que em ganhar dinheiro. (João 21:15) E ele os lembrou da importância de não se comparar com outros. (João 21:20-22) Além disso, Jesus corrigiu algumas ideias erradas que eles tinham sobre o Reino de Deus e os ajudou a se concentrar no trabalho de pregação. — Atos 1:6-8.",
-                examineFonte: "w24.10 15-16 §§ 13-14",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.10+15",
-                resumo: "Jesus delegou responsabilidades com confiança e treinou seus discípulos com bondade, corrigindo suas ideias e preparando-os para cuidar das ovelhas e focar na obra de pregação.",
-                comentario: "O treinamento paciente oferecido por Jesus transformou homens imperfeitos em pastores e instrutores capazes, estabelecendo o modelo para os anciãos que hoje treinam outros irmãos na congregação.",
-                curiosidade: "Após sua ressurreição, junto ao mar da Galileia, Jesus perguntou três vezes a Pedro se ele o amava e confiou-lhe a missão de 'alimentar' e 'pastorear' suas ovelhinhas, restaurando plenamente a confiança do apóstolo.",
-                bomExemplo: "Jesus Cristo, que confiou no potencial de seus discípulos, delegou tarefas importantes e os corrigiu com ternura e paciência.",
-                mauExemplo: "Os líderes religiosos orgulhosos dos dias de Jesus, que desprezavam as pessoas comuns como 'ignorantes e amaldiçoadas' em vez de treiná-las com amor.",
-                sobreJeova: "Jeová confia em humanos imperfeitos e os capacita por meio de Cristo e do espírito santo para realizarem grandes obras em Seu serviço.",
-                paraMeditacao: "Ao treinar ou ajudar outros na congregação, demonstro a paciência, a bondade e a confiança que Jesus mostrou pelos seus discípulos?",
-                aplicacaoPessoal: "Aceitar de bom grado os conselhos e o treinamento oferecidos pelos anciãos e irmãos experientes, mantendo o foco no pastoreio e na pregação.",
-                aplicacaoMinisterio: "Treinar novos publicadores e estudantes no campo com paciência e encorajamento, ajudando-os a ganhar confiança ao falar das boas novas.",
-                fraseImpacto: "Quem treina outros com bondade e confiança imita a Jesus e multiplica as bênçãos na congregação!",
-                videoTitle: "Imite o Treinador Perfeito, Jeová",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-mwbv_202509_1_VIDEO"
-            },
-            {
-                date: "2026-12-08",
-                displayDate: "08 de Dezembro de 2026",
-                textoBiblicoRef: "Salmo 37:29",
-                textoBiblico: "Os justos possuirão a terra e viverão nela para sempre.",
-                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/19/37#v=19037029",
-                termoPesquisaSugerido: "Paraíso na Terra viver para sempre",
-                examine: "A obediência salva a nossa vida. Assim como os israelitas estavam prestes a entrar na Terra Prometida, nós estamos muito perto de entrar no novo mundo que Jeová prometeu. Em breve, toda a Terra vai se transformar num paraíso. (Isa. 35:1; Luc. 23:43) O Diabo e os demônios não vão estar lá. (Apo. 20:2, 3) Ninguém mais vai ser enganado pelas religiões falsas porque elas vão deixar de existir. (Apo. 17:16) Não vamos mais sofrer com os governos humanos. (Apo. 19:19, 20) Jeová não vai deixar que ninguém cause problemas no Paraíso. (Sal. 37:10, 11) Todas as pessoas vão obedecer às leis de Jeová, e isso vai resultar em muita paz e união. Além disso, as pessoas vão ser confiáveis e amar umas às outras. (Isa. 11:9) Nós não vemos a hora de isso acontecer! Se continuarmos obedecendo a Jeová, vamos ter a chance de viver no Paraíso aqui na Terra, não só por centenas de anos, mas sim por toda a eternidade! — João 3:16.",
-                examineFonte: "w24.11 9 § 7",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.11+9",
-                resumo: "A obediência leal a Jeová nos conduzirá ao iminente novo mundo, onde a Terra será um paraíso livre de Satanás, da religião falsa, dos governos humanos e de toda maldade para sempre.",
-                comentario: "Manter viva na mente a esperança real do Paraíso terrestre fortalece nossa determinação de obedecer às leis de Deus agora, sabendo que a recompensa é a vida eterna em paz e segurança.",
-                curiosidade: "O Salmo 37 foi escrito pelo rei Davi já em idade avançada, sintetizando décadas de observação de que a prosperidade dos maus é efêmera, ao passo que a herança eterna da Terra pertence aos mansos e justos.",
-                bomExemplo: "Josué e Calebe, que mantiveram a fé e a obediência a Jeová durante 40 anos no deserto e entraram na Terra Prometida para usufruir as bênçãos prometidas.",
-                mauExemplo: "A geração incrédula dos israelitas que saiu do Egito, mas por desobediência e falta de fé perdeu o privilégio de entrar na Terra Prometida.",
-                sobreJeova: "Jeová é fiel às suas promessas e tem o propósito imutável de transformar a Terra em um lar paradisíaco e eterno para a humanidade obediente.",
-                paraMeditacao: "A esperança de viver para sempre no Paraíso na Terra é real para mim a ponto de influenciar minhas escolhas e prioridades hoje?",
-                aplicacaoPessoal: "Reservar momentos para visualizar as bênçãos descritas no texto de hoje e agradecer a Jeová por essa esperança maravilhosa.",
-                aplicacaoMinisterio: "Compartilhar com entusiasmo o Salmo 37:29 com as pessoas no ministério, mostrando que o propósito original de Deus para a Terra vai se cumprir.",
-                fraseImpacto: "A obediência a Jeová hoje abre as portas para a vida eterna em um Paraíso de paz na Terra!",
-                videoTitle: "“Os mansos possuirão a terra”",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb-098_14_VIDEO"
-            },
-            {
-                date: "2026-12-09",
-                displayDate: "09 de Dezembro de 2026",
-                textoBiblicoRef: "Mateus 24:14",
-                textoBiblico: "Estas boas novas do Reino serão pregadas em toda a terra habitada, em testemunho a todas as nações.",
-                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/40/24#v=40024014",
-                termoPesquisaSugerido: "Pregação mundial todas as nações",
-                examine: "A profecia do texto de hoje está se cumprindo em nossos dias mais do que nunca. A mensagem do Reino está disponível em mais de mil idiomas e, por meio do site jw.org, a maioria das pessoas na Terra pode aprender sobre o Reino de Deus. Mas Jesus disse para seus discípulos que eles não ‘percorreriam todas as cidades’, ou seja, eles não conseguiriam pregar para cada pessoa antes de sua volta. (Mat. 10:23; 25:31-33) Então, nós não vamos conseguir pregar para cada pessoa antes de Jesus vir para julgar a humanidade. Milhões de pessoas vivem em lugares onde não podemos pregar livremente. Além disso, muitos bebês nascem a cada minuto. Fazemos o melhor que podemos para encontrar pessoas de “toda nação, tribo, língua e povo” e pregar as boas novas para elas. (Apo. 14:6) Mas a verdade é que não vamos conseguir pregar para todas as pessoas na Terra antes de o fim chegar.",
-                examineFonte: "w24.05 10 §§ 6-7",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.05+10",
-                resumo: "Embora as boas novas estejam sendo pregadas em escala sem precedentes, o fim chegará no tempo determinado por Jeová antes que cada indivíduo na Terra seja alcançado pessoalmente.",
-                comentario: "Compreender que o cumprimento de Mateus 24:14 não exige que cada ser humano receba um testemunho individual antes do fim nos ajuda a manter expectativas realistas e a pregar com urgência.",
-                curiosidade: "O site oficial jw.org tornou-se o site mais traduzido do mundo, disponibilizando conteúdo bíblico em mais de mil idiomas, incluindo dezenas de línguas de sinais.",
-                bomExemplo: "Os discípulos do primeiro século, que pregaram com tanto empenho e abrangência que o apóstolo Paulo pôde dizer que as boas novas haviam sido pregadas 'em toda a criação debaixo do céu'.",
-                mauExemplo: "O servo preguiçoso da parábola de Jesus, que escondeu seu talento na terra em vez de trabalhar diligentemente nos interesses do seu Senhor antes de sua volta.",
-                sobreJeova: "Jeová dirige a obra mundial de testemunho com sabedoria e justiça, garantindo que todas as nações recebam testemunho suficiente antes de trazer o fim no momento exato.",
-                paraMeditacao: "Faço o meu melhor para alcançar o maior número possível de pessoas no meu território, aproveitando também recursos como o site jw.org?",
-                aplicacaoPessoal: "Manter o senso de urgência no serviço de campo e estar atento a oportunidades para falar do Reino a pessoas de diferentes idiomas e origens.",
-                aplicacaoMinisterio: "Apresentar o site jw.org aos moradores que falam outros idiomas ou que preferem ler e assistir a vídeos em formato digital.",
-                fraseImpacto: "Pregamos com urgência e amor a todas as nações, confiando que Jeová trará o fim na hora certa!",
-                videoTitle: "Resultados do JW.ORG",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201705_13_VIDEO"
-            },
-            {
-                date: "2026-12-10",
-                displayDate: "10 de Dezembro de 2026",
-                textoBiblicoRef: "Mateus 19:6",
-                textoBiblico: "Eles não são mais dois, mas uma só carne.",
-                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/40/19#v=40019006",
-                termoPesquisaSugerido: "Apegar-se à esposa lealdade casamento",
-                examine: "Jesus usava as palavras para consolar e encorajar as pessoas. Ele não falava com seus seguidores de modo rude. (Luc. 8:47, 48) Esse é um excelente exemplo para os maridos cristãos! Jesus disse que o marido deve continuar leal à esposa. Ele citou as palavras do próprio Jeová, que disse que o marido deve ‘se apegar à sua esposa’. (Mat. 19:4-6) O verbo grego traduzido nesse texto como “apegar-se” significa literalmente “colar” ou “grudar”. Isso indica que o amor que existe entre marido e esposa deve ser tão forte que é como se eles estivessem colados um ao outro. Essa conexão não poderia ser rompida sem que os dois sofressem. Quando o marido tem um relacionamento bem achegado com a esposa, ele rejeita todos os tipos de pornografia. Sem pensar duas vezes, ele ‘desvia os olhos do que é sem valor’. (Sal. 119:37) Assim como Jó, ele faz um pacto com seus olhos e decide jamais olhar de modo impróprio para uma mulher. — Jó 31:1.",
-                examineFonte: "w25.01 10 §§ 12-13",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w25.01+10",
-                resumo: "O vínculo conjugal instituído por Jeová exige lealdade absoluta, palavras bondosas e pureza moral, levando o marido cristão a rejeitar qualquer forma de pornografia ou olhar impróprio.",
-                comentario: "Assim como duas peças firmemente coladas não podem ser separadas sem danos, a união entre marido e esposa é protegida quando há ternura no falar e fidelidade nos pensamentos e nos olhos.",
-                curiosidade: "O verbo grego proskolláo ('apegar-se'), usado em Mateus 19:5, transmite a imagem de uma união tão íntima e permanente que os dois cônjuges passam a formar uma unidade inseparável.",
-                bomExemplo: "O patriarca Jó, que fez um pacto solene com seus próprios olhos para jamais olhar com desejo impróprio para outra mulher, mantendo total integridade conjugal.",
-                mauExemplo: "Os homens israelitas infiéis dos dias de Malaquias, que agiam traiçoeiramente contra a esposa da sua juventude, fazendo com que Jeová rejeitasse suas ofertas.",
-                sobreJeova: "Jeová é o Originador do casamento; Ele deseja que maridos e esposas desfrutem de profunda união, confiança mútua e lealdade inabalável.",
-                paraMeditacao: "Minhas palavras e atitudes fortalecem a união com meu cônjuge? Sou vigilante como Jó para rejeitar qualquer conteúdo ou olhar que possa enfraquecer a lealdade conjugal?",
-                aplicacaoPessoal: "Cultivar palavras gentis, elogios sinceros e total pureza nos olhos e pensamentos para honrar o vínculo do casamento.",
-                aplicacaoMinisterio: "Mostrar aos casais encontrados no ministério como os princípios bíblicos de respeito, comunicação bondosa e lealdade protegem a família.",
-                fraseImpacto: "A lealdade nos olhos, nas palavras e no coração torna o casamento uma união forte e feliz!",
-                videoTitle: "Tenha o mesmo ponto de vista de Jeová sobre o casamento",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb-101_10_VIDEO"
-            },
-            {
-                date: "2026-12-11",
-                displayDate: "11 de Dezembro de 2026",
-                textoBiblicoRef: "Isaías 55:7",
-                textoBiblico: "Nosso Deus perdoará amplamente.",
-                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/23/55#v=23055007",
-                termoPesquisaSugerido: "Verdadeiro perdão de Jeová",
-                examine: "Quando as pessoas falam sobre perdão, elas podem estar pensando em coisas bem diferentes. O modo de Jeová perdoar é completamente diferente do nosso. Ninguém consegue perdoar do jeito que Jeová perdoa. O salmista disse sobre Jeová: “Contigo está o verdadeiro perdão, para que sejas reverenciado.” (Sal. 130:4) O perdão de Jeová é “o verdadeiro perdão”; Jeová é o único que sabe o que o perdão realmente significa. Em alguns versículos, ao se referir ao perdão de Jeová, os escritores da Bíblia usaram uma palavra hebraica que nunca é usada para descrever o modo como as pessoas perdoam. Quando Jeová perdoa, ele apaga completamente o pecado da pessoa. Assim, a amizade entre ela e Jeová, que tinha sido abalada, pode ser totalmente recuperada. Nós somos muito gratos a Jeová por ele nos perdoar desse modo tão incrível.",
-                examineFonte: "w25.02 8 §§ 1-3",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w25.02+8",
-                resumo: "O perdão de Jeová é incomparável, pois apaga completamente os pecados dos arrependidos e restaura plenamente a amizade deles com Deus.",
-                comentario: "Diferente dos humanos imperfeitos, que muitas vezes têm dificuldade de esquecer ofensas, Jeová exerce um perdão absoluto baseado no resgate, limpando totalmente o registro do pecador arrependido.",
-                curiosidade: "Nas Escrituras Hebraicas, o verbo saláhh ('perdoar') é usado exclusivamente para o perdão concedido por Deus aos humanos, nunca para descrever um ser humano perdoando outro, destacando a singularidade da misericórdia divina.",
-                bomExemplo: "O rei Manassés, que após cometer graves pecados humilhou-se profundamente e orou a Jeová, recebendo o perdão completo e a restauração do favor divino.",
-                mauExemplo: "O escravo impiedoso da ilustração de Jesus, que após ter uma dívida impagável perdoada pelo rei, recusou-se a perdoar uma pequena quantia devida por seu conservo.",
-                sobreJeova: "Jeová é singular em Sua misericórdia; quando Ele perdoa, não guarda ressentimento nem volta a cobrar os pecados apagados.",
-                paraMeditacao: "Aceito com gratidão o perdão completo de Jeová quando me arrependo, sem ficar preso a sentimentos excessivos de culpa? Esforço-me para imitar a disposição perdoadora de Jeová ao lidar com os irmãos?",
-                aplicacaoPessoal: "Agradecer a Jeová pelo seu perdão amplo e perdoar de coração qualquer irmão que tenha cometido uma falha contra mim.",
-                aplicacaoMinisterio: "Encorajar pessoas angustiadas por erros do passado, mostrando em Isaías 55:7 que Jeová está pronto a perdoar amplamente todos os que se voltam para Ele.",
-                fraseImpacto: "Quando Jeová perdoa, ele apaga o pecado por completo e restaura plenamente nossa amizade com ele!",
-                videoTitle: "Aprenda com as Boas Qualidades de Pedro",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwbvod26_12_VIDEO"
-            },
-            {
-                date: "2026-12-12",
-                displayDate: "12 de Dezembro de 2026",
-                textoBiblicoRef: "Atos 10:42",
-                textoBiblico: "Ele ordenou que pregássemos ao povo e déssemos um testemunho cabal.",
-                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/44/10#v=44010042",
-                termoPesquisaSugerido: "Sucesso no ministério testemunho cabal",
-                examine: "O sucesso do nosso ministério não depende de as pessoas mostrarem interesse na nossa mensagem. Por quê? Porque já estamos fazendo o que Jeová e seu Filho querem que façamos. Mesmo quando não encontramos alguém para conversar ou as pessoas não querem nos ouvir, podemos ter a alegria de saber que estamos agradando a nosso Pai celestial. (Pro. 27:11) Nós ficamos muito felizes quando alguém encontra uma pessoa interessada na pregação. A Sentinela comparou a pregação ao trabalho de procurar uma criança perdida. Muitos se envolvem no trabalho de busca e procuram em vários lugares. Daí, quando finalmente a criança é encontrada, todo mundo fica muito feliz, e não apenas a pessoa que a encontrou. Da mesma forma, todos nós estamos envolvidos no trabalho de pregar e ajudamos a cobrir o território de nossa congregação. E todos nós ficamos muito felizes quando alguém começa a assistir às reuniões.",
-                examineFonte: "w24.04 18 §§ 13-14",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.04+18",
-                resumo: "Nosso verdadeiro sucesso na pregação é medido pela nossa fidelidade e obediência em dar testemunho, e cada pessoa sincera encontrada é motivo de alegria coletiva para toda a congregação.",
-                comentario: "Trabalhar o território em equipe é como uma operação de resgate: cada publicador que cobre sua quadra contribui para o resultado final, alegrando o coração de Jeová independentemente da reação imediata dos moradores.",
-                curiosidade: "A expressão 'testemunho cabal' traduz um termo grego que significa 'testificar completamente' ou 'dar um testemunho completo', indicando um esforço minucioso e abrangente para informar as pessoas.",
-                bomExemplo: "O profeta Jeremias e Noé, que pregaram fielmente durante décadas apesar da indiferença da maioria das pessoas, mantendo a aprovação e a alegria de Jeová.",
-                mauExemplo: "O profeta Jonas em sua primeira designação, que tentou fugir da responsabilidade de pregar em Nínive por receio da reação dos habitantes.",
-                sobreJeova: "Jeová valoriza cada hora e cada passo que damos no ministério por amor a Ele, alegrando-Se com a nossa obediência leal.",
-                paraMeditacao: "Mantenho a alegria no campo mesmo quando poucos moradores estão em casa ou mostram interesse? Alegro-me junto com os irmãos quando alguém na congregação inicia um estudo bíblico?",
-                aplicacaoPessoal: "Participar regularmente na cobertura do território da congregação com entusiasmo, celebrando cada fruto alcançado pelos irmãos.",
-                aplicacaoMinisterio: "Persistir em visitar casas onde antes não havia ninguém ou onde houve pouca receptividade, sabendo que as circunstâncias das pessoas mudam.",
-                fraseImpacto: "O sucesso na pregação não depende de quantos escutam, mas da nossa fidelidade em dar testemunho!",
-                videoTitle: "Não desista de pregar — as circunstâncias mudam",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb-089_15_VIDEO"
-            },
-            {
-                date: "2026-12-13",
-                displayDate: "13 de Dezembro de 2026",
-                textoBiblicoRef: "Atos 13:48",
-                textoBiblico: "Todos os que tinham a disposição correta para com a vida eterna se tornaram crentes.",
-                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/44/13#v=44013048",
-                termoPesquisaSugerido: "Disposição correta pregação urgência",
-                examine: "Ficamos empolgados só de pensar no que vai acontecer no futuro! Com as bênçãos de Jeová, esperamos que muito mais pessoas aceitem a verdade antes de a grande tribulação começar. Mas também ficamos animados de saber que, mesmo durante a grande tribulação, mais pessoas talvez decidam sair do mundo de Satanás e se juntar a nós em louvar a Jeová! Enquanto isso, temos muitas coisas para fazer. Nós temos o privilégio de participar num trabalho que nunca mais se repetirá: a pregação das boas novas do Reino de Deus por toda a Terra. Ao mesmo tempo, temos que continuar avisando às pessoas que o fim deste mundo mau está bem perto. Queremos continuar pregando por amor — amor às boas novas, amor às pessoas e, acima de tudo, amor a Jeová e seu nome. Vamos continuar pregando com zelo e senso de urgência até que Jeová diga: “Pronto, a pregação acabou!”",
-                examineFonte: "w24.05 19 §§ 14-16",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.05+19",
-                resumo: "Participamos hoje de uma obra única e irrepetível de pregação e aviso, motivados pelo amor a Jeová e às pessoas, até que Deus determine o encerramento dessa comissão.",
-                comentario: "Saber que Jeová continua atraindo os de disposição correta agora — e que até mesmo durante a grande tribulação alguns poderão tomar posição ao lado da verdade — enche nosso ministério de entusiasmo e propósito.",
-                curiosidade: "Em Antioquia da Pisídia, quando os judeus rejeitaram a mensagem de Paulo e Barnabé, os gentios da cidade alegraram-se imensamente ao saber que a salvação estava aberta a todas as nações, tornando-se crentes em grande número.",
-                bomExemplo: "Os apóstolos Paulo e Barnabé em Antioquia da Pisídia, que falaram com ousadia e alegria aos que tinham disposição correta, fazendo com que a palavra de Jeová se espalhasse por toda a região.",
-                mauExemplo: "Os judeus opositores de Antioquia da Pisídia, que ficaram cheios de ciúme ao ver as multidões ouvindo as boas novas e passaram a blasfemar contra a mensagem de salvação.",
-                sobreJeova: "Jeová é compassivo e paciente; Ele deseja que o maior número possível de pessoas tenha a oportunidade de conhecer a verdade e alcançar a vida eterna.",
-                paraMeditacao: "Encaro a pregação como um privilégio irrepetível? O amor a Jeová e às pessoas é o principal combustível do meu zelo no campo?",
-                aplicacaoPessoal: "Avaliar minha rotina semanal para dar prioridade à obra de pregação e ensino enquanto ainda há tempo antes da grande tribulação.",
-                aplicacaoMinisterio: "Abordar todas as pessoas sem preconceito, pois somente Jeová conhece quem possui a disposição correta para com a vida eterna.",
-                fraseImpacto: "Pregamos com zelo e amor em uma obra que nunca mais se repetirá na história!",
-                videoTitle: "Continue a dar fruto",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwbvod25_3_VIDEO"
-            },
-            {
-                date: "2026-12-14",
-                displayDate: "14 de Dezembro de 2026",
-                textoBiblicoRef: "1 Pedro 5:5",
-                textoBiblico: "Revistam-se de humildade uns para com os outros, porque Deus se opõe aos arrogantes, mas concede bondade imerecida aos humildes.",
-                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/60/5#v=60005005",
-                termoPesquisaSugerido: "Revestir-se de humildade Jesus pés",
-                examine: "Na noite antes de sua morte, Jesus ensinou a Pedro e aos outros apóstolos uma importante lição de humildade. Ele fez algo que normalmente era feito por um escravo, e isso deve ter deixado os apóstolos muito impressionados. A Bíblia diz que Jesus tirou sua capa, amarrou uma toalha na cintura, colocou água na bacia e começou a lavar os pés deles. (João 13:4, 5) Jesus lavou os pés dos 12 apóstolos, incluindo de Judas, que mais tarde o trairia. Deve ter demorado um certo tempo para fazer isso, mas Jesus foi humilde e completou a tarefa. Depois ele explicou com paciência: “Vocês entendem o que eu lhes fiz? Vocês me chamam de ‘Instrutor’ e ‘Senhor’, e estão certos, pois eu sou mesmo. Portanto, se eu, o Senhor e Instrutor, lavei os seus pés, vocês também devem lavar os pés uns dos outros.” — João 13:12-14.",
-                examineFonte: "w25.03 10 §§ 9-11",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w25.03+10",
-                resumo: "Ao lavar os pés dos seus apóstolos na noite anterior à sua morte, Jesus estabeleceu o padrão supremo de humildade prática e serviço abnegado que deve caracterizar todos os cristãos.",
-                comentario: "A verdadeira grandeza cristã manifesta-se na disposição de realizar tarefas humildes em benefício dos irmãos, sem buscar posição, privilégios ou reconhecimento pessoal.",
-                curiosidade: "Na Palestina do primeiro século, como as pessoas usavam sandálias abertas em estradas empoeiradas, lavar os pés dos convidados era uma tarefa básica de hospitalidade geralmente designada ao escravo de posição mais baixa da casa.",
-                bomExemplo: "Jesus Cristo, que mesmo sendo o Filho unigênito de Deus e o futuro Rei do Reino, cingiu-se com uma toalha para servir humildemente aos seus discípulos.",
-                mauExemplo: "Os apóstolos momentos antes daquela refeição, quando haviam discutido sobre qual deles parecia ser o maior, deixando de tomar a iniciativa de lavar os pés uns dos outros.",
-                sobreJeova: "Jeová detesta o orgulho e a arrogância, mas derrama Sua bondade imerecida e aprovação sobre aqueles que cultivam genuína humildade.",
-                paraMeditacao: "Estou disposto a realizar tarefas discretas ou humildes na congregação e no Salão do Reino sem esperar elogios? Trato todos os irmãos com respeito e modéstia?",
-                aplicacaoPessoal: "Oferecer-me voluntariamente para ajudar na limpeza e manutenção do Salão do Reino ou em necessidades práticas de irmãos idosos e enfermos.",
-                aplicacaoMinisterio: "Demonstrar humildade e respeito genuíno ao conversar com pessoas de todas as classes sociais e formações no serviço de campo.",
-                fraseImpacto: "A humildade que se dispõe a servir em tarefas simples atrai a bondade imerecida de Deus!",
-                videoTitle: "Continue sempre mostrando a verdadeira humildade",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb-096_14_VIDEO"
-            },
-            {
                 date: "2026-12-15",
                 displayDate: "15 de Dezembro de 2026",
                 textoBiblicoRef: "Salmo 73:24",
                 textoBiblico: "Tu me guias com os teus conselhos, e depois me conduzirás à glória.",
                 linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/19/73#v=19073024",
-                termoPesquisaSugerido: "Conselhos de Jeová Salmo 73",
+                termoPesquisaSugerido: "Conselhos Jeová",
                 examine: "Por causa do mundo em que vivemos, não é nada fácil continuar achegados a Jeová. Muitos até mesmo dizem que Deus não existe. E muitas vezes parece que aqueles que não se importam com Deus têm uma vida boa. Quando vemos isso acontecer, nossa fé pode ser testada. É verdade que não vamos chegar a ponto de negar a existência de Jeová, mas podemos começar a duvidar de que ele realmente vai nos ajudar. O escritor do Salmo 73 passou por essa situação. As pessoas ao redor dele simplesmente ignoravam as leis de Deus e se davam bem. Por causa disso, ele começou a questionar se valia mesmo a pena continuar servindo a Jeová. (Sal. 73:11-13) O que ajudou o salmista a mudar de opinião? Ele meditou no que aconteceria com aqueles que se esquecem de Jeová. (Sal. 73:18, 19, 27) Ele também parou para pensar em todos os benefícios de servir a Deus. Nós também podemos pensar em todas as bênçãos que Jeová já nos deu.",
                 examineFonte: "w24.06 25 §§ 16-17",
                 examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.06+25",
@@ -703,7 +528,7 @@
                 textoBiblicoRef: "Hebreus 13:5",
                 textoBiblico: "Que o seu modo de vida seja livre do amor ao dinheiro.",
                 linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/58/13#v=58013005",
-                termoPesquisaSugerido: "Livre do amor ao dinheiro generosidade",
+                termoPesquisaSugerido: "Amor dinheiro generosidade",
                 examine: "Nos tempos bíblicos, alguns se aproveitavam daqueles que eram pobres emprestando dinheiro com juros tão altos que eles não conseguiriam pagar. Além disso, alguns juízes aceitavam suborno para condenar pessoas inocentes. Mas Jeová odeia quando as pessoas fazem essas coisas. (Eze. 22:12) Seria bom pararmos para pensar em qual é o nosso ponto de vista sobre o dinheiro. Pergunte-se: ‘Será que eu fico pensando em dinheiro e em tudo que eu poderia comprar? Se alguém me empresta dinheiro, será que eu demoro para pagar achando que não vai fazer falta para a outra pessoa? Eu me sinto mais importante que outros só porque tenho mais dinheiro? Eu tenho dificuldade em ser generoso com outros? Será que eu acho que alguém é materialista só porque tem dinheiro? Eu tenho mais amizade com pessoas ricas e dou pouca atenção para os pobres?’ Se quisermos continuar sendo amigos de Jeová, devemos ter cuidado para não amarmos o dinheiro. Jeová nunca vai nos abandonar se amarmos mais a ele do que o dinheiro!",
                 examineFonte: "w24.06 12-13 §§ 17-18",
                 examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.06+12",
@@ -726,7 +551,7 @@
                 textoBiblicoRef: "Salmo 119:101",
                 textoBiblico: "Recuso-me a andar em um caminho mau, para guardar a tua palavra.",
                 linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/19/119#v=19119101",
-                termoPesquisaSugerido: "Odiar o mal amar o bem Salmo 119",
+                termoPesquisaSugerido: "Odiar mal bem",
                 examine: "Para nos proteger das tentações, precisamos alimentar os pensamentos bons. Se aprendermos a ‘odiar o mal e amar o bem’, estaremos fortalecendo nossa determinação de fazer o que é certo. (Amós 5:15) Quando nos concentramos em fazer o que é certo, ficamos mais fortes para resistir a uma tentação. Devemos estar ocupados com atividades espirituais. Quando assistimos às reuniões e participamos na pregação, fortalecemos nosso desejo de agradar a Jeová. (Mat. 28:19, 20; Heb. 10:24, 25) Ao ler, estudar e meditar na Palavra de Deus, fortalecemos nosso amor pelo que é bom e nosso ódio pelo que é mau. (Jos. 1:8; Sal. 1:2, 3; 119:97) Lembre-se do que Jesus disse a seus discípulos: “Orem continuamente para que não caiam em tentação.” (Mat. 26:41) Sendo assim, vamos usar a ajuda que Jeová nos dá e fortalecer nossa decisão de agradá-lo. — Tia. 4:8.",
                 examineFonte: "w24.07 17 §§ 14-16",
                 examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.07+17",
@@ -772,7 +597,7 @@
                 textoBiblicoRef: "Romanos 12:5",
                 textoBiblico: "Individualmente, somos membros que pertencem uns aos outros.",
                 linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/45/12#v=45012005",
-                termoPesquisaSugerido: "Cada membro importante congregação",
+                termoPesquisaSugerido: "Membros congregação valor",
                 examine: "Alguns irmãos acham que não têm nenhuma habilidade especial que possa ser usada na congregação. Se você pensa assim, não fique desanimado. Com certeza, você tem qualidades que podem ser muito úteis. O que você acha de ler as palavras de Paulo em 1 Coríntios 12:12-30 e orar sobre isso? Nesse texto, Paulo deixa claro que cada servo de Jeová — e isso inclui você — é muito importante e necessário para a congregação. Então, faça o que estiver ao seu alcance para servir a Jeová e para ajudar os irmãos. Pode ter certeza que, quando os anciãos forem dar alguma designação para você, eles vão levar em conta o que você consegue fazer. (Rom. 12:4-8) Todo cristão deve fortalecer sua amizade com Jeová, estar disposto a servir outros com alegria e dar um bom exemplo na sua conduta.",
                 examineFonte: "w24.11 17 §§ 12-13",
                 examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.11+17",
@@ -795,7 +620,7 @@
                 textoBiblicoRef: "1 Samuel 1:10",
                 textoBiblico: "Ela começou a orar a Jeová e a chorar sem parar.",
                 linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/9/1#v=9001010",
-                termoPesquisaSugerido: "Ana oração lágrimas consolo Jeová",
+                termoPesquisaSugerido: "Ana oração consolo",
                 examine: "Ana enfrentou vários problemas que a fizeram derramar lágrimas de tristeza. Um desses problemas era que o marido de Ana tinha outra esposa, chamada Penina, que a odiava. Como se isso já não bastasse, Ana não podia ter filhos, enquanto Penina tinha vários filhos. (1 Sam. 1:1, 2) Penina passava o tempo todo humilhando Ana porque ela era estéril. Ana ficou tão triste que “ela chorava e não comia”, e o seu coração ficou ‘muito angustiado’. (1 Sam. 1:6, 7, 10) O que Ana fez para se sentir melhor? Uma coisa que a ajudou foi ir até o centro da adoração pura, o tabernáculo. Lá, ela implorou para Jeová ‘olhar para a sua aflição e se lembrar dela’. (1 Sam. 1:11) Jeová viu o sofrimento dela, ouviu o seu choro e depois a abençoou dando filhos a ela. — 1 Sam. 1:19, 20; 2:21.",
                 examineFonte: "w24.12 21 §§ 5-7",
                 examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.12+21",
@@ -811,122 +636,378 @@
                 fraseImpacto: "Quando derramamos nossas lágrimas diante de Jeová em oração, Ele ouve o nosso clamor e nos dá paz!",
                 videoTitle: "Que o meu clamor por ajuda te alcance",
                 videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwbmw_201511_1_VIDEO"
+            },
+            {
+                date: "2026-12-21",
+                displayDate: "21 de Dezembro de 2026",
+                textoBiblicoRef: "Provérbios 8:31",
+                textoBiblico: "Minha maior alegria eram os filhos dos homens.",
+                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/20/8#v=20008031",
+                termoPesquisaSugerido: "Jesus amor pessoas",
+                examine: "O resgate nos ensina que Jesus se preocupa muito com as pessoas, principalmente com seus discípulos. (João 13:1) Por exemplo, Jesus sabia que passaria por muitas coisas difíceis, incluindo uma morte dolorosa. Mas ele não via as coisas que precisava fazer aqui na Terra apenas como uma série de tarefas que Jeová tinha dado. Pelo contrário, Jesus se dedicou de todo o coração a pregar às pessoas, ensiná-las e ajudá-las. Até no último dia de sua vida, ele lavou os pés dos apóstolos e deu a eles as instruções e o encorajamento que precisavam. (João 13:12-15) E até quando estava pendurado na estaca, Jesus tirou tempo para dar uma esperança ao criminoso que estava ao seu lado e para pedir a João que cuidasse de sua mãe. (Luc. 23:42, 43; João 19:26, 27) Fica claro que Jesus mostrou profundo amor pelas pessoas, não só por entregar sua vida, mas também por cada coisa que fez enquanto esteve aqui na Terra.",
+                examineFonte: "w25.01 23 § 11",
+                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w25.01+23",
+                resumo: "Jesus demonstrou intenso carinho pelos humanos não apenas ao entregar sua vida em resgate, mas em cada gesto atencioso e abnegado durante seu ministério e até nos momentos finais na estaca.",
+                comentario: "Para Jesus, servir a humanidade nunca foi uma obrigação mecânica; mesmo sob dor extrema, sua mente estava voltada para consolar outros e cuidar de sua família e de seus discípulos.",
+                curiosidade: "Em Provérbios capítulo 8, Jesus em sua existência pré-humana é personificado como a sabedoria, revelando que desde a criação da humanidade ele já nutria profunda afeição pelos seres humanos.",
+                bomExemplo: "Jesus Cristo, que até mesmo enquanto sofria na estaca de tortura demonstrou compaixão ao assegurar esperança ao malfeitor arrependido e providenciar amparo para sua mãe, Maria.",
+                mauExemplo: "Os líderes religiosos do primeiro século, que impunham fardos pesados sobre o povo sem mover um dedo para ajudá-los com verdadeiro amor.",
+                sobreJeova: "Jeová compartilha do mesmo amor profundo pelos humanos que seu Filho demonstrou, tendo enviado Jesus para salvar a humanidade.",
+                paraMeditacao: "Encaro minhas atividades espirituais e a ajuda aos irmãos como uma alegria genuína, ou apenas como tarefas a cumprir? Lembro-me de cuidar dos outros mesmo quando estou cansado ou enfrentando problemas?",
+                aplicacaoPessoal: "Demonstrar atenção prática aos familiares e irmãos idosos, imitando o cuidado terno que Jesus teve por sua mãe e seus discípulos.",
+                aplicacaoMinisterio: "Pregar com empatia e calor humano, mostrando às pessoas que Jesus e Jeová realmente se importam com cada uma delas.",
+                fraseImpacto: "O amor de Jesus pelos humanos brilhou em cada gesto de sua vida e atingiu o auge no resgate!",
+                videoTitle: "Imite o amor de Jesus",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201809_9_VIDEO"
+            },
+            {
+                date: "2026-12-22",
+                displayDate: "22 de Dezembro de 2026",
+                textoBiblicoRef: "Isaías 53:5",
+                textoBiblico: "Ele sofreu punição para que tivéssemos paz; e, por causa das suas feridas, fomos curados.",
+                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/23/53#v=23053005",
+                termoPesquisaSugerido: "Resgate cura perdão",
+                examine: "A Bíblia usa uma comparação para nos ajudar a entender a sensação de liberdade que vem com o verdadeiro perdão. Ela diz que somos como “escravos do pecado”, mas que, quando Jeová nos perdoa, somos “libertados do pecado”. (Rom. 6:17, 18; Apo. 1:5) O perdão de Jeová nos livra completamente do pecado, e essa é uma sensação maravilhosa! Por causa do resgate que Jeová nos ofereceu por meio do seu Filho, nós fomos, por assim dizer, curados. (1 Ped. 2:24) Da mesma forma que uma pessoa que tem uma doença séria fica extremamente feliz quando é curada, nós também ficamos muito felizes por ter uma relação achegada com Jeová e ter os nossos pecados perdoados. Tudo isso só é possível por causa do resgate. Assim, Jeová nos perdoa, e nós podemos ter uma amizade bem achegada com ele.",
+                examineFonte: "w25.02 11 § 16; 13 § 17",
+                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w25.02+11",
+                resumo: "Por meio do sacrifício de Jesus, Jeová nos liberta da escravidão do pecado e nos cura espiritualmente, permitindo uma amizade íntima e pacífica com Ele.",
+                comentario: "A profecia messiânica de Isaías 53 ilustra que as feridas e o sofrimento de Cristo são o remédio divino que restaura nossa saúde espiritual e nos reconcilia com o Criador.",
+                curiosidade: "Escrita mais de sete séculos antes do nascimento de Jesus, a profecia de Isaías capítulo 53 descreve com precisão impressionante os sofrimentos do Messias e o propósito expiatório de sua morte.",
+                bomExemplo: "O eunuco etíope que, ao ler Isaías capítulo 53 e compreender como aquela profecia se cumpriu em Jesus, prontamente exerceu fé e pediu para ser batizado.",
+                mauExemplo: "Os israelitas incrédulos dos dias de Isaías e de Jesus, que desprezaram o Servo escolhido de Jeová e não deram valor ao sacrifício que traria cura espiritual.",
+                sobreJeova: "Jeová é o Grande Médico espiritual que providenciou a cura definitiva para o pecado e a morte por meio do amoroso sacrifício de seu Filho.",
+                paraMeditacao: "Sinto diariamente a alegria e o alívio de ter sido libertado da escravidão do pecado pelo resgate? Valorizo minha amizade com Jeová como um tesouro precioso?",
+                aplicacaoPessoal: "Agradecer a Jeová em oração pelo perdão dos pecados e viver em harmonia com essa liberdade, rejeitando qualquer prática que desagrade a Deus.",
+                aplicacaoMinisterio: "Usar Isaías 53:5 para explicar aos interessados como a morte de Jesus trouxe paz com Deus e a perspectiva de cura física e espiritual completa.",
+                fraseImpacto: "Pelo sacrifício de Cristo, fomos curados do pecado e ganhamos paz e amizade com Jeová!",
+                videoTitle: "Gratidão pelo resgate",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201904_8_VIDEO"
+            },
+            {
+                date: "2026-12-23",
+                displayDate: "23 de Dezembro de 2026",
+                textoBiblicoRef: "2 Pedro 1:10",
+                textoBiblico: "Se vocês persistirem em fazer essas coisas, não falharão jamais.",
+                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/61/1#v=61001010",
+                termoPesquisaSugerido: "Parábola talentos zelo",
+                examine: "Na parábola dos talentos, Jesus falou sobre dois escravos que foram fiéis ao seu senhor, e de um que não foi. (Mat. 25:14-30) Os dois escravos fiéis representam os cristãos ungidos que são fiéis. O senhor, que é Jesus, os convida a ‘participar da alegria do seu senhor’. Ou seja, eles recebem a sua recompensa nos céus: a primeira ressurreição. (Mat. 25:21, 23; Apo. 20:5b) Por outro lado, o exemplo ruim do escravo preguiçoso deixa um aviso para os ungidos. Como assim? Eles têm que mostrar que trabalham duro e fazem o seu melhor. Na parábola dos talentos, assim como na parábola das virgens, Jesus não estava profetizando que alguns ungidos seriam preguiçosos. Em vez disso, ele estava explicando o que aconteceria se, por acaso, eles perdessem o zelo. Eles iriam falhar “em se assegurar da sua chamada e escolha” e não seriam aprovados para entrar no Reino dos céus.",
+                examineFonte: "w24.09 23 §§ 10, 12; 24 § 13",
+                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.09+23",
+                resumo: "A parábola dos talentos destaca a importância do zelo constante e do trabalho diligente no serviço ao Senhor, advertindo contra a negligência espiritual.",
+                comentario: "Embora a aplicação direta da parábola envolva os cristãos ungidos, o princípio de usar diligentemente nossos recursos e habilidades no serviço a Jeová aplica-se a todos os servos de Deus hoje.",
+                curiosidade: "Nos tempos bíblicos, um talento não era uma simples moeda, mas uma unidade de peso equivalente a cerca de 34 quilogramas de prata ou ouro, representando uma quantia altíssima confiada aos escravos.",
+                bomExemplo: "Os dois escravos diligentes da parábola, que imediatamente negociaram com os talentos recebidos e dobraram o patrimônio do seu senhor, recebendo caloroso elogio.",
+                mauExemplo: "O escravo preguiçoso e indolente, que cavou um buraco na terra e escondeu o talento do seu senhor em vez de fazê-lo produzir frutos.",
+                sobreJeova: "Jeová recompensa generosamente os servos fiéis e diligentes que perseveram em boas obras até o fim.",
+                paraMeditacao: "Estou usando com zelo o tempo, as habilidades e as oportunidades que Jeová me confiou? Mantive meu entusiasmo espiritual firme ao longo dos anos?",
+                aplicacaoPessoal: "Identificar uma área do meu serviço a Jeová em que posso ser mais diligente esta semana e agir com determinação.",
+                aplicacaoMinisterio: "Ajudar os estudantes da Bíblia a compreender que a fé verdadeira é ativa e se demonstra por obras zelosas no serviço a Deus.",
+                fraseImpacto: "A perseverança zelosa no serviço ao Senhor garante nossa aprovação e alegria eterna!",
+                videoTitle: "Continue trabalhando duro para Jeová",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201805_8_VIDEO"
+            },
+            {
+                date: "2026-12-24",
+                displayDate: "24 de Dezembro de 2026",
+                textoBiblicoRef: "Filipenses 1:10",
+                textoBiblico: "Que vocês se certifiquem de quais são as coisas mais importantes.",
+                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/50/1#v=50001010",
+                termoPesquisaSugerido: "Escolher emprego fé",
+                examine: "Todos nós queremos nos sustentar e cuidar das necessidades materiais da nossa família. (Ecl. 7:12; 1 Tim. 5:8) Ao escolher um emprego, é claro que vamos pensar em quanto vamos ganhar. Mas, se essa for a única coisa que levarmos em conta, estaremos andando pela vista. Se andamos pela fé, também vamos pensar em como o emprego que escolhemos poderia afetar nossa amizade com Jeová. Podemos nos perguntar: ‘Nesse emprego, será que eu vou precisar fazer alguma coisa que Jeová odeia?’ (Pro. 6:16-19) ‘Será que eu vou perder reuniões ou ter menos tempo para pregar ou para estudar a Bíblia? Será que eu vou precisar passar muito tempo longe da minha família?’ Se a resposta a uma dessas perguntas for sim, seria sábio não aceitar esse emprego, mesmo que esteja difícil encontrar trabalho. Nós andamos pela fé, por isso, tomamos decisões que mostram nossa confiança de que Jeová vai cuidar de nossas necessidades. — Mat. 6:33; Heb. 13:5.",
+                examineFonte: "w25.03 21 §§ 5-6",
+                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w25.03+21",
+                resumo: "Ao tomar decisões profissionais, andar pela fé significa colocar a amizade com Jeová, as reuniões, a pregação e o bem-estar espiritual da família acima das vantagens financeiras.",
+                comentario: "Escolher um trabalho levando em conta os princípios bíblicos exige confiança real na promessa de Jesus em Mateus 6:33 de que, ao buscarmos primeiro o Reino, Deus suprirá nossas necessidades materiais.",
+                curiosidade: "Em Filipenses 1:10, o verbo grego traduzido como 'certifiquem-se' significa testar algo para distinguir o que é realmente excelente daquilo que é secundário ou prejudicial.",
+                bomExemplo: "Áquila e Priscila, que exerciam a profissão de fabricantes de tendas, mantendo um trabalho honesto que lhes permitia apoiar as reuniões e a pregação junto com o apóstolo Paulo.",
+                mauExemplo: "Demas, que abandonou o apóstolo Paulo e o serviço teocrático porque passou a amar o atual sistema de coisas e seus atrativos materiais.",
+                sobreJeova: "Jeová conhece todas as nossas necessidades materiais e abençoa quem coloca a adoração pura e a família em primeiro lugar.",
+                paraMeditacao: "As minhas decisões sobre trabalho e horários protegem minha presença nas reuniões, meu ministério e o convívio espiritual com minha família?",
+                aplicacaoPessoal: "Avaliar minhas prioridades profissionais e financeiras à luz de Mateus 6:33, mantendo uma vida simples e focada no Reino.",
+                aplicacaoMinisterio: "Encorajar estudantes que enfrentam desafios no emprego a confiar nas promessas de Jeová e fazer ajustes que honrem os princípios da Bíblia.",
+                fraseImpacto: "Quando colocamos as coisas espirituais em primeiro lugar, Jeová cuida de todo o resto!",
+                videoTitle: "Busque primeiro o Reino",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201709_9_VIDEO"
+            },
+            {
+                date: "2026-12-25",
+                displayDate: "25 de Dezembro de 2026",
+                textoBiblicoRef: "Efésios 4:32",
+                textoBiblico: "Sejam bondosos uns com os outros, ternamente compassivos, perdoando liberalmente uns aos outros.",
+                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/49/4#v=49004032",
+                termoPesquisaSugerido: "Paraíso espiritual paz",
+                examine: "Sempre devemos tentar ver nossos irmãos assim como Jeová os vê. Fazemos isso quando nos concentramos nas qualidades deles, e não nas imperfeições, porque afinal, em breve, elas nem vão existir mais. Nós podemos resolver qualquer problema que tenhamos com os irmãos de uma maneira amorosa. Dessa maneira, as pessoas que querem ser tratadas com amor vão querer fazer parte do paraíso espiritual. Por toda a eternidade, nós vamos ser gratos por esse paraíso que Jeová criou especialmente para nós. Se uma pessoa quiser se sentir contente, calma e segura é só fazer parte do paraíso espiritual e nunca sair dele. Mas cuidado! Satanás continua fazendo de tudo para nos enganar e nos tirar de lá. (1 Ped. 5:8; Apo. 12:9) Não vamos deixar que ele faça isso. Queremos fazer o nosso melhor para proteger a beleza, a pureza e a paz que temos no paraíso espiritual.",
+                examineFonte: "w24.04 24-25 §§ 18-19",
+                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.04+24",
+                resumo: "Focar nas boas qualidades dos irmãos, perdoar liberalmente e resolver desentendimentos com amor preserva a paz e a segurança do paraíso espiritual criado por Jeová.",
+                comentario: "Satanás tenta usar pequenos atritos entre irmãos imperfeitos para abalar nossa união; quando escolhemos perdoar com ternura, protegemos a nós mesmos e mantemos o ambiente acolhedor da congregação.",
+                curiosidade: "A expressão grega traduzida como 'perdoando liberalmente' em Efésios 4:32 deriva da mesma raiz da palavra 'graça' ou 'bondade imerecida', indicando um perdão generoso e gratuito, sem exigir compensação.",
+                bomExemplo: "O apóstolo Paulo e Barnabé e Marcos, que mesmo após terem tido um desacordo no passado, superaram a questão e voltaram a trabalhar juntos com apreço mútuo.",
+                mauExemplo: "Evódia e Síntique, duas irmãs zelosas em Filipos que permitiram que um desentendimento pessoal ameaçasse a paz entre elas, precisando ser aconselhadas a 'ter a mesma mentalidade'.",
+                sobreJeova: "Jeová criou um paraíso espiritual seguro para Seu povo e nos ensina a perdoar liberalmente assim como Ele nos perdoa por meio de Cristo.",
+                paraMeditacao: "Tenho procurado enxergar as boas qualidades dos irmãos em vez de focar nas imperfeições deles? Há alguma mágoa que eu precise perdoar liberalmente hoje?",
+                aplicacaoPessoal: "Resolver prontamente qualquer atrito com brandura e elogiar sinceramente as qualidades dos irmãos na congregação.",
+                aplicacaoMinisterio: "Mostrar às pessoas cansadas da hostilidade deste mundo como o amor e o perdão genuínos unem o povo de Jeová em toda a Terra.",
+                fraseImpacto: "Quando focamos nas qualidades dos irmãos e perdoamos com amor, protegemos o nosso paraíso espiritual!",
+                videoTitle: "Proteja a paz e a união da congregação",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201908_11_VIDEO"
+            },
+            {
+                date: "2026-12-26",
+                displayDate: "26 de Dezembro de 2026",
+                textoBiblicoRef: "Mateus 6:33",
+                textoBiblico: "Busquem primeiro o Reino.",
+                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/40/6#v=40006033",
+                termoPesquisaSugerido: "Rotina espiritual filhos",
+                examine: "Os pais podem ajudar seus filhos a desenvolver um forte desejo de servir a Jeová. Mostre pelas suas palavras e pelo seu exemplo que a coisa mais importante na vida deve ser nossa rotina espiritual, ou seja, estudar a Bíblia, ir às reuniões e participar na pregação. Se você não fizer isso, seus filhos podem começar a pensar que ser uma Testemunha de Jeová é apenas seguir a “religião da família”. Por causa disso, eles podem acabar colocando a adoração verdadeira em segundo lugar na vida ou até mesmo parar completamente de servir a Jeová. Mas e se uma pessoa deixou de servir a Jeová, será que ela é um caso perdido? Claro que não. Ela ainda pode se arrepender e voltar a adorar a Jeová da maneira correta. Para fazer isso, talvez ela precise deixar seu orgulho para trás e aceitar a ajuda dos anciãos da congregação. (Tia. 5:14) Para voltar a ter o favor de Jeová, qualquer esforço vale muito a pena!",
+                examineFonte: "w24.07 25 §§ 18-19",
+                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.07+25",
+                resumo: "O exemplo coerente dos pais ao priorizar o estudo, as reuniões e a pregação ensina aos filhos a amar a Jeová de coração, e os que se afastaram sempre podem retornar com humildade.",
+                comentario: "As crianças aprendem o que realmente importa observando as prioridades dos pais; ao mesmo tempo, a misericórdia de Jeová e o apoio amoroso dos anciãos mantêm a porta aberta para quem deseja voltar.",
+                curiosidade: "Em Deuteronômio 6:6, 7, Jeová instruiu os pais israelitas a primeiro terem Suas palavras no próprio coração antes de inculcá-las nos filhos, mostrando que o exemplo genuíno dos pais é o alicerce do ensino.",
+                bomExemplo: "José e Maria, pais terrestres de Jesus, que mantinham uma rotina espiritual fiel e levavam regularmente a família para adorar a Jeová em Jerusalém.",
+                mauExemplo: "O rei Ezequias em seus últimos anos ou reis infiéis de Judá que não transmitiram a seus filhos o mesmo zelo pela adoração pura de Jeová.",
+                sobreJeova: "Jeová deseja que famílias inteiras O sirvam com alegria e está sempre pronto a acolher de volta quem se arrepende com humildade.",
+                paraMeditacao: "As minhas atitudes diárias mostram claramente aos mais jovens que servir a Jeová é a maior alegria e prioridade da minha vida?",
+                aplicacaoPessoal: "Manter firme a rotina de estudo pessoal, Adoração em Família, reuniões e pregação, dando um exemplo alegre e coerente.",
+                aplicacaoMinisterio: "Incentivar pessoas afastadas ou inativas que encontramos no território ou na família a buscar a ajuda amorosa dos anciãos e voltar para Jeová.",
+                fraseImpacto: "O exemplo vivo dos pais ao buscar primeiro o Reino planta no coração dos filhos o amor verdadeiro por Jeová!",
+                videoTitle: "Ensine seus filhos a amar a Jeová",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201807_10_VIDEO"
+            },
+            {
+                date: "2026-12-27",
+                displayDate: "27 de Dezembro de 2026",
+                textoBiblicoRef: "1 Coríntios 6:18",
+                textoBiblico: "Fujam da imoralidade sexual!",
+                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/46/6#v=46006018",
+                termoPesquisaSugerido: "Namoro limites pureza",
+                examine: "Como agradar a Jeová no namoro? Com o passar do tempo, o que vocês sentem um pelo outro vai ficar mais forte. Como vocês podem evitar fazer coisas que desagradem a Jeová? Não conversem sobre coisas imorais, não fiquem sozinhos num lugar isolado nem bebam demais. (Efé. 5:3) Essas coisas podem aumentar o desejo sexual, e vai ser mais difícil fazer o que agrada a Jeová. Então, o que acham de sempre conversar sobre como manter o respeito um pelo outro e por Jeová? (Pro. 22:3) Algumas demonstrações de carinho podem ser apropriadas conforme o amor de vocês aumenta. Mas, se a paixão começar a ficar muito forte, pode ser difícil pensar com clareza sobre a outra pessoa e tomar uma boa decisão sobre o casamento. (Cân. 1:2; 2:6) As demonstrações de afeto podem fazer com que você perca o controle da situação e acabe fazendo algo que desagrade a Jeová. (Pro. 6:27) Então, já no começo do namoro, conversem sobre que limites vocês vão colocar levando em conta os princípios da Bíblia. — 1 Tes. 4:3-7.",
+                examineFonte: "w24.05 29 §§ 10-11",
+                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.05+29",
+                resumo: "Estabelecer limites claros desde o início do namoro, evitando isolamento, conversas impróprias e excessos, protege a pureza moral e permite uma decisão sábia sobre o casamento.",
+                comentario: "Fugir da imoralidade sexual exige prudência antecipada; quando o casal respeita os padrões de Jeová durante o namoro, constrói o casamento sobre uma base de respeito mútuo e consciência limpa.",
+                curiosidade: "O verbo grego traduzido como 'fujam' em 1 Coríntios 6:18 está no tempo presente imperativo, indicando uma ação contínua e imediata de correr para longe de qualquer situação moralmente perigosa.",
+                bomExemplo: "A jovem sulamita do livro de Cântico de Salomão, que manteve sua castidade e domínio próprio, sendo comparada a uma 'muralha' firme em seus princípios.",
+                mauExemplo: "Sansão, que ignorou os avisos e colocou-se repetidamente em situações de vulnerabilidade emocional e moral, sofrendo consequências dolorosas.",
+                sobreJeova: "Jeová estabelece padrões morais elevados porque nos ama e quer nos proteger da dor emocional e espiritual causada pela imoralidade.",
+                paraMeditacao: "Tenho sido prudente em evitar ambientes, entretenimentos ou situações que possam enfraquecer minha determinação de manter a pureza moral?",
+                aplicacaoPessoal: "Aplicar o princípio de Provérbios 22:3 identificando antecipadamente qualquer situação de risco e estabelecendo limites claros que honrem a Jeová.",
+                aplicacaoMinisterio: "Ajudar jovens e casais no ministério a ver como os padrões morais da Bíblia promovem respeito verdadeiro e relacionamentos duradouros.",
+                fraseImpacto: "Estabelecer limites bíblicos desde o início protege o coração, preserva a pureza e honra a Jeová!",
+                videoTitle: "Como ter um namoro honroso",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201811_8_VIDEO"
+            },
+            {
+                date: "2026-12-28",
+                displayDate: "28 de Dezembro de 2026",
+                textoBiblicoRef: "Mateus 5:37",
+                textoBiblico: "Deixem que a sua palavra “sim” signifique sim, e o seu “não”, não.",
+                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/40/5#v=40005037",
+                termoPesquisaSugerido: "Confiável cumprir promessas",
+                examine: "Nós queremos que os outros sintam que podem contar com a nossa ajuda quando passam por dificuldades. (Pro. 17:17) Mas o que podemos fazer para que os irmãos saibam que somos confiáveis? Podemos nos esforçar para imitar a Jeová todos os dias; por exemplo, cumprindo o que nós prometemos e sendo pontuais. Anciãos de confiança são um presente para a congregação. De que maneira? Quando os irmãos sabem que sempre podem contar com os anciãos, eles ficam mais tranquilos e se sentem amados. E os irmãos vão confiar ainda mais nos anciãos quando eles dão conselhos usando a Bíblia e nossas publicações, e não a própria opinião. Além disso, os irmãos procuram os anciãos que sabem guardar assuntos confidenciais e cumprem o que prometem.",
+                examineFonte: "w24.06 30 §§ 14-15",
+                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.06+30",
+                resumo: "Cumprir a palavra dada, ser pontual, guardar confidências e basear os conselhos estritamente na Bíblia torna-nos cristãos confiáveis e fortalece a segurança da congregação.",
+                comentario: "A confiabilidade é uma qualidade essencial que reflete a fidelidade do próprio Jeová; quando nossa palavra é firme e discreta, promovemos tranquilidade e confiança mútua entre os irmãos.",
+                curiosidade: "Nos dias de Jesus, muitas pessoas faziam juramentos elaborados usando o céu, a terra ou Jerusalém para tentar dar credibilidade às suas palavras, mas Jesus ensinou que a honestidade diária de um cristão torna esses artifícios desnecessários.",
+                bomExemplo: "O profeta Daniel, que era tão digno de confiança e íntegro em suas responsabilidades que nem mesmo seus inimigos conseguiram encontrar qualquer negligência ou falha nele.",
+                mauExemplo: "Ananias e Safira, que agiram com duplicidade e falta de sinceridade perante os apóstolos e o espírito santo, perdendo a confiança e a vida.",
+                sobreJeova: "Jeová é o Deus da verdade que nunca falha em Suas promessas e guarda com lealdade a confiança de todos os que se chegam a Ele.",
+                paraMeditacao: "Sou conhecido na família e na congregação como alguém pontual, discreto e que cumpre fielmente o que promete?",
+                aplicacaoPessoal: "Revisar meus compromissos e horários desta semana para honrar cada palavra dada com pontualidade e discrição.",
+                aplicacaoMinisterio: "Cumprir rigorosamente os combinados feitos com os moradores e estudantes da Bíblia ao marcar revisitas e estudos.",
+                fraseImpacto: "A verdadeira confiabilidade nasce quando nossas ações honram fielmente cada palavra que dizemos!",
+                videoTitle: "Seja alguém de confiança",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201906_9_VIDEO"
+            },
+            {
+                date: "2026-12-29",
+                displayDate: "29 de Dezembro de 2026",
+                textoBiblicoRef: "Isaías 26:3",
+                textoBiblico: "Tu lhes darás contínua paz, porque é em ti que eles confiam.",
+                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/23/26#v=23026003",
+                termoPesquisaSugerido: "Paz interior confiança",
+                examine: "É verdade que hoje não podemos esperar que Jeová elimine todos os nossos problemas. Mas nós podemos sim contar com ele para nos ajudar e nos apoiar. (Sal. 41:3) Usando o seu espírito santo, Jeová nos dá força, sabedoria e paz interior para lidar com qualquer situação. (Pro. 18:14; Fil. 4:13) Outra maneira de Jeová nos fortalecer é por meio da nossa esperança de que todas as doenças serão eliminadas e ninguém mais ficará doente. (Isa. 33:24) Jeová deixou na Bíblia muitos textos que nos tranquilizam e nos animam quando enfrentamos situações ruins. (Rom. 15:4) Veja o exemplo de uma irmã na África que chorava muito por ter sido diagnosticada com câncer. Ela conta: “Um texto que é muito consolador para mim é o de Isaías 26:3. Esse versículo me lembra que Jeová pode nos dar uma paz interior que nos ajuda a controlar nossa reação ao lidar com desafios.” Existe algum texto que te tranquiliza quando você está enfrentando uma situação muito difícil e que parece não ter saída?",
+                examineFonte: "w24.12 24 §§ 17-18",
+                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.12+24",
+                resumo: "Embora ainda enfrentemos doenças e aflições neste sistema, confiar plenamente em Jeová por meio da oração, do espírito santo e das promessas bíblicas nos concede contínua paz interior.",
+                comentario: "A paz que Jeová oferece não depende da ausência imediata de problemas, mas da certeza de que Ele nos sustenta agora e em breve eliminará todas as enfermidades para sempre.",
+                curiosidade: "No texto hebraico original de Isaías 26:3, a palavra 'paz' (shalóm) aparece repetida duas vezes ('shalóm shalóm'), um recurso idiomático hebraico para enfatizar uma paz completa, profunda e ininterrupta.",
+                bomExemplo: "O apóstolo Paulo, que mesmo enfrentando um 'espinho na carne' e diversas tribulações, encontrou consolo e serenidade no poder de Deus que se aperfeiçoa na fraqueza.",
+                mauExemplo: "O rei Asa em seus últimos anos, que ao contrair uma doença grave nos pés deixou de buscar a ajuda de Jeová e confiou exclusivamente nos médicos humanos.",
+                sobreJeova: "Jeová é o Deus de todo o consolo que nos fortalece com Seu espírito santo e nos sustenta no leito de enfermidade.",
+                paraMeditacao: "Quais versículos bíblicos eu tenho guardados no coração para ler e meditar quando enfrento ansiedade ou problemas de saúde?",
+                aplicacaoPessoal: "Escolher e anotar dois ou três textos bíblicos consoladores, como Isaías 26:3 e Filipenses 4:6, 7, para reler e meditar em momentos de aflição.",
+                aplicacaoMinisterio: "Levar o consolo de Isaías 33:24 e Isaías 26:3 às pessoas que sofrem com doenças crônicas ou preocupações, mostrando o cuidado amoroso de Deus.",
+                fraseImpacto: "A confiança plena em Jeová acalma o coração e nos dá uma paz que nenhuma tempestade pode tirar!",
+                videoTitle: "Jeová dá paz aos que confiam nele",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_202003_8_VIDEO"
+            },
+            {
+                date: "2026-12-30",
+                displayDate: "30 de Dezembro de 2026",
+                textoBiblicoRef: "Lucas 15:20",
+                textoBiblico: "Enquanto ele ainda estava longe, seu pai o avistou e teve pena; então correu, e o abraçou e beijou ternamente.",
+                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/42/15#v=42015020",
+                termoPesquisaSugerido: "Filho pródigo compaixão",
+                examine: "Os anciãos se esforçam para mostrar uma atitude perdoadora com aqueles que se afastaram da congregação. Eles querem que a ovelhinha perdida volte para casa. (Luc. 15:22-24, 32) Quando um pecador se arrepende, Jeová, Jesus e os anjos ficam muito felizes, e é assim que toda a congregação também se sente! (Luc. 15:7) Fica claro que Jeová não aceita que um pecador continue na congregação se ele não se arrepender. Mas isso não significa que Jeová vira as costas para ele. Jeová quer que ele retorne. Oseias 14:4 deixa claro como Jeová se sente com relação aos pecadores que se arrependem. Jeová diz: “Vou curá-los da sua infidelidade. Vou amá-los de livre e espontânea vontade, porque a minha ira se afastou.” Os anciãos, sabendo quais são os sentimentos de Jeová, vão ficar atentos a qualquer sinal de que a pessoa está começando a se arrepender. E, para aqueles que abandonaram a Jeová, essas palavras são uma garantia de que ele os ama muito e quer que retornem para a congregação o quanto antes.",
+                examineFonte: "w24.08 28 §§ 8-9",
+                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.08+28",
+                resumo: "Assim como o pai amoroso da parábola do filho pródigo, Jeová aguarda ansiosamente o retorno dos que se afastaram e os acolhe com terna compaixão e perdão completo.",
+                comentario: "A alegria no céu e na congregação quando uma ovelha perdida retorna reflete o coração compassivo de Jeová, que nunca desiste de desejar a recuperação espiritual de seus filhos.",
+                curiosidade: "Na cultura judaica do primeiro século, era considerado pouco digno para um chefe de família idoso correr em público erguendo suas vestes longas; o gesto do pai na parábola de Jesus enfatiza o amor urgente e sem reservas de Jeová.",
+                bomExemplo: "O pai da parábola de Jesus em Lucas 15, que avistou seu filho de longe, correu ao seu encontro e o recebeu com abraços, beijos e festa.",
+                mauExemplo: "O filho mais velho da mesma parábola, que ficou ressentido e recusou-se a entrar na festa para celebrar o retorno do seu irmão arrependido.",
+                sobreJeova: "Jeová é um Pai amoroso que observa o horizonte esperando o retorno de quem se afastou e está pronto a curar sua infidelidade de livre vontade.",
+                paraMeditacao: "Reflito a alegria e a misericórdia de Jeová quando alguém que estava afastado volta para a congregação? Oro por aqueles que deixaram de servir a Deus?",
+                aplicacaoPessoal: "Acolher com caloroso amor cristão qualquer pessoa readmitida ou que esteja voltando a assistir às reuniões no Salão do Reino.",
+                aplicacaoMinisterio: "Compartilhar Lucas 15:20 e Oseias 14:4 com pessoas que já estudaram ou serviram a Jeová no passado, assegurando-lhes que Ele as ama e deseja seu retorno.",
+                fraseImpacto: "Jeová nunca vira as costas para quem deseja voltar: Ele corre ao encontro do arrependido com abraços de amor!",
+                videoTitle: "Volte para Jeová",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201606_3_VIDEO"
+            },
+            {
+                date: "2026-12-31",
+                displayDate: "31 de Dezembro de 2026",
+                textoBiblicoRef: "Colossenses 3:15",
+                textoBiblico: "Mostrem-se gratos.",
+                linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/51/3#v=51003015",
+                termoPesquisaSugerido: "Generosidade alegria dar",
+                examine: "Reconhecemos que nem sempre as pessoas vão dar valor ao que fazemos. Algumas vezes, podemos perceber que a pessoa não deu o mínimo valor ao tempo, energia ou recursos que gastamos. Se isso acontecer, o que podemos fazer para não perder a alegria? Lembre-se, a nossa felicidade não depende de as pessoas darem ou não valor ao que fazemos. (Atos 20:35) Nós ainda podemos escolher ajudar outros, mesmo que eles não sejam gratos por isso. Como? Concentre-se em imitar a Jeová. Jeová dá coisas boas às pessoas, apesar de nem sempre elas serem gratas por isso. (Mat. 5:43-48) Jeová promete que, se fizermos coisas boas pelos outros ‘sem esperar nada de volta, a nossa recompensa será grande’. (Luc. 6:35) Então não fique desapontado se a pessoa nem sequer agradecer o que você fez. Jeová vai nos recompensar pelas coisas boas que fazemos por outros e por ‘darmos com alegria’. — 2 Cor. 9:7; Pro. 19:17.",
+                examineFonte: "w24.09 29 §§ 14-16",
+                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.09+29",
+                resumo: "Nossa alegria em fazer o bem não depende do reconhecimento humano, pois imitamos a generosidade de Jeová e sabemos que Ele mesmo nos recompensará por darmos com alegria.",
+                comentario: "Ao encerrar o ano meditando na generosidade divina, lembramos que Jeová faz o sol nascer sobre justos e injustos e jamais se esquece de qualquer ato de bondade praticado em favor do próximo.",
+                curiosidade: "Em Provérbios 19:17, a Bíblia afirma que quem mostra favor ao de condição humilde 'empresta a Jeová', indicando que o próprio Criador assume a responsabilidade de recompensar generosamente tal bondade.",
+                bomExemplo: "O apóstolo Paulo, que se dispôs a gastar e ser completamente gasto pelas almas dos irmãos em Corinto, mesmo quando alguns não retribuíam seu amor na mesma medida.",
+                mauExemplo: "Os nove leprosos curados por Jesus que seguiram seu caminho sem voltar para agradecer a Deus e a Jesus pela cura milagrosa recebida.",
+                sobreJeova: "Jeová é supremamente generoso e observador; Ele vê cada ato de bondade que fazemos e garante uma grande recompensa a quem dá com alegria.",
+                paraMeditacao: "Continuo ajudando os outros com alegria mesmo quando não recebo agradecimento? Lembro-me sempre de expressar minha própria gratidão a Jeová e aos irmãos?",
+                aplicacaoPessoal: "Ao encerrar este ano, agradecer a Jeová por todas as bênçãos recebidas e expressar gratidão sincera aos familiares e irmãos que me apoiaram.",
+                aplicacaoMinisterio: "Perseverar no ministério com alegria e generosidade, mesmo diante da indiferença de muitos moradores, sabendo que Jeová recompensa nosso esforço.",
+                fraseImpacto: "Fazer o bem sem esperar nada em troca imita a Jeová e garante uma recompensa eterna!",
+                videoTitle: "Sempre agradeça a Jeová",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201911_9_VIDEO"
             }
         ];
 
-        let currentSelectedData = null;
-        let todayIsoDate = "";
+        // Mapa completo dos 66 livros da Bíblia (número oficial no wol.jw.org + nome por extenso)
+        const BIBLE_BOOKS_INFO = {
+            "Gên": { num: 1, full: "Gênesis" }, "Gênesis": { num: 1, full: "Gênesis" },
+            "Êxo": { num: 2, full: "Êxodo" }, "Êxodo": { num: 2, full: "Êxodo" },
+            "Lev": { num: 3, full: "Levítico" }, "Levítico": { num: 3, full: "Levítico" },
+            "Núm": { num: 4, full: "Números" }, "Números": { num: 4, full: "Números" },
+            "Deut": { num: 5, full: "Deuteronômio" }, "Deuteronômio": { num: 5, full: "Deuteronômio" },
+            "Jos": { num: 6, full: "Josué" }, "Josué": { num: 6, full: "Josué" },
+            "Juí": { num: 7, full: "Juízes" }, "Juízes": { num: 7, full: "Juízes" },
+            "Rute": { num: 8, full: "Rute" },
+            "1 Sam": { num: 9, full: "Primeira Samuel" }, "1 Samuel": { num: 9, full: "Primeira Samuel" },
+            "2 Sam": { num: 10, full: "Segunda Samuel" }, "2 Samuel": { num: 10, full: "Segunda Samuel" },
+            "1 Reis": { num: 11, full: "Primeira Reis" },
+            "2 Reis": { num: 12, full: "Segunda Reis" },
+            "1 Crô": { num: 13, full: "Primeira Crônicas" }, "1 Crônicas": { num: 13, full: "Primeira Crônicas" },
+            "2 Crô": { num: 14, full: "Segunda Crônicas" }, "2 Crônicas": { num: 14, full: "Segunda Crônicas" },
+            "Esd": { num: 15, full: "Esdras" }, "Esdras": { num: 15, full: "Esdras" },
+            "Nee": { num: 16, full: "Neemias" }, "Neemias": { num: 16, full: "Neemias" },
+            "Est": { num: 17, full: "Ester" }, "Ester": { num: 17, full: "Ester" },
+            "Jó": { num: 18, full: "Jó" },
+            "Sal": { num: 19, full: "Salmo" }, "Salmo": { num: 19, full: "Salmo" }, "Salmos": { num: 19, full: "Salmo" },
+            "Pro": { num: 20, full: "Provérbios" }, "Provérbios": { num: 20, full: "Provérbios" },
+            "Ecl": { num: 21, full: "Eclesiastes" }, "Eclesiastes": { num: 21, full: "Eclesiastes" },
+            "Cân": { num: 22, full: "Cântico de Salomão" }, "Cântico de Salomão": { num: 22, full: "Cântico de Salomão" },
+            "Isa": { num: 23, full: "Isaías" }, "Isaías": { num: 23, full: "Isaías" },
+            "Jer": { num: 24, full: "Jeremias" }, "Jeremias": { num: 24, full: "Jeremias" },
+            "Lam": { num: 25, full: "Lamentações" }, "Lamentações": { num: 25, full: "Lamentações" },
+            "Eze": { num: 26, full: "Ezequiel" }, "Ezequiel": { num: 26, full: "Ezequiel" },
+            "Dan": { num: 27, full: "Daniel" }, "Daniel": { num: 27, full: "Daniel" },
+            "Ose": { num: 28, full: "Oseias" }, "Oseias": { num: 28, full: "Oseias" },
+            "Joel": { num: 29, full: "Joel" },
+            "Amós": { num: 30, full: "Amós" },
+            "Oba": { num: 31, full: "Obadias" }, "Obadias": { num: 31, full: "Obadias" },
+            "Jonas": { num: 32, full: "Jonas" },
+            "Miq": { num: 33, full: "Miqueias" }, "Miqueias": { num: 33, full: "Miqueias" },
+            "Naum": { num: 34, full: "Naum" },
+            "Hab": { num: 35, full: "Habacuque" }, "Habacuque": { num: 35, full: "Habacuque" },
+            "Sof": { num: 36, full: "Sofonias" }, "Sofonias": { num: 36, full: "Sofonias" },
+            "Ageu": { num: 37, full: "Ageu" },
+            "Zac": { num: 38, full: "Zacarias" }, "Zacarias": { num: 38, full: "Zacarias" },
+            "Mal": { num: 39, full: "Malaquias" }, "Malaquias": { num: 39, full: "Malaquias" },
+            "Mat": { num: 40, full: "Mateus" }, "Mateus": { num: 40, full: "Mateus" },
+            "Mar": { num: 41, full: "Marcos" }, "Marcos": { num: 41, full: "Marcos" },
+            "Luc": { num: 42, full: "Lucas" }, "Lucas": { num: 42, full: "Lucas" },
+            "João": { num: 43, full: "João" },
+            "Atos": { num: 44, full: "Atos" },
+            "Rom": { num: 45, full: "Romanos" }, "Romanos": { num: 45, full: "Romanos" },
+            "1 Cor": { num: 46, full: "Primeira Coríntios" }, "1 Coríntios": { num: 46, full: "Primeira Coríntios" },
+            "2 Cor": { num: 47, full: "Segunda Coríntios" }, "2 Coríntios": { num: 47, full: "Segunda Coríntios" },
+            "Gál": { num: 48, full: "Gálatas" }, "Gálatas": { num: 48, full: "Gálatas" },
+            "Efé": { num: 49, full: "Efésios" }, "Efésios": { num: 49, full: "Efésios" },
+            "Fil": { num: 50, full: "Filipenses" }, "Filipenses": { num: 50, full: "Filipenses" },
+            "Col": { num: 51, full: "Colossenses" }, "Colossenses": { num: 51, full: "Colossenses" },
+            "1 Tes": { num: 52, full: "Primeira Tessalonicenses" }, "1 Tessalonicenses": { num: 52, full: "Primeira Tessalonicenses" },
+            "2 Tes": { num: 53, full: "Segunda Tessalonicenses" }, "2 Tessalonicenses": { num: 53, full: "Segunda Tessalonicenses" },
+            "1 Tim": { num: 54, full: "Primeira Timóteo" }, "1 Timóteo": { num: 54, full: "Primeira Timóteo" },
+            "2 Tim": { num: 55, full: "Segunda Timóteo" }, "2 Timóteo": { num: 55, full: "Segunda Timóteo" },
+            "Tito": { num: 56, full: "Tito" },
+            "Flm": { num: 57, full: "Filêmon" }, "Filêmon": { num: 57, full: "Filêmon" },
+            "Heb": { num: 58, full: "Hebreus" }, "Hebreus": { num: 58, full: "Hebreus" },
+            "Tia": { num: 59, full: "Tiago" }, "Tiago": { num: 59, full: "Tiago" },
+            "1 Ped": { num: 60, full: "Primeira Pedro" }, "1 Pedro": { num: 60, full: "Primeira Pedro" },
+            "2 Ped": { num: 61, full: "Segunda Pedro" }, "2 Pedro": { num: 61, full: "Segunda Pedro" },
+            "1 João": { num: 62, full: "Primeira João" },
+            "2 João": { num: 63, full: "Segunda João" },
+            "3 João": { num: 64, full: "Terceira João" },
+            "Judas": { num: 65, full: "Judas" },
+            "Apo": { num: 66, full: "Apocalipse" }, "Apocalipse": { num: 66, full: "Apocalipse" }
+        };
 
-        // Controle de Síntese de Voz (Web Speech API)
-        const synth = window.speechSynthesis;
-        let isSpeaking = false;
-        let isPaused = false;
-        let currentSpeechRate = 1.0;
+        const BOOK_KEYS_SORTED = Object.keys(BIBLE_BOOKS_INFO).sort((a, b) => b.length - a.length);
+        const BOOK_PATTERN_STR = BOOK_KEYS_SORTED.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
 
-        function updateAudioUI(state) {
-            const label = document.getElementById("audioBtnLabel");
-            const stopBtn = document.getElementById("audioStopBtn");
+        // Vocabulário restrito de palavras pouco comuns no cotidiano para link de significado no Google
+        const UNCOMMON_WORDS_DICT = {
+            "acróstico": "poema ou texto em que as letras iniciais de cada verso formam uma palavra ou sequência alfabética",
+            "expiatório": "que serve para reparar uma culpa ou purificar pecados mediante sacrifício",
+            "idiomático": "próprio e característico da estrutura natural de um idioma específico",
+            "indolente": "preguiçoso, apático, que evita esforço ou trabalho",
+            "interdependência": "dependência mútua entre pessoas ou partes que precisam umas das outras",
+            "monopolizavam": "detinham com exclusividade o controle ou acesso a algo",
+            "negligência": "falta de cuidado, desleixo ou omissão no cumprimento de um dever",
+            "obrigação": "dever moral ou compromisso que precisa ser cumprido",
+            "parcialidade": "favoritismo injusto que trata pessoas de modo desigual",
+            "perspicácia": "capacidade de compreender profundamente as coisas com clareza e discernimento",
+            "proeminência": "posição de destaque, superioridade ou importância acima dos outros",
+            "sulamita": "jovem natural de Suném (ou Sulém), protagonista do livro bíblico de Cântico de Salomão",
+            "suborno": "dinheiro ou vantagem oferecida ilegalmente para corromper alguém",
+            "tabernáculo": "tenda sagrada portátil usada pelos israelitas como centro de adoração antes do templo"
+        };
 
-            if (state === "playing") {
-                label.textContent = "Pausar Leitura";
-                stopBtn.style.display = "inline-flex";
-            } else if (state === "paused") {
-                label.textContent = "Continuar Leitura";
-                stopBtn.style.display = "inline-flex";
-            } else {
-                label.textContent = "Ouvir Conteúdo";
-                stopBtn.style.display = "none";
-            }
+        const RARE_WORD_KEYS_SORTED = Object.keys(UNCOMMON_WORDS_DICT).sort((a, b) => b.length - a.length);
+        const RARE_WORDS_REGEX = new RegExp(`\\b(${RARE_WORD_KEYS_SORTED.join('|')})\\b`, 'gi');
+
+        // Gera URL direta para leitura na Bíblia no wol.jw.org
+        function buildWolBibleUrl(bookKey, chapterStr, versePartStr) {
+            const info = BIBLE_BOOKS_INFO[bookKey];
+            if (!info) return null;
+            const cap = parseInt(chapterStr, 10);
+            const firstVerseMatch = versePartStr.match(/(\d+)/);
+            const ver = firstVerseMatch ? parseInt(firstVerseMatch[1], 10) : 1;
+            const capPad = String(cap).padStart(3, "0");
+            const verPad = String(ver).padStart(3, "0");
+            return `https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/${info.num}/${cap}#v=${info.num}${capPad}${verPad}`;
         }
 
-        function stopAudio() {
-            if (synth) {
-                synth.cancel();
-            }
-            isSpeaking = false;
-            isPaused = false;
-            updateAudioUI("stopped");
-        }
-
-        // Converte referências bíblicas para leitura natural por extenso
+        // Converte qualquer referência bíblica para leitura natural em voz (evita leitura como horas)
         function formatBiblicalReferenceForSpeech(ref) {
             if (!ref) return "";
-
-            const booksMap = {
-                "Gên": "Gênesis", "Gênesis": "Gênesis",
-                "Êxo": "Êxodo", "Êxodo": "Êxodo",
-                "Lev": "Levítico", "Levítico": "Levítico",
-                "Núm": "Números", "Números": "Números",
-                "Deut": "Deuteronômio", "Deuteronômio": "Deuteronômio",
-                "Jos": "Josué", "Josué": "Josué",
-                "Juí": "Juízes", "Juízes": "Juízes",
-                "Rute": "Rute",
-                "1 Sam": "Primeira Samuel", "1 Samuel": "Primeira Samuel",
-                "2 Sam": "Segunda Samuel", "2 Samuel": "Segunda Samuel",
-                "1 Reis": "Primeira Reis",
-                "2 Reis": "Segunda Reis",
-                "1 Crô": "Primeira Crônicas", "1 Crônicas": "Primeira Crônicas",
-                "2 Crô": "Segunda Crônicas", "2 Crônicas": "Segunda Crônicas",
-                "Esd": "Esdras", "Esdras": "Esdras",
-                "Nee": "Neemias", "Neemias": "Neemias",
-                "Est": "Ester", "Ester": "Ester",
-                "Jó": "Jó",
-                "Sal": "Salmo", "Salmo": "Salmo", "Salmos": "Salmo",
-                "Pro": "Provérbios", "Provérbios": "Provérbios",
-                "Ecl": "Eclesiastes", "Eclesiastes": "Eclesiastes",
-                "Cân": "Cântico de Salomão", "Cântico de Salomão": "Cântico de Salomão",
-                "Isa": "Isaías", "Isaías": "Isaías",
-                "Jer": "Jeremias", "Jeremias": "Jeremias",
-                "Lam": "Lamentações", "Lamentações": "Lamentações",
-                "Eze": "Ezequiel", "Ezequiel": "Ezequiel",
-                "Dan": "Daniel", "Daniel": "Daniel",
-                "Ose": "Oseias", "Oseias": "Oseias",
-                "Joel": "Joel",
-                "Amós": "Amós",
-                "Oba": "Obadias", "Obadias": "Obadias",
-                "Jonas": "Jonas",
-                "Miq": "Miqueias", "Miqueias": "Miqueias",
-                "Naum": "Naum",
-                "Hab": "Habacuque", "Habacuque": "Habacuque",
-                "Sof": "Sofonias", "Sofonias": "Sofonias",
-                "Ageu": "Ageu",
-                "Zac": "Zacarias", "Zacarias": "Zacarias",
-                "Mal": "Malaquias", "Malaquias": "Malaquias",
-                "Mat": "Mateus", "Mateus": "Mateus",
-                "Mar": "Marcos", "Marcos": "Marcos",
-                "Luc": "Lucas", "Lucas": "Lucas",
-                "João": "João",
-                "Atos": "Atos",
-                "Rom": "Romanos", "Romanos": "Romanos",
-                "1 Cor": "Primeira Coríntios", "1 Coríntios": "Primeira Coríntios",
-                "2 Cor": "Segunda Coríntios", "2 Coríntios": "Segunda Coríntios",
-                "Gál": "Gálatas", "Gálatas": "Gálatas",
-                "Efé": "Efésios", "Efésios": "Efésios",
-                "Fil": "Filipenses", "Filipenses": "Filipenses",
-                "Col": "Colossenses", "Colossenses": "Colossenses",
-                "1 Tes": "Primeira Tessalonicenses", "1 Tessalonicenses": "Primeira Tessalonicenses",
-                "2 Tes": "Segunda Tessalonicenses", "2 Tessalonicenses": "Segunda Tessalonicenses",
-                "1 Tim": "Primeira Timóteo", "1 Timóteo": "Primeira Timóteo",
-                "2 Tim": "Segunda Timóteo", "2 Timóteo": "Segunda Timóteo",
-                "Tito": "Tito",
-                "Flm": "Filêmon", "Filêmon": "Filêmon",
-                "Heb": "Hebreus", "Hebreus": "Hebreus",
-                "Tia": "Tiago", "Tiago": "Tiago",
-                "1 Ped": "Primeira Pedro", "1 Pedro": "Primeira Pedro",
-                "2 Ped": "Segunda Pedro", "2 Pedro": "Segunda Pedro",
-                "1 João": "Primeira João",
-                "2 João": "Segunda João",
-                "3 João": "Terceira João",
-                "Judas": "Judas",
-                "Apo": "Apocalipse", "Apocalipse": "Apocalipse"
-            };
-
-            const match = ref.trim().match(/^((?:[1-3]\s+)?[A-Za-zÀ-ÿ]+)\.?\s+(.+)$/);
+            const regex = new RegExp(`^(${BOOK_PATTERN_STR})\\.?\\s+(.+)$`);
+            const match = ref.trim().match(regex);
             if (!match) return ref;
 
             const rawBook = match[1].trim();
             const rest = match[2].trim();
-            const bookName = booksMap[rawBook] || rawBook;
+            const bookName = BIBLE_BOOKS_INFO[rawBook] ? BIBLE_BOOKS_INFO[rawBook].full : rawBook;
 
             // Caso entre capítulos distintos: ex. 3:9-4:2
             const crossChapterMatch = rest.match(/^(\d+)[:;](\d+)\s*[-–—]\s*(\d+)[:;](\d+)$/);
@@ -962,7 +1043,19 @@
             return `${bookName}, ${rest}`;
         }
 
-        // Remove parênteses e citações de referência para leitura em voz limpa
+        // Varre qualquer texto corrido e substitui citações bíblicas (ex: Mateus 12:25, Isaías 53:5) antes da síntese de voz
+        function convertAllBibleRefsInTextForSpeech(text) {
+            if (!text) return "";
+            const inlineRefRegex = new RegExp(
+                `\\b(${BOOK_PATTERN_STR})\\.?\\s+(\\d+[:;]\\d+(?:\\s*[-–—]\\s*\\d+[:;]\\d+|(?:\\s*[-–—]\\s*\\d+|\\s*,\\s*\\d+)*))`,
+                "g"
+            );
+            return text.replace(inlineRefRegex, (fullMatch) => {
+                return formatBiblicalReferenceForSpeech(fullMatch);
+            });
+        }
+
+        // Remove parênteses e citações de referência para leitura em voz limpa e converte referências restantes
         function cleanTextForSpeech(text) {
             if (!text) return "";
             let cleaned = text;
@@ -972,9 +1065,182 @@
             cleaned = cleaned.replace(/\s*[—–-]\s*(?:[1-3]\s+)?[A-Za-zÀ-ÿ]+\.?\s*\d+[:;][\d\s,;\-–—a-zA-ZÀ-ÿ]*\.?/g, "");
             // Remove eventuais códigos de revistas isolados
             cleaned = cleaned.replace(/\b[wgi]\d{2}(?:\.\d{2})?\s+\d+(?:-\d+)?\s*§§?\s*[\d,\s-]+/g, "");
+            // Converte qualquer referência bíblica no meio das frases para não ser lida como horário
+            cleaned = convertAllBibleRefsInTextForSpeech(cleaned);
             // Normaliza espaços múltiplos e pontuação duplicada
             cleaned = cleaned.replace(/\s{2,}/g, " ").replace(/\s+([.,!?;:])/g, "$1").trim();
             return cleaned;
+        }
+
+        // Insere links para definição no Google apenas em palavras pouco comuns do vocabulário
+        function appendTextWithRareWordLinks(containerEl, text) {
+            if (!text) return;
+            let lastIdx = 0;
+            let match;
+            RARE_WORDS_REGEX.lastIndex = 0;
+
+            while ((match = RARE_WORDS_REGEX.exec(text)) !== null) {
+                if (match.index > lastIdx) {
+                    containerEl.appendChild(document.createTextNode(text.slice(lastIdx, match.index)));
+                }
+                const matchedWord = match[0];
+                const lowerKey = matchedWord.toLowerCase();
+                const hint = UNCOMMON_WORDS_DICT[lowerKey] || "Ver significado no Google";
+
+                const wordLink = document.createElement("a");
+                wordLink.className = "rare-word-link";
+                wordLink.href = "https://www.google.com/search?q=" + encodeURIComponent("significado de " + lowerKey);
+                wordLink.target = "_blank";
+                wordLink.rel = "noopener noreferrer";
+                wordLink.title = `Significado: ${hint} (Clique para ver no Google)`;
+                wordLink.textContent = matchedWord;
+                containerEl.appendChild(wordLink);
+
+                lastIdx = match.index + matchedWord.length;
+            }
+
+            if (lastIdx < text.length) {
+                containerEl.appendChild(document.createTextNode(text.slice(lastIdx)));
+            }
+        }
+
+        // Converte cada citação bíblica dentro do texto integral do EXAMINE em link clicável para o wol.jw.org
+        // Inclui suporte a capítulos/versículos sem repetição do livro (ex.: "Sal. 1:2, 3; 119:97" -> herda "Sal.")
+        function renderExamineWithBibleLinks(containerEl, rawText) {
+            const singleRefWithBook = `(?:${BOOK_PATTERN_STR})\\.?\\s+\\d+[:;]\\d+(?:\\s*[-–—]\\s*\\d+[:;]\\d+|(?:\\s*[-–—]\\s*\\d+|\\s*,\\s*\\d+)*)[a-z]?`;
+            const continuationRefNoBook = `\\d+[:;]\\d+(?:\\s*[-–—]\\s*\\d+[:;]\\d+|(?:\\s*[-–—]\\s*\\d+|\\s*,\\s*\\d+)*)[a-z]?`;
+            const groupRegex = new RegExp(
+                `(${singleRefWithBook}(?:\\s*;\\s*(?:${singleRefWithBook}|${continuationRefNoBook}))*)`,
+                "g"
+            );
+
+            let lastIndex = 0;
+            let match;
+
+            while ((match = groupRegex.exec(rawText)) !== null) {
+                if (match.index > lastIndex) {
+                    appendTextWithRareWordLinks(containerEl, rawText.slice(lastIndex, match.index));
+                }
+
+                const fullGroup = match[0];
+                const subRefs = fullGroup.split(";");
+                let lastBookKey = null;
+
+                subRefs.forEach((subRef, idx) => {
+                    if (idx > 0) {
+                        containerEl.appendChild(document.createTextNode(";"));
+                    }
+                    const leadingSpaces = subRef.match(/^\s*/)[0];
+                    const trailingSpaces = subRef.match(/\s*$/)[0];
+                    const trimmedSub = subRef.trim();
+
+                    if (leadingSpaces) {
+                        containerEl.appendChild(document.createTextNode(leadingSpaces));
+                    }
+
+                    // Tenta casar referência com nome do livro explícito
+                    const withBookMatch = trimmedSub.match(new RegExp(`^(${BOOK_PATTERN_STR})\\.?\\s+(\\d+)[:;](.+)$`));
+                    if (withBookMatch) {
+                        const [, bookKey, capStr, verseStr] = withBookMatch;
+                        lastBookKey = bookKey;
+                        const url = buildWolBibleUrl(bookKey, capStr, verseStr);
+                        if (url) {
+                            const link = document.createElement("a");
+                            link.className = "examine-bible-link";
+                            link.href = url;
+                            link.target = "_blank";
+                            link.rel = "noopener noreferrer";
+                            link.title = `Ler ${trimmedSub} na Bíblia (wol.jw.org)`;
+                            link.textContent = trimmedSub;
+                            containerEl.appendChild(link);
+                        } else {
+                            containerEl.appendChild(document.createTextNode(trimmedSub));
+                        }
+                    } else {
+                        // Caso sem o nome do livro (ex.: "119:97" após "Sal. 1:2, 3;"): herda o último livro citado
+                        const noBookMatch = trimmedSub.match(/^(\d+)[:;](.+)$/);
+                        if (noBookMatch && lastBookKey) {
+                            const [, capStr, verseStr] = noBookMatch;
+                            const url = buildWolBibleUrl(lastBookKey, capStr, verseStr);
+                            const fullBookName = BIBLE_BOOKS_INFO[lastBookKey] ? BIBLE_BOOKS_INFO[lastBookKey].full : lastBookKey;
+                            if (url) {
+                                const link = document.createElement("a");
+                                link.className = "examine-bible-link";
+                                link.href = url;
+                                link.target = "_blank";
+                                link.rel = "noopener noreferrer";
+                                link.title = `Ler ${fullBookName} ${trimmedSub} na Bíblia (wol.jw.org)`;
+                                link.textContent = trimmedSub;
+                                containerEl.appendChild(link);
+                            } else {
+                                containerEl.appendChild(document.createTextNode(trimmedSub));
+                            }
+                        } else {
+                            containerEl.appendChild(document.createTextNode(trimmedSub));
+                        }
+                    }
+
+                    if (trailingSpaces) {
+                        containerEl.appendChild(document.createTextNode(trailingSpaces));
+                    }
+                });
+
+                lastIndex = match.index + fullGroup.length;
+            }
+
+            if (lastIndex < rawText.length) {
+                appendTextWithRareWordLinks(containerEl, rawText.slice(lastIndex));
+            }
+        }
+
+        // Garante no máximo 2 ou 3 palavras-chave sem artigos ou preposições
+        function sanitizeSuggestedKeywords(rawTerm) {
+            if (!rawTerm) return "";
+            const stopWords = new Set([
+                "a", "o", "as", "os", "um", "uma", "uns", "umas",
+                "de", "da", "do", "das", "dos", "em", "no", "na", "nos", "nas",
+                "ao", "aos", "à", "às", "por", "pelo", "pela", "pelos", "pelas",
+                "para", "com", "sem", "sob", "sobre", "e", "ou", "que", "se"
+            ]);
+            const words = rawTerm
+                .trim()
+                .split(/\s+/)
+                .filter(w => !stopWords.has(w.toLowerCase()));
+            return words.slice(0, 3).join(" ");
+        }
+
+        let currentSelectedData = null;
+        let todayIsoDate = "";
+
+        // Controle de Síntese de Voz (Web Speech API)
+        const synth = window.speechSynthesis;
+        let isSpeaking = false;
+        let isPaused = false;
+        let currentSpeechRate = 1.0;
+
+        function updateAudioUI(state) {
+            const label = document.getElementById("audioBtnLabel");
+            const stopBtn = document.getElementById("audioStopBtn");
+
+            if (state === "playing") {
+                label.textContent = "Pausar Leitura";
+                stopBtn.style.display = "inline-flex";
+            } else if (state === "paused") {
+                label.textContent = "Continuar Leitura";
+                stopBtn.style.display = "inline-flex";
+            } else {
+                label.textContent = "Ouvir Conteúdo";
+                stopBtn.style.display = "none";
+            }
+        }
+
+        function stopAudio() {
+            if (synth) {
+                synth.cancel();
+            }
+            isSpeaking = false;
+            isPaused = false;
+            updateAudioUI("stopped");
         }
 
         function buildAudioText(dayData) {
@@ -1190,7 +1456,6 @@
 
             audioSpeedSelect.addEventListener("change", (e) => {
                 currentSpeechRate = parseFloat(e.target.value) || 1.0;
-                // Se já estiver reproduzindo, reinicia imediatamente aplicando a nova velocidade
                 if (isSpeaking && !isPaused) {
                     startSpeechPlayback();
                 }
@@ -1218,7 +1483,9 @@
 
             const contentEl = document.createElement("div");
             contentEl.className = "section-content";
-            contentEl.textContent = dayData.examine;
+
+            // Renderiza o texto integral do EXAMINE com links bíblicos (incluindo continuações após ponto e vírgula) e palavras raras
+            renderExamineWithBibleLinks(contentEl, dayData.examine);
 
             if (dayData.examineFonte) {
                 contentEl.appendChild(document.createTextNode(" "));
@@ -1251,7 +1518,7 @@
             if (isQuote) {
                 const quoteDiv = document.createElement("div");
                 quoteDiv.className = "quote-block";
-                quoteDiv.textContent = content;
+                appendTextWithRareWordLinks(quoteDiv, content);
                 contentEl.appendChild(quoteDiv);
             } else if (isBiblicalText) {
                 const parts = content.split("|||");
@@ -1261,7 +1528,7 @@
                 
                 const textEl = document.createElement("span");
                 textEl.className = "biblical-text";
-                textEl.textContent = parts[1];
+                appendTextWithRareWordLinks(textEl, parts[1]);
                 
                 contentEl.appendChild(refEl);
                 contentEl.appendChild(textEl);
@@ -1302,7 +1569,7 @@
 
                 contentEl.appendChild(actionsContainer);
             } else {
-                contentEl.textContent = content;
+                appendTextWithRareWordLinks(contentEl, content);
             }
 
             card.appendChild(contentEl);
@@ -1323,8 +1590,13 @@
             
             const descEl = document.createElement("p");
             descEl.textContent = "Pesquise qualquer tema ou matéria diretamente na Biblioteca On-line:";
-            descEl.style.marginBottom = "10px";
+            descEl.style.marginBottom = "8px";
             contentEl.appendChild(descEl);
+
+            const suggestedTitleEl = document.createElement("span");
+            suggestedTitleEl.className = "suggested-words-title";
+            suggestedTitleEl.textContent = "Palavras Sugeridas";
+            contentEl.appendChild(suggestedTitleEl);
 
             const searchContainer = document.createElement("div");
             searchContainer.className = "search-container";
@@ -1333,7 +1605,7 @@
             inputEl.type = "text";
             inputEl.className = "search-input";
             inputEl.placeholder = "Digite o que deseja pesquisar...";
-            inputEl.value = suggestedTerm || "";
+            inputEl.value = sanitizeSuggestedKeywords(suggestedTerm);
             
             const btnEl = document.createElement("button");
             btnEl.className = "search-btn";
