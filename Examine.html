@@ -238,6 +238,10 @@
             text-align: justify;
         }
 
+        .section-paragraph + .section-paragraph {
+            margin-top: 12px;
+        }
+
         .examine-bible-link {
             color: var(--accent-color);
             font-weight: 600;
@@ -394,6 +398,7 @@
 
         .search-input {
             flex: 1;
+            min-width: 0;
             padding: 12px 15px;
             font-size: 1rem;
             border: 1px solid var(--border-color);
@@ -462,7 +467,7 @@
             </svg>
             Leia no wol.jw.org
         </a>
-        <select id="dateSelector" class="date-picker"></select>
+        <select id="dateSelector" class="date-picker" aria-label="Escolha o dia"></select>
         <div class="header-actions">
             <div class="audio-controls-row">
                 <button id="audioPlayPauseBtn" class="audio-btn" type="button">
@@ -508,17 +513,17 @@
                 termoPesquisaSugerido: "Conselhos Jeová",
                 examine: "Por causa do mundo em que vivemos, não é nada fácil continuar achegados a Jeová. Muitos até mesmo dizem que Deus não existe. E muitas vezes parece que aqueles que não se importam com Deus têm uma vida boa. Quando vemos isso acontecer, nossa fé pode ser testada. É verdade que não vamos chegar a ponto de negar a existência de Jeová, mas podemos começar a duvidar de que ele realmente vai nos ajudar. O escritor do Salmo 73 passou por essa situação. As pessoas ao redor dele simplesmente ignoravam as leis de Deus e se davam bem. Por causa disso, ele começou a questionar se valia mesmo a pena continuar servindo a Jeová. (Sal. 73:11-13) O que ajudou o salmista a mudar de opinião? Ele meditou no que aconteceria com aqueles que se esquecem de Jeová. (Sal. 73:18, 19, 27) Ele também parou para pensar em todos os benefícios de servir a Deus. Nós também podemos pensar em todas as bênçãos que Jeová já nos deu.",
                 examineFonte: "w24.06 25 §§ 16-17",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.06+25",
-                resumo: "Quando a aparente prosperidade dos que ignoram a Deus testa nossa fé, meditar no desfecho dos maus e nas bênçãos reais de servir a Jeová fortalece nossa confiança em Sua orientação.",
-                comentario: "O testemunho do salmista Asafe nos lembra que olhar apenas para o presente pode gerar dúvidas, mas refletir na sabedoria dos conselhos de Deus e em todas as bênçãos já recebidas mantém nossa fé firme.",
-                curiosidade: "No Salmo 73:23, 24, o salmista reconhece que, mesmo durante seus momentos de dúvida e aflição, Jeová nunca soltou sua mão direita, guiando-o pacientemente de volta ao equilíbrio espiritual.",
-                bomExemplo: "O salmista Asafe, que superou suas dúvidas ao meditar no propósito eterno de Deus e declarou que achegar-se a Deus era o melhor para ele.",
-                mauExemplo: "Os israelitas apóstatas nos dias de Malaquias, que diziam ser inútil servir a Deus e consideravam felizes os presunçosos que praticavam o mal.",
-                sobreJeova: "Jeová é um Guia paciente e amoroso que nos orienta com conselhos sábios hoje e conduz seus servos fiéis a um futuro glorioso.",
-                paraMeditacao: "Quando enfrento dúvidas ou dificuldades, paro para contar as bênçãos que Jeová já me deu? Permito que os conselhos da Bíblia guiem meus passos diariamente?",
-                aplicacaoPessoal: "Fazer uma lista mental ou escrita das bênçãos espirituais e da ajuda que já recebi de Jeová, usando-a para fortalecer minha fé em dias difíceis.",
-                aplicacaoMinisterio: "Ajudar pessoas desanimadas com as injustiças deste mundo a enxergar a esperança segura e as bênçãos duradouras que Jeová promete aos que O buscam.",
-                fraseImpacto: "Quem se deixa guiar pelos conselhos de Jeová hoje colhe paz agora e glória eterna no futuro!",
+                examineFonteLink: "https://wol.jw.org/pt/wol/d/r5/lp-t/2024441#h=24:435-36:0",
+                resumo: "Ver quem ignora a Deus levando uma vida boa pode testar a nossa fé. Foi o que aconteceu com o escritor do Salmo 73, que chegou a questionar se valia a pena servir a Jeová. Ele mudou de opinião ao meditar em duas coisas: o que aconteceria com os que se esquecem de Deus e os benefícios de servi-lo. Nós também fortalecemos a fé quando pensamos nas bênçãos que Jeová já nos deu.",
+                comentario: "O salmista não venceu as dúvidas sozinho. A mudança começou quando ele entrou no santuário de Deus e passou a enxergar o futuro dos maus, e não só o presente deles (Salmo 73:16, 17). Ali ele aprendeu uma lição valiosa: para ter uma relação achegada com Jeová, é essencial estar entre o povo de Deus, aceitar os conselhos dele e colocá-los em prática. Isso dá ainda mais sentido às palavras: “Tu me guias com os teus conselhos.”\n\nOutro detalhe nos consola. Mesmo desanimado, ele falou abertamente sobre o que sentia e não deixou o lugar de adoração. Com o tempo, percebeu que Jeová o estava guiando. Nós podemos fazer um exercício parecido: além de pensar nas bênçãos que recebemos, imaginar como seria a nossa vida se não servíssemos a Jeová. Quem faz isso chega à mesma conclusão do salmista: é bom se achegar a Deus (Salmo 73:28).",
+                curiosidade: "O cabeçalho do Salmo 73 traz o nome de Asafe, um destacado músico levita dos dias do rei Davi. Ele e seus descendentes compuseram muitas das músicas usadas na adoração pública. Por isso, o escritor pode ter sido o próprio Asafe ou alguém da família dele. Ou seja, quem confessou ter sentido inveja dos maus era uma pessoa que servia bem perto do santuário.",
+                bomExemplo: "José, filho de Jacó. Vendido pelos próprios irmãos e levado para longe de casa, ele poderia ter concluído que servir a Jeová não compensava. Mesmo assim, recusou a imoralidade porque não queria pecar contra Deus (Gênesis 39:9). A amizade dele com Jeová pesou mais do que as injustiças que sofreu.",
+                mauExemplo: "Os israelitas no deserto. Eles tinham visto Jeová agir a favor deles, mas, quando faltou água, perguntaram se Jeová estava ou não entre eles (Êxodo 17:2, 7). Olharam só para o problema do momento e se esqueceram de tudo o que Deus já tinha feito, justamente o contrário do que o salmista aprendeu a fazer.",
+                sobreJeova: "Jeová é paciente com quem enfrenta dúvidas. Ele não rejeitou o salmista por causa do que sentia: segurou sua mão direita e o guiou com conselhos (Salmo 73:23, 24). Isso mostra que Jeová orienta seus servos de perto, valoriza a lealdade deles e se importa com o futuro de cada um.",
+                paraMeditacao: "Quando vejo pessoas que não servem a Deus se dando bem, penso só no presente delas ou também no futuro? Que bênçãos de Jeová eu teria perdido se não o servisse? Que conselho da Bíblia preciso deixar me guiar hoje?",
+                aplicacaoPessoal: "Escreva três bênçãos que você recebeu por servir a Jeová e agradeça por elas em oração ainda hoje. Na Adoração em Família, cada um pode contar como um conselho da Bíblia já o protegeu. E, se o desânimo aparecer, faça como o salmista: fale com Jeová e continue firme nas reuniões.",
+                aplicacaoMinisterio: "Muitas pessoas perguntam por que os maus se dão bem. Você pode dizer que até um escritor da Bíblia se sentiu assim, ler Salmo 73:3 e depois mostrar, em Salmo 37:10, 11, o que Deus promete fazer. Isso abre caminho para uma conversa sobre o Reino.",
+                fraseImpacto: "Quem conta as bênçãos de Jeová não perde tempo invejando quem vive sem ele!",
                 videoTitle: "Jeová guia o seu povo",
                 videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201703_13_VIDEO"
             },
@@ -531,17 +536,17 @@
                 termoPesquisaSugerido: "Amor dinheiro generosidade",
                 examine: "Nos tempos bíblicos, alguns se aproveitavam daqueles que eram pobres emprestando dinheiro com juros tão altos que eles não conseguiriam pagar. Além disso, alguns juízes aceitavam suborno para condenar pessoas inocentes. Mas Jeová odeia quando as pessoas fazem essas coisas. (Eze. 22:12) Seria bom pararmos para pensar em qual é o nosso ponto de vista sobre o dinheiro. Pergunte-se: ‘Será que eu fico pensando em dinheiro e em tudo que eu poderia comprar? Se alguém me empresta dinheiro, será que eu demoro para pagar achando que não vai fazer falta para a outra pessoa? Eu me sinto mais importante que outros só porque tenho mais dinheiro? Eu tenho dificuldade em ser generoso com outros? Será que eu acho que alguém é materialista só porque tem dinheiro? Eu tenho mais amizade com pessoas ricas e dou pouca atenção para os pobres?’ Se quisermos continuar sendo amigos de Jeová, devemos ter cuidado para não amarmos o dinheiro. Jeová nunca vai nos abandonar se amarmos mais a ele do que o dinheiro!",
                 examineFonte: "w24.06 12-13 §§ 17-18",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.06+12",
-                resumo: "Manter uma visão equilibrada sobre o dinheiro, sem ganância, parcialidade social ou atraso em compromissos financeiros, preserva nossa integridade e a amizade com Jeová.",
-                comentario: "Para sermos hóspedes na tenda de Jeová, precisamos refletir Sua imparcialidade e generosidade, tratando todos os irmãos com igual carinho e honrando pontualmente nossas obrigações financeiras.",
-                curiosidade: "Sob a Lei mosaica, os israelitas eram proibidos de cobrar juros de um irmão israelita empobrecido, demonstrando que Jeová exige compaixão e justiça nas relações econômicas entre seus adoradores.",
-                bomExemplo: "Zaqueu, que após conhecer a Jesus arrependeu-se de qualquer extorsão passada, comprometeu-se a dar metade de seus bens aos pobres e restituir quatro vezes mais a quem tivesse prejudicado.",
-                mauExemplo: "Os juízes e cobradores gananciosos do antigo Israel condenados em Ezequiel 22:12, que aceitavam suborno e exploravam os necessitados com juros abusivos.",
-                sobreJeova: "Jeová detesta a exploração financeira e o favoritismo baseado em riqueza, mas promete jamais abandonar os que colocam o amor a Ele acima dos bens materiais.",
-                paraMeditacao: "Dou a mesma atenção calorosa a todos os irmãos da congregação, independentemente da condição financeira deles? Honro com pontualidade qualquer empréstimo ou compromisso assumido?",
-                aplicacaoPessoal: "Examinar minhas atitudes e conversas para garantir que o dinheiro seja apenas um meio para servir a Jeová e ajudar outros, nunca um motivo de orgulho ou ansiedade.",
-                aplicacaoMinisterio: "Mostrar às pessoas preocupadas com a instabilidade financeira a promessa consoladora de Hebreus 13:5 de que Deus nunca abandona os que confiam Nele.",
-                fraseImpacto: "Quando amamos mais a Jeová do que o dinheiro, temos a garantia de que Ele nunca nos abandonará!",
+                examineFonteLink: "https://wol.jw.org/pt/wol/d/r5/lp-t/2024446#h=20:38-27:458",
+                resumo: "Jeová odeia a exploração dos pobres e o suborno. Por isso, vale a pena fazer um autoexame sincero: quanto o dinheiro ocupa nossos pensamentos, se pagamos o que devemos, se somos generosos e se tratamos ricos e pobres do mesmo jeito. Quem ama mais a Jeová do que o dinheiro tem a garantia de que ele nunca vai abandoná-lo.",
+                comentario: "Quando descreveu quem pode ser hóspede na tenda de Jeová, Davi fez questão de mencionar os juros e o suborno (Salmo 15:5). O motivo é sério: o dinheiro pode se tornar mais importante para nós do que as pessoas e até do que o próprio Jeová. Em Israel, cobrar juros de um irmão necessitado seria lucrar com a desgraça dele.\n\nRepare que o problema não é ter dinheiro, mas amar o dinheiro. Por isso, ricos e pobres precisam examinar o próprio coração. A continuação de Hebreus 13:5 mostra o que nos protege: ficar satisfeitos com o que temos, confiando na promessa de Jeová de nunca nos deixar. Quem acredita nessa promessa não precisa buscar no dinheiro uma segurança que só Jeová pode dar.",
+                curiosidade: "A Lei mosaica proibia o israelita de cobrar juros ao emprestar a outro israelita que passava necessidade. Dos estrangeiros, porém, era permitido cobrar, provavelmente porque muitos deles eram comerciantes e pediam empréstimos para fazer negócios, e não para sobreviver.",
+                bomExemplo: "Zaqueu, o rico chefe dos cobradores de impostos. Depois de conhecer Jesus, ele decidiu dar metade dos seus bens aos pobres e devolver quatro vezes mais a quem tinha sido vítima de extorsão (Lucas 19:8). Pela Lei, bastava devolver o valor acrescido de um quinto (Levítico 6:2-5). Sua generosidade provou que o dinheiro já não mandava no seu coração.",
+                mauExemplo: "Geazi, ajudante do profeta Eliseu. Ele não aceitou que Eliseu recusasse os presentes de Naamã, correu atrás do homem e mentiu para ficar com prata e roupas (2 Reis 5:20-27). Conseguiu o que queria, mas acabou com lepra por causa da sua ganância e da sua mentira.",
+                sobreJeova: "Jeová é justo e defende quem não tem como se defender. Ele odeia a exploração e o suborno (Ezequiel 22:12). Ao mesmo tempo, é um Pai leal, que se compromete pessoalmente a cuidar dos seus servos: “Eu nunca deixarei você” (Hebreus 13:5).",
+                paraMeditacao: "O que ocupa mais os meus pensamentos: o que eu gostaria de comprar ou o que posso fazer por Jeová e pelos irmãos? Estou demorando para pagar alguém? Dou a mesma atenção aos irmãos, tenham eles muito ou pouco dinheiro?",
+                aplicacaoPessoal: "Se você deve algo a alguém, pague ou combine uma data ainda hoje. Antes de uma compra maior, pergunte se ela é necessária ou se é só um desejo do momento. E escolha uma forma simples de ser generoso nesta semana, como convidar para uma refeição um irmão que quase nunca é convidado.",
+                aplicacaoMinisterio: "As preocupações com dinheiro são comuns no território. Você pode perguntar: “O senhor acha que o dinheiro traz segurança de verdade?” Depois, leia Hebreus 13:5 e destaque a promessa de que Deus não abandona os que confiam nele.",
+                fraseImpacto: "O dinheiro pode faltar, mas Jeová nunca abandona quem o ama!",
                 videoTitle: "O amor ao dinheiro",
                 videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb-101_11_VIDEO"
             },
@@ -551,22 +556,22 @@
                 textoBiblicoRef: "Salmo 119:101",
                 textoBiblico: "Recuso-me a andar em um caminho mau, para guardar a tua palavra.",
                 linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/19/119#v=19119101",
-                termoPesquisaSugerido: "Odiar mal bem",
+                termoPesquisaSugerido: "Resistir tentação oração",
                 examine: "Para nos proteger das tentações, precisamos alimentar os pensamentos bons. Se aprendermos a ‘odiar o mal e amar o bem’, estaremos fortalecendo nossa determinação de fazer o que é certo. (Amós 5:15) Quando nos concentramos em fazer o que é certo, ficamos mais fortes para resistir a uma tentação. Devemos estar ocupados com atividades espirituais. Quando assistimos às reuniões e participamos na pregação, fortalecemos nosso desejo de agradar a Jeová. (Mat. 28:19, 20; Heb. 10:24, 25) Ao ler, estudar e meditar na Palavra de Deus, fortalecemos nosso amor pelo que é bom e nosso ódio pelo que é mau. (Jos. 1:8; Sal. 1:2, 3; 119:97) Lembre-se do que Jesus disse a seus discípulos: “Orem continuamente para que não caiam em tentação.” (Mat. 26:41) Sendo assim, vamos usar a ajuda que Jeová nos dá e fortalecer nossa decisão de agradá-lo. — Tia. 4:8.",
                 examineFonte: "w24.07 17 §§ 14-16",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.07+17",
-                resumo: "Encher a mente com bons pensamentos por meio da leitura da Bíblia, das reuniões, da pregação e da oração contínua fortalece nosso ódio pelo mal e nos protege das tentações.",
-                comentario: "Resistir ao pecado exige mais do que apenas evitar o que é errado; exige cultivar ativo amor pelos padrões justos de Jeová através de uma rotina espiritual vibrante e constante.",
-                curiosidade: "O Salmo 119 é um acróstico alfabético composto por 22 estrofes de 8 versículos cada, no qual quase todos os 176 versículos exaltam o valor protetor da lei, dos lembretes e da palavra de Jeová.",
-                bomExemplo: "O salmista que escreveu o Salmo 119, que meditava continuamente na lei de Deus e recusava firmemente qualquer vereda falsa para manter seu coração puro.",
-                mauExemplo: "Os discípulos no jardim de Getsêmani naquela noite crítica, que adormeceram em vez de orar continuamente conforme Jesus havia instruído.",
-                sobreJeova: "Jeová nos equipa com ferramentas espirituais poderosas — Sua Palavra, a oração, as reuniões e o ministério — para nos ajudar a vencer qualquer tentação.",
-                paraMeditacao: "A minha rotina diária de leitura da Bíblia e oração está forte o suficiente para me ajudar a rejeitar imediatamente qualquer tentação?",
-                aplicacaoPessoal: "Manter regularidade na leitura diária da Bíblia e na meditação, pedindo a Jeová em oração que molde meus desejos para amar o bem e odiar o mal.",
-                aplicacaoMinisterio: "Incentivar os estudantes da Bíblia a desenvolver o hábito de orar e ler a Palavra de Deus todos os dias para vencerem hábitos antigos.",
-                fraseImpacto: "Uma mente cheia da Palavra de Deus não deixa espaço para as tentações deste mundo!",
+                examineFonteLink: "https://wol.jw.org/pt/wol/d/r5/lp-t/2024485#h=21:0-24:68",
+                resumo: "A melhor defesa contra as tentações é alimentar pensamentos bons. Quando aprendemos a odiar o mal e amar o bem, nossa determinação de fazer o certo fica mais forte. Para isso, Jeová nos dá ajuda: as reuniões, a pregação, o estudo da Bíblia com meditação e a oração constante.",
+                comentario: "A luta contra a tentação começa na mente. Ficar imaginando como seria fazer algo errado só aumenta o desejo. O melhor é rejeitar a ideia na hora e colocar um pensamento bom no lugar dela. O salmista amava a lei de Deus e meditava nela o dia inteiro (Salmo 119:97). Por isso conseguia dizer com firmeza que se recusava a andar num caminho mau.\n\nMas boa intenção não basta. Jesus disse que o espírito está disposto, mas a carne é fraca (Mateus 26:41). O “espírito” é a força que vem do coração e nos motiva a agir, e a “carne” representa o ser humano imperfeito. É por isso que precisamos da ajuda de Jeová todos os dias. As atividades espirituais mantêm a mente ocupada com o que é bom, e a oração nos aproxima de quem pode nos dar forças.",
+                curiosidade: "O Salmo 119 é um acróstico. São 22 estrofes, uma para cada letra do alfabeto hebraico, e os 8 versículos de cada estrofe começam com a mesma letra no texto original. Assim se chega aos 176 versículos do capítulo mais longo da Bíblia. Esse estilo talvez servisse para ajudar na memorização, algo muito útil para quem queria levar a palavra de Deus no coração.",
+                bomExemplo: "Jó. Ele não esperou a tentação chegar para decidir o que faria: fez um pacto com os seus olhos para não olhar de modo impróprio para outras mulheres (Jó 31:1). Essa decisão antecipada o ajudou a ficar longe da imoralidade.",
+                mauExemplo: "Pedro, na noite em que Jesus foi preso. Ele garantiu que nunca abandonaria Jesus, mas dormiu quando deveria orar e, horas depois, negou seu Mestre três vezes (Mateus 26:33-35, 40, 69-75). O excesso de confiança o deixou despreparado. Felizmente, ele se arrependeu e voltou a servir com coragem.",
+                sobreJeova: "Jeová é santo e odeia o que é mau, mas também conhece as nossas limitações. Em vez de apenas exigir que resistamos, ele nos dá sua Palavra, os irmãos, a pregação e a oração. E, quando nos achegamos a ele, ele se achega a nós (Tiago 4:8).",
+                paraMeditacao: "Em que situações eu confio demais nas minhas próprias forças? Quando surge um pensamento errado, eu o rejeito na hora ou deixo que ele fique? Minhas orações incluem pedidos específicos de ajuda contra as minhas fraquezas?",
+                aplicacaoPessoal: "Identifique uma situação que costuma ser uma tentação para você e decida agora o que vai fazer quando ela aparecer. Escolha um versículo para relembrar nesses momentos, como Salmo 119:101, e fale com Jeová sobre essa fraqueza específica.",
+                aplicacaoMinisterio: "Ajude o estudante da Bíblia que luta contra um mau hábito a trocar o errado pelo certo, e não apenas a parar com o errado. Leia com ele Amós 5:15 e Mateus 26:41, e combinem uma meta simples, como orar sempre que a vontade aparecer.",
+                fraseImpacto: "Quem enche a mente do que é bom não deixa espaço para o que é mau!",
                 videoTitle: "Seu prazer está na lei de Jeová",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201507_2_VIDEO"
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwbmw_201507_2_VIDEO"
             },
             {
                 date: "2026-12-18",
@@ -574,22 +579,22 @@
                 textoBiblicoRef: "Salmo 32:8",
                 textoBiblico: "Eu darei a você perspicácia e o instruirei no caminho em que deve andar. Eu o aconselharei com os meus olhos fixos em você.",
                 linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/19/32#v=19032008",
-                termoPesquisaSugerido: "Treinar outros generosidade",
+                termoPesquisaSugerido: "Treinar generosidade",
                 examine: "Tente imitar a Jeová quando for treinar outros. Lembre-se que Jeová é muito generoso ao dividir o que sabe. Da mesma forma, nós compartilhamos tudo o que já sabemos com aqueles que estão aprendendo. Nós não deixamos de ensinar a outros o que sabemos com medo de tomarem nosso lugar. E nem devemos pensar: ‘Ninguém nunca me treinou! Ele que se vire.’ Nenhum servo de Jeová deveria pensar dessa maneira. Em vez disso, ficamos felizes não só de compartilhar aquilo que sabemos, ‘mas também de dar tudo de nós’ para aqueles a quem treinamos. (1 Tes. 2:8) Nossa esperança é que eles, “por sua vez, estarão qualificados para ensinar outros”. (2 Tim. 2:1, 2) Se todos nós formos generosos e ensinarmos aquilo que sabemos, vamos criar uma corrente de generosidade que resultará em alegria para todos.",
                 examineFonte: "w24.09 29 §§ 12-13",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.09+29",
-                resumo: "Imitar a generosidade de Jeová ao compartilhar sem reservas nossa experiência e treinamento com outros fortalece a congregação e cria uma corrente contínua de alegria e capacitação.",
-                comentario: "Na organização de Jeová, o conhecimento e as habilidades não são guardados por ciúme ou insegurança, mas transmitidos com carinho para que novos irmãos fiquem plenamente habilitados a servir e ensinar.",
-                curiosidade: "A corrente de ensino descrita pelo apóstolo Paulo em 2 Timóteo 2:2 abrange quatro gerações espirituais: Paulo ensinou Timóteo, que deveria confiar essas verdades a homens fiéis, os quais, por sua vez, ensinariam a outros.",
-                bomExemplo: "O apóstolo Paulo e Barnabé, que dedicaram tempo e afeto para treinar jovens como Timóteo e João Marcos, preparando-os para assumir grandes responsabilidades.",
-                mauExemplo: "Os escribas e fariseus do primeiro século, que monopolizavam o conhecimento religioso para se sentirem superiores e fechavam o acesso ao entendimento para o povo comum.",
-                sobreJeova: "Jeová é um Instrutor generoso e paciente que observa seus servos com carinho e compartilha abertamente Sua sabedoria e perspicácia.",
-                paraMeditacao: "Compartilho com alegria e paciência o que aprendi nas minhas designações e no ministério? Estou ajudando outros a progredir espiritualmente?",
-                aplicacaoPessoal: "Convidar um publicador mais novo ou menos experiente para trabalhar junto no ministério ou compartilhar dicas práticas de estudo e preparação.",
-                aplicacaoMinisterio: "Treinar os estudantes da Bíblia desde o início para que saibam explicar de maneira simples aos familiares e amigos o que estão aprendendo.",
-                fraseImpacto: "Compartilhar com generosidade o que sabemos multiplica a alegria e fortalece toda a congregação!",
-                videoTitle: "Qualidades de um bom instrutor",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb-101_5_VIDEO"
+                examineFonteLink: "https://wol.jw.org/pt/wol/d/r5/lp-t/2024567#h=19:0-20:795",
+                resumo: "Jeová reparte com generosidade o que sabe, e quem treina outros pode fazer o mesmo. Isso significa ensinar tudo o que aprendemos, sem medo de perder o lugar e sem ressentimento por não termos recebido o mesmo treinamento. Quem aprende assim também vai ensinar, e a alegria se espalha.",
+                comentario: "Repare em como Jeová ensina: ele instrui, aconselha e mantém os olhos fixos em quem está aprendendo. Não é só passar uma informação e ir embora. Ele fez isso até com o próprio Filho, pois “lhe mostra todas as coisas que Ele mesmo faz” (João 5:20). Um bom treinador segue o mesmo caminho: explica, mostra na prática, fica por perto e elogia o progresso.\n\nPaulo também pensava no futuro. O que ele ensinou a Timóteo devia chegar a homens fiéis, que ensinariam ainda outros (2 Timóteo 2:2). Quando alguém guarda só para si o que sabe, essa corrente se quebra. O que mantém a corrente firme é o amor: quem ama não enxerga o aprendiz como concorrente, e sim como alguém por quem vale a pena dar tudo de si (1 Tessalonicenses 2:8).",
+                curiosidade: "O verbo hebraico ligado à ideia de “perspicácia” pode significar “examinar”, “ser prudente” e “agir com inteligência”. Entender é conseguir distinguir uma coisa da outra. A perspicácia vai um passo além: é enxergar as razões por trás de uma situação e usar esse conhecimento com bom juízo na prática. É isso que Jeová promete dar a quem aceita ser ensinado por ele.",
+                bomExemplo: "Moisés. Josué era seu ajudante desde jovem (Números 11:28). Quando Jeová o escolheu para liderar Israel, Moisés não se sentiu ameaçado. Ele passou a Josué parte da sua autoridade diante de toda a assembleia e o encorajou a ser corajoso e forte (Números 27:18-20; Deuteronômio 31:7). O resultado foi um líder preparado e um povo bem cuidado.",
+                mauExemplo: "O rei Saul. Davi servia com lealdade e poderia ter sido motivo de alegria para ele. Mas, quando o povo elogiou Davi, Saul ficou irado, pensou que ia perder o reino e passou a olhar para ele com desconfiança (1 Samuel 18:6-9). O medo de perder o lugar fez Saul tratar como inimigo alguém que só queria ajudar.",
+                sobreJeova: "Jeová é o maior Professor que existe e tem prazer em ensinar. Ele se apresenta como “Aquele que ensina o que é melhor para você” (Isaías 48:17). Quando pedimos sabedoria, ele dá com generosidade e sem nos censurar (Tiago 1:5). Ele não humilha quem está aprendendo: acompanha com carinho cada passo.",
+                paraMeditacao: "Existe algo que eu sei fazer bem e que ainda não ensinei a ninguém? Quando alguém que treinei se destaca, eu fico feliz ou me sinto ameaçado? Aceito com humildade quando outros querem me ensinar?",
+                aplicacaoPessoal: "Escolha uma pessoa e uma habilidade para ensinar nesta semana: preparar um comentário, cuidar de uma tarefa no Salão do Reino ou até fazer uma receita. Mostre como se faz, deixe a pessoa tentar e elogie algo específico. Em casa, os pais podem explicar aos filhos não só o que fazer, mas também o motivo.",
+                aplicacaoMinisterio: "Convide alguém com menos experiência para trabalhar com você. Antes de cada porta, combinem o que vão dizer. Depois, comente algo que a pessoa fez bem e dê uma sugestão simples. E, com o estudante da Bíblia, o objetivo é que um dia ele também possa ensinar outros (Mateus 28:19, 20).",
+                fraseImpacto: "Quem ensina tudo o que sabe não perde o lugar, ganha companhia no serviço a Jeová!",
+                videoTitle: "Imite o Treinador perfeito, Jeová",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwbvod24_51_VIDEO"
             },
             {
                 date: "2026-12-19",
@@ -597,20 +602,20 @@
                 textoBiblicoRef: "Romanos 12:5",
                 textoBiblico: "Individualmente, somos membros que pertencem uns aos outros.",
                 linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/45/12#v=45012005",
-                termoPesquisaSugerido: "Membros congregação valor",
+                termoPesquisaSugerido: "Membros congregação",
                 examine: "Alguns irmãos acham que não têm nenhuma habilidade especial que possa ser usada na congregação. Se você pensa assim, não fique desanimado. Com certeza, você tem qualidades que podem ser muito úteis. O que você acha de ler as palavras de Paulo em 1 Coríntios 12:12-30 e orar sobre isso? Nesse texto, Paulo deixa claro que cada servo de Jeová — e isso inclui você — é muito importante e necessário para a congregação. Então, faça o que estiver ao seu alcance para servir a Jeová e para ajudar os irmãos. Pode ter certeza que, quando os anciãos forem dar alguma designação para você, eles vão levar em conta o que você consegue fazer. (Rom. 12:4-8) Todo cristão deve fortalecer sua amizade com Jeová, estar disposto a servir outros com alegria e dar um bom exemplo na sua conduta.",
                 examineFonte: "w24.11 17 §§ 12-13",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.11+17",
-                resumo: "Cada servo de Jeová possui qualidades valiosas e desempenha um papel indispensável na congregação, sendo apreciado por sua disposição em servir com alegria e bom exemplo.",
-                comentario: "Assim como cada parte do corpo humano tem uma função vital, a congregação funciona em harmonia quando cada irmão e irmã oferece o seu melhor dentro das suas próprias circunstâncias.",
-                curiosidade: "Em 1 Coríntios 12, o apóstolo Paulo ilustrou a interdependência dos cristãos mostrando que até os membros do corpo que parecem mais fracos ou menos vistosos são absolutamente necessários para o bem-estar do todo.",
-                bomExemplo: "Dorcas (Tabita), na congregação de Jope, que usou suas habilidades práticas de costura para fazer roupas para as viúvas necessitadas, tornando-se profundamente querida por todos.",
-                mauExemplo: "O escravo da parábola dos talentos que recebeu apenas um talento e, por se comparar e subestimar sua capacidade, deixou de usá-lo no serviço de seu senhor.",
-                sobreJeova: "Jeová conhece individualmente cada um dos seus servos, valoriza nossas qualidades únicas e nos dá lugar de honra em Sua família espiritual.",
-                paraMeditacao: "Reconheço o valor que tenho para Jeová e para a congregação sem me comparar com outros? Coloco minhas qualidades e disposição ao serviço dos irmãos?",
-                aplicacaoPessoal: "Ler 1 Coríntios 12:12-30 com oração e identificar maneiras práticas de apoiar minha congregação com alegria esta semana.",
-                aplicacaoMinisterio: "Encorajar pessoas que se sentem inseguras ou sem valor, mostrando que na congregação cristã cada pessoa é amada e útil aos olhos de Deus.",
-                fraseImpacto: "Na congregação de Jeová, ninguém é dispensável: cada servo é precioso e necessário!",
+                examineFonteLink: "https://wol.jw.org/pt/wol/d/r5/lp-t/2024642#h=21:0-22:463",
+                resumo: "Ninguém é sem importância na congregação. Cada servo de Jeová tem qualidades úteis e faz falta, mesmo que ache que não tem nenhuma habilidade especial. O que conta é cuidar da amizade com Jeová, servir com alegria, dar bom exemplo e fazer o que está ao nosso alcance.",
+                comentario: "Paulo comparou a congregação a um corpo. Ninguém diz que a mão é inútil porque não enxerga, nem que o olho é inútil porque não segura nada. Foi Deus quem dispôs cada membro “assim como lhe agradou” (1 Coríntios 12:18). Então, quando alguém se acha desnecessário, vale lembrar quem foi que o colocou ali. Até os membros que parecem mais fracos são necessários (1 Coríntios 12:22).\n\nO conselho vale nos dois sentidos. Quem se acha pequeno demais precisa enxergar o próprio valor, e quem se acha grande demais precisa de bom senso para não pensar de si mesmo mais do que deve (Romanos 12:3). Pertencer uns aos outros também significa cuidar: se um sofre, todos sofrem; se um recebe honra, todos se alegram (1 Coríntios 12:26). Alegrar-se com o privilégio do outro é um jeito de mostrar que entendemos isso.",
+                curiosidade: "A própria carta aos romanos é um exemplo de trabalho em equipe. Paulo é o autor, mas foi Tércio quem a escreveu ou transcreveu para ele, e aproveitou para mandar suas saudações (Romanos 16:22). Ele é o único secretário de Paulo identificado pelo nome na Bíblia. E é possível que Febe, uma irmã de Cencreia, tenha levado a carta até Roma (Romanos 16:1, 2).",
+                bomExemplo: "Dorcas. A Bíblia não diz que ela fazia discursos nem que liderava alguma obra. Ela fazia boas obras, ajudava os pobres e costurava roupas. Quando morreu, as viúvas choraram e mostraram a Pedro as peças que ela tinha feito (Atos 9:36, 39). Uma habilidade simples, usada com amor, deixou uma marca profunda na congregação.",
+                mauExemplo: "Corá. Como levita, ele já tinha o privilégio de servir no tabernáculo. Mas achou pouco e quis também o sacerdócio, liderando uma rebelião contra Moisés e Arão (Números 16:3, 8-10). Em vez de valorizar o lugar que Jeová tinha lhe dado, ele desejou o lugar de outro e perdeu tudo.",
+                sobreJeova: "Jeová não mede ninguém pela aparência, pela instrução ou pelo talento. “O homem vê a aparência, mas Jeová vê o coração” (1 Samuel 16:7). Ele deu honra também às partes do corpo que pareciam menos importantes, para que não houvesse divisão (1 Coríntios 12:24, 25). E nunca se esquece do amor que mostramos ao servir os irmãos (Hebreus 6:10).",
+                paraMeditacao: "Eu me comparo com outros irmãos ou valorizo o que Jeová me permite fazer? Que qualidade minha poderia ajudar alguém da congregação nesta semana? Fico feliz de verdade quando outro irmão recebe uma designação?",
+                aplicacaoPessoal: "Leia com calma 1 Coríntios 12:12-30 e ore pedindo a Jeová que o ajude a enxergar onde você pode ser útil. Depois, ofereça algo concreto: uma carona, ajuda na limpeza, uma visita a um irmão idoso. Diga também a alguém da congregação o quanto o trabalho dele faz diferença.",
+                aplicacaoMinisterio: "Cada um tem um jeito de ajudar as pessoas a conhecer a Jeová. Se você é bom ouvinte, use isso na conversa. Se gosta de escrever, dê testemunho por carta. E, com quem se sente sem valor, leia 1 Samuel 16:7 e mostre que Deus vê nele o que os outros talvez não vejam.",
+                fraseImpacto: "No corpo que Jeová formou, não existe membro sobrando!",
                 videoTitle: "Todos os membros são necessários",
                 videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201701_11_VIDEO"
             },
@@ -620,22 +625,22 @@
                 textoBiblicoRef: "1 Samuel 1:10",
                 textoBiblico: "Ela começou a orar a Jeová e a chorar sem parar.",
                 linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/9/1#v=9001010",
-                termoPesquisaSugerido: "Ana oração consolo",
+                termoPesquisaSugerido: "Ana oração lágrimas",
                 examine: "Ana enfrentou vários problemas que a fizeram derramar lágrimas de tristeza. Um desses problemas era que o marido de Ana tinha outra esposa, chamada Penina, que a odiava. Como se isso já não bastasse, Ana não podia ter filhos, enquanto Penina tinha vários filhos. (1 Sam. 1:1, 2) Penina passava o tempo todo humilhando Ana porque ela era estéril. Ana ficou tão triste que “ela chorava e não comia”, e o seu coração ficou ‘muito angustiado’. (1 Sam. 1:6, 7, 10) O que Ana fez para se sentir melhor? Uma coisa que a ajudou foi ir até o centro da adoração pura, o tabernáculo. Lá, ela implorou para Jeová ‘olhar para a sua aflição e se lembrar dela’. (1 Sam. 1:11) Jeová viu o sofrimento dela, ouviu o seu choro e depois a abençoou dando filhos a ela. — 1 Sam. 1:19, 20; 2:21.",
                 examineFonte: "w24.12 21 §§ 5-7",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.12+21",
-                resumo: "Mesmo sob profunda angústia e humilhação, Ana buscou consolo na adoração pura e derramou seu coração em oração a Jeová, que ouviu seu clamor e transformou sua tristeza em bênçãos.",
-                comentario: "O exemplo de Ana ensina que, nas horas de maior dor emocional, não devemos nos afastar das reuniões nem reter nossas lágrimas, mas abrir o coração a Jeová com plena confiança em Sua compaixão.",
-                curiosidade: "Quando o sumo sacerdote Eli observou Ana orando em Siló, apenas seus lábios se moviam sem que se ouvisse som algum, evidenciando o quão íntima, silenciosa e profunda era aquela súplica de coração.",
-                bomExemplo: "Ana, que não revidou as provocações de Penina nem deixou de ir ao tabernáculo, mas confiou sua dor a Jeová em oração fervorosa e recuperou a paz.",
-                mauExemplo: "Penina, que usou sua própria bênção de ter filhos para humilhar e provocar cruelmente sua companheira em um momento de vulnerabilidade.",
-                sobreJeova: "Jeová é um Deus compassivo e atento que enxerga nossas lágrimas silenciosas, compreende nossa angústia íntima e nos fortalece no tempo devido.",
-                paraMeditacao: "Quando enfrento situações que me causam grande tristeza ou angústia, sigo o exemplo de Ana de não faltar às reuniões e derramar tudo em oração a Jeová?",
-                aplicacaoPessoal: "Manter-me firme na assistência às reuniões mesmo em dias difíceis e abrir o coração sem reservas a Jeová em oração.",
-                aplicacaoMinisterio: "Compartilhar a história de Ana com pessoas que passam por dores familiares ou emocionais, mostrando como a oração sincera a Deus traz alívio verdadeiro.",
-                fraseImpacto: "Quando derramamos nossas lágrimas diante de Jeová em oração, Ele ouve o nosso clamor e nos dá paz!",
-                videoTitle: "Que o meu clamor por ajuda te alcance",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwbmw_201511_1_VIDEO"
+                examineFonteLink: "https://wol.jw.org/pt/wol/d/r5/lp-t/2024681#h=12:0-14:539",
+                resumo: "Ana sofria por não ter filhos e ainda era humilhada dentro da própria casa. Na sua dor, ela foi ao lugar de adoração e abriu o coração para Jeová. Ele viu o sofrimento, ouviu o choro e a abençoou. Quando estamos tristes, esse continua sendo o melhor caminho.",
+                comentario: "Um detalhe do relato é muito bonito. Depois de orar, Ana foi embora, comeu e já “não estava mais com o rosto abatido” (1 Samuel 1:18). A situação dela ainda era a mesma: Penina continuava lá, e o filho não tinha chegado. O que mudou foi o coração de Ana, porque ela deixou o peso da sua dor com Jeová. Muitas vezes, a paz chega antes da solução.\n\nHá outra lição aqui. A tristeza costuma nos empurrar para o isolamento, mas Ana foi para perto da adoração a Jeová. Hoje, ir às reuniões, mesmo cansados ou sem vontade, também nos coloca no lugar onde recebemos consolo da Palavra de Deus e dos irmãos (Hebreus 10:24, 25). Ela mesma explicou o que fez: “Derramo a minha alma perante Jeová” (1 Samuel 1:15). Nós podemos fazer igual, com todas as palavras e todas as lágrimas.",
+                curiosidade: "Todos os anos, a família de Ana viajava até Silo, cidade no território de Efraim, uns 15 quilômetros ao norte-nordeste de Betel. O tabernáculo foi armado ali nos dias de Josué e permaneceu naquela cidade durante a maior parte do período dos juízes, ou talvez todo ele (Josué 18:1). Ou seja, a oração de Ana foi feita bem no centro da adoração verdadeira da época.",
+                bomExemplo: "Neemias. Quando soube que Jerusalém estava em ruínas e que o povo sofria, ele se sentou, chorou e ficou de luto por dias. Mas não parou no choro: jejuou e orou a Deus (Neemias 1:3, 4). Essa oração foi o começo de uma grande obra, pois Jeová o usou para reconstruir as muralhas da cidade.",
+                mauExemplo: "O rei Acaz. Na hora da aflição, ele fez o contrário de Ana: “agiu de modo ainda mais infiel com Jeová” (2 Crônicas 28:22). Em vez de procurar a Deus, ofereceu sacrifícios aos deuses de Damasco, achando que eles o ajudariam. Só conseguiu fazer a si mesmo e ao povo tropeçar (2 Crônicas 28:23).",
+                sobreJeova: "Jeová não fica indiferente às nossas lágrimas. Para Davi, era como se Deus as recolhesse num odre e as registrasse num livro (Salmo 56:8). Ele está perto dos que têm o coração quebrantado (Salmo 34:18) e sente a aflição do seu povo (Isaías 63:9). Um Pai assim nunca acha exagerada a dor de um filho.",
+                paraMeditacao: "Quando estou triste, eu me afasto ou procuro Jeová e os irmãos? Minhas orações contam o que eu realmente sinto ou só repetem palavras? Será que minhas palavras já aumentaram a dor de alguém, como Penina fazia com Ana?",
+                aplicacaoPessoal: "Separe hoje um momento tranquilo para contar a Jeová, com detalhes, aquilo que mais pesa no seu coração. Não deixe de ir à próxima reunião por causa do desânimo. E pense em alguém que está sofrendo: mande uma mensagem carinhosa ou faça uma visita, sem cobrar explicações.",
+                aplicacaoMinisterio: "Muita gente chora sozinha e acha que Deus não percebe. Você pode perguntar: “Será que Deus nota quando a gente sofre?” Depois, leia Salmo 34:18 ou Salmo 56:8. Se a pessoa aceitar conversar mais, mostre a promessa de que Deus vai enxugar toda lágrima (Apocalipse 21:4).",
+                fraseImpacto: "Nenhuma lágrima derramada em oração passa despercebida por Jeová!",
+                videoTitle: "Jeová ouve as nossas súplicas",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwbvod25_7_VIDEO"
             },
             {
                 date: "2026-12-21",
@@ -643,22 +648,22 @@
                 textoBiblicoRef: "Provérbios 8:31",
                 textoBiblico: "Minha maior alegria eram os filhos dos homens.",
                 linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/20/8#v=20008031",
-                termoPesquisaSugerido: "Jesus amor pessoas",
+                termoPesquisaSugerido: "Amor Jesus pessoas",
                 examine: "O resgate nos ensina que Jesus se preocupa muito com as pessoas, principalmente com seus discípulos. (João 13:1) Por exemplo, Jesus sabia que passaria por muitas coisas difíceis, incluindo uma morte dolorosa. Mas ele não via as coisas que precisava fazer aqui na Terra apenas como uma série de tarefas que Jeová tinha dado. Pelo contrário, Jesus se dedicou de todo o coração a pregar às pessoas, ensiná-las e ajudá-las. Até no último dia de sua vida, ele lavou os pés dos apóstolos e deu a eles as instruções e o encorajamento que precisavam. (João 13:12-15) E até quando estava pendurado na estaca, Jesus tirou tempo para dar uma esperança ao criminoso que estava ao seu lado e para pedir a João que cuidasse de sua mãe. (Luc. 23:42, 43; João 19:26, 27) Fica claro que Jesus mostrou profundo amor pelas pessoas, não só por entregar sua vida, mas também por cada coisa que fez enquanto esteve aqui na Terra.",
                 examineFonte: "w25.01 23 § 11",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w25.01+23",
-                resumo: "Jesus demonstrou intenso carinho pelos humanos não apenas ao entregar sua vida em resgate, mas em cada gesto atencioso e abnegado durante seu ministério e até nos momentos finais na estaca.",
-                comentario: "Para Jesus, servir a humanidade nunca foi uma obrigação mecânica; mesmo sob dor extrema, sua mente estava voltada para consolar outros e cuidar de sua família e de seus discípulos.",
-                curiosidade: "Em Provérbios capítulo 8, Jesus em sua existência pré-humana é personificado como a sabedoria, revelando que desde a criação da humanidade ele já nutria profunda afeição pelos seres humanos.",
-                bomExemplo: "Jesus Cristo, que até mesmo enquanto sofria na estaca de tortura demonstrou compaixão ao assegurar esperança ao malfeitor arrependido e providenciar amparo para sua mãe, Maria.",
-                mauExemplo: "Os líderes religiosos do primeiro século, que impunham fardos pesados sobre o povo sem mover um dedo para ajudá-los com verdadeiro amor.",
-                sobreJeova: "Jeová compartilha do mesmo amor profundo pelos humanos que seu Filho demonstrou, tendo enviado Jesus para salvar a humanidade.",
-                paraMeditacao: "Encaro minhas atividades espirituais e a ajuda aos irmãos como uma alegria genuína, ou apenas como tarefas a cumprir? Lembro-me de cuidar dos outros mesmo quando estou cansado ou enfrentando problemas?",
-                aplicacaoPessoal: "Demonstrar atenção prática aos familiares e irmãos idosos, imitando o cuidado terno que Jesus teve por sua mãe e seus discípulos.",
-                aplicacaoMinisterio: "Pregar com empatia e calor humano, mostrando às pessoas que Jesus e Jeová realmente se importam com cada uma delas.",
-                fraseImpacto: "O amor de Jesus pelos humanos brilhou em cada gesto de sua vida e atingiu o auge no resgate!",
+                examineFonteLink: "https://wol.jw.org/pt/wol/d/r5/lp-t/2025243#h=19:0-19:1005",
+                resumo: "Jesus ama as pessoas de coração. Ele não cumpriu sua missão na Terra como quem risca itens de uma lista: pregou, ensinou e ajudou com carinho, até nas horas de maior dor. O amor dele aparece tanto na morte de sacrifício como em cada gesto do dia a dia.",
+                comentario: "Antes de vir à Terra, o Filho de Deus já gostava dos seres humanos. Ele foi o “trabalhador perito” ao lado de Jeová na criação, e sua maior alegria eram os filhos dos homens (Provérbios 8:30, 31). Quando viveu entre nós, esse sentimento ficou visível. Certa vez, cansado e querendo descansar, ele viu a multidão, teve pena e começou a lhes ensinar muitas coisas (Marcos 6:34).\n\nNa última noite com os apóstolos, Jesus sabia exatamente o que o esperava, mas estava pensando neles. “Tendo amado os seus que estavam no mundo, ele os amou até o fim” (João 13:1). Isso nos ajuda a avaliar o nosso serviço a Jeová. Podemos pregar, participar e ajudar por costume, ou fazer tudo isso porque nos importamos com as pessoas. Elas percebem a diferença.",
+                curiosidade: "No Israel antigo, o calçado mais comum era a sandália, uma sola presa ao pé e ao tornozelo por tiras de couro. Os pés ficavam sujos de poeira ou de lama. Por isso, um bom anfitrião providenciava que os pés dos visitantes fossem lavados, tarefa geralmente feita por um escravo. Foi esse serviço humilde que Jesus escolheu fazer pelos discípulos (João 13:4, 5).",
+                bomExemplo: "Epafrodito. Os irmãos de Filipos o enviaram para ajudar Paulo, que estava preso em Roma. Ele ficou doente a ponto de quase morrer, mas o que o deixou deprimido foi saber que os irmãos estavam preocupados com ele (Filipenses 2:25-27). Paulo disse que se deve prezar homens assim, que arriscam a vida para servir (Filipenses 2:29, 30).",
+                mauExemplo: "Os fariseus. Eles conheciam a Lei, mas desprezavam as pessoas comuns que escutavam Jesus e as chamavam de “amaldiçoadas” (João 7:49). Para eles, o povo simples não merecia atenção. Conhecimento sem amor os deixou cegos para as necessidades dos outros e para o próprio Messias.",
+                sobreJeova: "Jesus imitava o Pai em tudo, então o carinho dele pelas pessoas mostra o que Jeová sente por nós. Foi Jeová quem “amou tanto o mundo, que deu o seu Filho unigênito” (João 3:16). E quem não poupou o próprio Filho com certeza vai nos dar tudo o mais de que precisamos (Romanos 8:32).",
+                paraMeditacao: "Eu vejo as pessoas como parte de uma tarefa ou com o interesse que Jesus tinha por elas? Quando estou cansado ou com problemas, ainda consigo pensar nos outros? O que mais me toca no modo como Jesus tratava as pessoas?",
+                aplicacaoPessoal: "Leia hoje o capítulo 13 de João e anote um detalhe que mostra o carinho de Jesus. Depois, imite esse detalhe em casa: faça sem que ninguém peça uma tarefa que os outros evitam. E, quando conversar com alguém, deixe o celular de lado e escute com atenção.",
+                aplicacaoMinisterio: "Antes de sair ao serviço de campo, peça a Jeová que o ajude a enxergar cada morador como Jesus enxergaria. Se a pessoa parecer triste ou preocupada, adapte a conversa. Escutar com paciência e ler um texto consolador pode valer mais do que seguir o que você tinha preparado.",
+                fraseImpacto: "Jesus não cumpriu tarefas, ele amou pessoas até o fim!",
                 videoTitle: "Imite o amor de Jesus",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201809_9_VIDEO"
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwbvod25_20_VIDEO"
             },
             {
                 date: "2026-12-22",
@@ -666,22 +671,22 @@
                 textoBiblicoRef: "Isaías 53:5",
                 textoBiblico: "Ele sofreu punição para que tivéssemos paz; e, por causa das suas feridas, fomos curados.",
                 linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/23/53#v=23053005",
-                termoPesquisaSugerido: "Resgate cura perdão",
+                termoPesquisaSugerido: "Perdão Jeová resgate",
                 examine: "A Bíblia usa uma comparação para nos ajudar a entender a sensação de liberdade que vem com o verdadeiro perdão. Ela diz que somos como “escravos do pecado”, mas que, quando Jeová nos perdoa, somos “libertados do pecado”. (Rom. 6:17, 18; Apo. 1:5) O perdão de Jeová nos livra completamente do pecado, e essa é uma sensação maravilhosa! Por causa do resgate que Jeová nos ofereceu por meio do seu Filho, nós fomos, por assim dizer, curados. (1 Ped. 2:24) Da mesma forma que uma pessoa que tem uma doença séria fica extremamente feliz quando é curada, nós também ficamos muito felizes por ter uma relação achegada com Jeová e ter os nossos pecados perdoados. Tudo isso só é possível por causa do resgate. Assim, Jeová nos perdoa, e nós podemos ter uma amizade bem achegada com ele.",
                 examineFonte: "w25.02 11 § 16; 13 § 17",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w25.02+11",
-                resumo: "Por meio do sacrifício de Jesus, Jeová nos liberta da escravidão do pecado e nos cura espiritualmente, permitindo uma amizade íntima e pacífica com Ele.",
-                comentario: "A profecia messiânica de Isaías 53 ilustra que as feridas e o sofrimento de Cristo são o remédio divino que restaura nossa saúde espiritual e nos reconcilia com o Criador.",
-                curiosidade: "Escrita mais de sete séculos antes do nascimento de Jesus, a profecia de Isaías capítulo 53 descreve com precisão impressionante os sofrimentos do Messias e o propósito expiatório de sua morte.",
-                bomExemplo: "O eunuco etíope que, ao ler Isaías capítulo 53 e compreender como aquela profecia se cumpriu em Jesus, prontamente exerceu fé e pediu para ser batizado.",
-                mauExemplo: "Os israelitas incrédulos dos dias de Isaías e de Jesus, que desprezaram o Servo escolhido de Jeová e não deram valor ao sacrifício que traria cura espiritual.",
-                sobreJeova: "Jeová é o Grande Médico espiritual que providenciou a cura definitiva para o pecado e a morte por meio do amoroso sacrifício de seu Filho.",
-                paraMeditacao: "Sinto diariamente a alegria e o alívio de ter sido libertado da escravidão do pecado pelo resgate? Valorizo minha amizade com Jeová como um tesouro precioso?",
-                aplicacaoPessoal: "Agradecer a Jeová em oração pelo perdão dos pecados e viver em harmonia com essa liberdade, rejeitando qualquer prática que desagrade a Deus.",
-                aplicacaoMinisterio: "Usar Isaías 53:5 para explicar aos interessados como a morte de Jesus trouxe paz com Deus e a perspectiva de cura física e espiritual completa.",
-                fraseImpacto: "Pelo sacrifício de Cristo, fomos curados do pecado e ganhamos paz e amizade com Jeová!",
-                videoTitle: "Gratidão pelo resgate",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201904_8_VIDEO"
+                examineFonteLink: "https://wol.jw.org/pt/wol/d/r5/lp-t/2025291#h=25:0-26:551",
+                resumo: "O perdão de Jeová é como a libertação de um escravo e a cura de um doente grave. Os dois quadros mostram alívio e alegria de verdade. Isso só é possível por causa do resgate. Graças a ele, nossos pecados são perdoados e podemos ter uma amizade achegada com Jeová.",
+                comentario: "A Bíblia usa várias comparações para descrever o perdão de Jeová. Manchas vermelhas como escarlate ficam brancas como a neve (Isaías 1:18). Pecados são “apagados”, e a palavra grega passa a ideia de remover sem deixar vestígio (Atos 3:19). Todas apontam para a mesma verdade: quando Jeová perdoa, ele não volta a cobrar aquela dívida.\n\nMesmo assim, alguns continuam se castigando por erros que Jeová já perdoou. É como sair da prisão e continuar vivendo dentro da cela. O escritor do Salmo 103 nos ajuda a pensar do jeito certo: Jeová põe nossas transgressões tão longe de nós “como o nascente é do poente”, e faz isso porque sabe como somos formados (Salmo 103:12-14). Aceitar esse perdão também é uma forma de mostrar fé no resgate.",
+                curiosidade: "Em 1947, um jovem pastor beduíno encontrou numa caverna perto do mar Morto um rolo de couro com o livro de Isaías completo. Ele é do segundo século antes de Cristo. Isso prova que as palavras de Isaías 53 já estavam escritas muito antes de Jesus nascer. E, quando o capítulo foi comparado com manuscritos produzidos uns mil anos depois, as diferenças eram mínimas.",
+                bomExemplo: "A mulher conhecida como pecadora que procurou Jesus na casa de um fariseu. Ela chorou, molhou os pés dele com as lágrimas e derramou neles óleo perfumado (Lucas 7:37, 38). Tinha muitos pecados, mas teve fé no perdão. Jesus disse a ela: “Sua fé salvou você. Vá em paz” (Lucas 7:50). Sua gratidão apareceu em atos de amor.",
+                mauExemplo: "O escravo da parábola que recebeu o perdão de uma dívida de 10.000 talentos, impossível de pagar. Logo depois, ele agarrou um companheiro que lhe devia só 100 denários e mandou prendê-lo (Mateus 18:24-30). Quem recebe tanta misericórdia e se recusa a perdoar mostra que não entendeu o valor do que ganhou.",
+                sobreJeova: "Jeová é “bom” e está “sempre pronto a perdoar” (Salmo 86:5). Ele tomou a iniciativa de pagar um preço altíssimo por nós quando ainda éramos pecadores (Romanos 5:8). O perdão dele não é um favor dado de má vontade: vem de um Pai misericordioso, que quer ter os filhos por perto.",
+                paraMeditacao: "Acredito mesmo que Jeová já me perdoou ou continuo carregando uma culpa antiga? O que eu faço no dia a dia para mostrar gratidão pelo resgate? Existe alguém a quem eu preciso perdoar, assim como fui perdoado?",
+                aplicacaoPessoal: "Se um erro do passado ainda incomoda você, ore sobre isso, leia Salmo 103:12-14 e coloque o seu nome no texto. Se for um pecado sério, procure a ajuda dos anciãos. E escolha hoje uma mágoa pequena para deixar para trás, por gratidão pelo perdão que você recebeu.",
+                aplicacaoMinisterio: "Muitas pessoas se sentem culpadas e acham que Deus nunca as aceitaria. Você pode perguntar: “O senhor acha que Deus perdoa qualquer pessoa arrependida?” Leia Isaías 1:18 e explique que o resgate torna isso possível. Na revisita, use Atos 3:19 para mostrar o que a pessoa precisa fazer.",
+                fraseImpacto: "As feridas de Cristo abriram o caminho para a nossa cura!",
+                videoTitle: "O perdão e a vida eterna são presentes de Jeová",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwbvod25_1_VIDEO"
             },
             {
                 date: "2026-12-23",
@@ -689,22 +694,22 @@
                 textoBiblicoRef: "2 Pedro 1:10",
                 textoBiblico: "Se vocês persistirem em fazer essas coisas, não falharão jamais.",
                 linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/61/1#v=61001010",
-                termoPesquisaSugerido: "Parábola talentos zelo",
+                termoPesquisaSugerido: "Parábola talentos diligência",
                 examine: "Na parábola dos talentos, Jesus falou sobre dois escravos que foram fiéis ao seu senhor, e de um que não foi. (Mat. 25:14-30) Os dois escravos fiéis representam os cristãos ungidos que são fiéis. O senhor, que é Jesus, os convida a ‘participar da alegria do seu senhor’. Ou seja, eles recebem a sua recompensa nos céus: a primeira ressurreição. (Mat. 25:21, 23; Apo. 20:5b) Por outro lado, o exemplo ruim do escravo preguiçoso deixa um aviso para os ungidos. Como assim? Eles têm que mostrar que trabalham duro e fazem o seu melhor. Na parábola dos talentos, assim como na parábola das virgens, Jesus não estava profetizando que alguns ungidos seriam preguiçosos. Em vez disso, ele estava explicando o que aconteceria se, por acaso, eles perdessem o zelo. Eles iriam falhar “em se assegurar da sua chamada e escolha” e não seriam aprovados para entrar no Reino dos céus.",
                 examineFonte: "w24.09 23 §§ 10, 12; 24 § 13",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.09+23",
-                resumo: "A parábola dos talentos destaca a importância do zelo constante e do trabalho diligente no serviço ao Senhor, advertindo contra a negligência espiritual.",
-                comentario: "Embora a aplicação direta da parábola envolva os cristãos ungidos, o princípio de usar diligentemente nossos recursos e habilidades no serviço a Jeová aplica-se a todos os servos de Deus hoje.",
-                curiosidade: "Nos tempos bíblicos, um talento não era uma simples moeda, mas uma unidade de peso equivalente a cerca de 34 quilogramas de prata ou ouro, representando uma quantia altíssima confiada aos escravos.",
-                bomExemplo: "Os dois escravos diligentes da parábola, que imediatamente negociaram com os talentos recebidos e dobraram o patrimônio do seu senhor, recebendo caloroso elogio.",
-                mauExemplo: "O escravo preguiçoso e indolente, que cavou um buraco na terra e escondeu o talento do seu senhor em vez de fazê-lo produzir frutos.",
-                sobreJeova: "Jeová recompensa generosamente os servos fiéis e diligentes que perseveram em boas obras até o fim.",
-                paraMeditacao: "Estou usando com zelo o tempo, as habilidades e as oportunidades que Jeová me confiou? Mantive meu entusiasmo espiritual firme ao longo dos anos?",
-                aplicacaoPessoal: "Identificar uma área do meu serviço a Jeová em que posso ser mais diligente esta semana e agir com determinação.",
-                aplicacaoMinisterio: "Ajudar os estudantes da Bíblia a compreender que a fé verdadeira é ativa e se demonstra por obras zelosas no serviço a Deus.",
-                fraseImpacto: "A perseverança zelosa no serviço ao Senhor garante nossa aprovação e alegria eterna!",
-                videoTitle: "Continue trabalhando duro para Jeová",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201805_8_VIDEO"
+                examineFonteLink: "https://wol.jw.org/pt/wol/d/r5/lp-t/2024566#h=19:0-22:405",
+                resumo: "Na parábola dos talentos, Jesus mostrou que os cristãos ungidos precisam trabalhar duro e fazer o seu melhor até o fim. Ele não estava profetizando que alguns seriam preguiçosos: estava dando um aviso amoroso. O princípio vale para todo servo de Jeová: quem persiste em fazer o que é certo não falha.",
+                comentario: "Na parábola, um escravo recebeu cinco talentos e outro recebeu dois, “a cada um segundo a sua capacidade” (Mateus 25:15). Os dois ouviram o mesmo elogio, apesar de terem conseguido valores diferentes (Mateus 25:21, 23). O senhor não comparou um com o outro: olhou para o esforço de cada um. O terceiro também poderia ter sido elogiado, mas não fez nada com o que recebeu.\n\nPedro explicou o que significa persistir. Ele falou de acrescentar à fé a virtude, o conhecimento, o autodomínio, a perseverança, a devoção a Deus e o amor, e disse que isso nos impede de ficar inativos (2 Pedro 1:5-8). Não se trata de um grande esforço de vez em quando, mas de um crescimento constante. Seja a nossa esperança viver no céu ou na Terra, “quem perseverar até o fim será salvo” (Mateus 24:13).",
+                curiosidade: "Um talento não era uma moeda, mas uma unidade de peso e de valor: 20,4 quilos de prata. Um trabalhador comum teria que juntar o salário de uns 20 anos para conseguir um só. Ou seja, até o escravo que recebeu “apenas” um talento tinha uma fortuna nas mãos. E esconder dinheiro no chão era comum: arqueólogos e agricultores já encontraram muitas moedas enterradas naquela região.",
+                bomExemplo: "O apóstolo Paulo. Mesmo depois de muitos anos de serviço, ele não achava que já tinha alcançado o prêmio. Continuava se esticando para as coisas à frente, como um corredor na pista (Filipenses 3:13, 14). Só perto do fim da vida ele pôde dizer: “Terminei a corrida, vivi de acordo com a fé” (2 Timóteo 4:7).",
+                mauExemplo: "Demas. Ele foi um dos companheiros mais próximos de Paulo, mas o abandonou quando o apóstolo mais precisava, “porque amava este mundo” (2 Timóteo 4:10). Talvez tenha sido atraído por uma vida mais confortável ou ficado com medo. De qualquer forma, parou no meio do caminho e perdeu um grande privilégio.",
+                sobreJeova: "Jeová é justo e conhece os limites de cada um. Ele não pede de nós o que não temos, mas valoriza muito o que fazemos de coração. Ele “não é injusto para se esquecer” da nossa obra e do amor que mostramos ao seu nome (Hebreus 6:10). Até os avisos dele são prova de amor, porque ele quer que todos alcancem a recompensa.",
+                paraMeditacao: "Eu comparo o que faço com o que outros fazem ou penso no que eu consigo dar a Jeová? Meu zelo hoje é igual, maior ou menor do que no passado? Que qualidade mencionada em 2 Pedro 1:5-7 eu preciso fortalecer?",
+                aplicacaoPessoal: "Escolha uma das qualidades de 2 Pedro 1:5-7 e faça algo prático com ela nos próximos dias. Se o seu zelo diminuiu, volte ao básico: um horário fixo para ler a Bíblia e uma participação simples na próxima reunião. Passos pequenos e constantes valem mais do que planos grandes que não saem do papel.",
+                aplicacaoMinisterio: "Talvez você ache que tem pouco para dar no ministério. Lembre que o escravo com dois talentos recebeu o mesmo elogio. Defina um alvo que caiba na sua realidade, como iniciar uma conversa por dia. Com um estudante da Bíblia que pensa em desistir, leia Mateus 24:13 e elogie o progresso que ele já fez.",
+                fraseImpacto: "Jeová não pede que façamos o que outros fazem, e sim que não paremos de dar o nosso melhor!",
+                videoTitle: "Use com sabedoria os talentos que você recebeu",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201710_11_VIDEO"
             },
             {
                 date: "2026-12-24",
@@ -712,22 +717,22 @@
                 textoBiblicoRef: "Filipenses 1:10",
                 textoBiblico: "Que vocês se certifiquem de quais são as coisas mais importantes.",
                 linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/50/1#v=50001010",
-                termoPesquisaSugerido: "Escolher emprego fé",
+                termoPesquisaSugerido: "Emprego decisões fé",
                 examine: "Todos nós queremos nos sustentar e cuidar das necessidades materiais da nossa família. (Ecl. 7:12; 1 Tim. 5:8) Ao escolher um emprego, é claro que vamos pensar em quanto vamos ganhar. Mas, se essa for a única coisa que levarmos em conta, estaremos andando pela vista. Se andamos pela fé, também vamos pensar em como o emprego que escolhemos poderia afetar nossa amizade com Jeová. Podemos nos perguntar: ‘Nesse emprego, será que eu vou precisar fazer alguma coisa que Jeová odeia?’ (Pro. 6:16-19) ‘Será que eu vou perder reuniões ou ter menos tempo para pregar ou para estudar a Bíblia? Será que eu vou precisar passar muito tempo longe da minha família?’ Se a resposta a uma dessas perguntas for sim, seria sábio não aceitar esse emprego, mesmo que esteja difícil encontrar trabalho. Nós andamos pela fé, por isso, tomamos decisões que mostram nossa confiança de que Jeová vai cuidar de nossas necessidades. — Mat. 6:33; Heb. 13:5.",
                 examineFonte: "w25.03 21 §§ 5-6",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w25.03+21",
-                resumo: "Ao tomar decisões profissionais, andar pela fé significa colocar a amizade com Jeová, as reuniões, a pregação e o bem-estar espiritual da família acima das vantagens financeiras.",
-                comentario: "Escolher um trabalho levando em conta os princípios bíblicos exige confiança real na promessa de Jesus em Mateus 6:33 de que, ao buscarmos primeiro o Reino, Deus suprirá nossas necessidades materiais.",
-                curiosidade: "Em Filipenses 1:10, o verbo grego traduzido como 'certifiquem-se' significa testar algo para distinguir o que é realmente excelente daquilo que é secundário ou prejudicial.",
-                bomExemplo: "Áquila e Priscila, que exerciam a profissão de fabricantes de tendas, mantendo um trabalho honesto que lhes permitia apoiar as reuniões e a pregação junto com o apóstolo Paulo.",
-                mauExemplo: "Demas, que abandonou o apóstolo Paulo e o serviço teocrático porque passou a amar o atual sistema de coisas e seus atrativos materiais.",
-                sobreJeova: "Jeová conhece todas as nossas necessidades materiais e abençoa quem coloca a adoração pura e a família em primeiro lugar.",
-                paraMeditacao: "As minhas decisões sobre trabalho e horários protegem minha presença nas reuniões, meu ministério e o convívio espiritual com minha família?",
-                aplicacaoPessoal: "Avaliar minhas prioridades profissionais e financeiras à luz de Mateus 6:33, mantendo uma vida simples e focada no Reino.",
-                aplicacaoMinisterio: "Encorajar estudantes que enfrentam desafios no emprego a confiar nas promessas de Jeová e fazer ajustes que honrem os princípios da Bíblia.",
-                fraseImpacto: "Quando colocamos as coisas espirituais em primeiro lugar, Jeová cuida de todo o resto!",
-                videoTitle: "Busque primeiro o Reino",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201709_9_VIDEO"
+                examineFonteLink: "https://wol.jw.org/pt/wol/d/r5/lp-t/2025325#h=12:0-13:686",
+                resumo: "Cuidar da família é uma responsabilidade séria, mas o salário não pode ser o único critério na escolha de um emprego. Quem anda pela fé também pergunta se o trabalho vai prejudicar a amizade com Jeová, a adoração ou a vida em família. Decisões assim mostram confiança de que Jeová vai cuidar de nós.",
+                comentario: "Nem sempre a escolha é entre o certo e o errado. Muitas vezes, é entre o importante e o mais importante. Por isso Paulo orou para que o amor dos filipenses aumentasse junto com “conhecimento exato e pleno discernimento” (Filipenses 1:9, 10). Quem tem esse discernimento percebe o custo real de uma proposta: um salário maior pode sair caro se levar embora as reuniões, a pregação e o tempo com a família.\n\nJesus não disse que as necessidades materiais são bobagem. Ele disse que o Pai sabe que precisamos de todas essas coisas e mostrou a ordem certa: primeiro o Reino (Mateus 6:32, 33). Ou seja, confiar em Jeová não é deixar de trabalhar. É trabalhar duro sem deixar que o trabalho decida o que vem primeiro na nossa vida.",
+                curiosidade: "Paulo sabia o que era trabalhar para se sustentar. Ele era fabricante de tendas, assim como Áquila e Priscila (Atos 18:3). Sua cidade, Tarso, ficava na Cilícia, região famosa por um tecido feito de pelos de cabra e usado em tendas. O material era grosso, áspero e difícil de cortar e costurar. Mesmo com esse trabalho pesado, ele mantinha o ministério em primeiro lugar.",
+                bomExemplo: "Levi, também chamado de Mateus. Ele estava sentado na coletoria de impostos quando Jesus o convidou a ser seu seguidor. “Deixando tudo para trás”, ele se levantou e foi (Lucas 5:27, 28). Trocou uma profissão que dava dinheiro por algo muito melhor: tornou-se apóstolo e escreveu um dos Evangelhos.",
+                mauExemplo: "Ló, na escolha de onde morar. Ele levantou os olhos, viu uma região bem regada e se mudou para perto de Sodoma, cujos moradores eram muito maus (Gênesis 13:10-13). Ló era um homem justo, mas essa decisão baseada no que via trouxe aflição diária (2 Pedro 2:7, 8). O lugar que parecia o melhor acabou custando muito caro.",
+                sobreJeova: "Jeová é um Pai que conhece as nossas necessidades antes mesmo de pedirmos e assume o compromisso de cuidar de nós: “Eu nunca deixarei você e nunca o abandonarei” (Hebreus 13:5). Ele não quer nos privar de nada bom. Quando nos orienta sobre prioridades, está protegendo o que temos de mais valioso.",
+                paraMeditacao: "Minhas decisões sobre trabalho mostram que confio em Jeová ou só no meu salário? O que tem ficado de lado por causa do serviço: a família, as reuniões ou a leitura da Bíblia? Se eu recebesse hoje uma proposta melhor, que perguntas faria antes de aceitar?",
+                aplicacaoPessoal: "Anote quanto tempo da sua semana vai para o trabalho, a família e as atividades espirituais. Se algo importante estiver sobrando no fim da fila, faça um ajuste concreto, como bloquear na agenda a noite de Adoração em Família. Antes de aceitar horas extras ou mudar de emprego, ore e converse com a família.",
+                aplicacaoMinisterio: "Fale com quem está preocupado com emprego e contas. Você pode dizer: “Muita gente vive ansiosa com o sustento. Veja o que Jesus disse.” Leia Mateus 6:31-33 e pergunte o que a pessoa acha de um Deus que sabe do que precisamos. Seu exemplo no trabalho também dá testemunho (Colossenses 3:23).",
+                fraseImpacto: "Um bom salário não compensa a perda do que é mais importante!",
+                videoTitle: "Humildade e contentamento",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwbvod24_28_VIDEO"
             },
             {
                 date: "2026-12-25",
@@ -735,22 +740,22 @@
                 textoBiblicoRef: "Efésios 4:32",
                 textoBiblico: "Sejam bondosos uns com os outros, ternamente compassivos, perdoando liberalmente uns aos outros.",
                 linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/49/4#v=49004032",
-                termoPesquisaSugerido: "Paraíso espiritual paz",
+                termoPesquisaSugerido: "Paraíso espiritual perdão",
                 examine: "Sempre devemos tentar ver nossos irmãos assim como Jeová os vê. Fazemos isso quando nos concentramos nas qualidades deles, e não nas imperfeições, porque afinal, em breve, elas nem vão existir mais. Nós podemos resolver qualquer problema que tenhamos com os irmãos de uma maneira amorosa. Dessa maneira, as pessoas que querem ser tratadas com amor vão querer fazer parte do paraíso espiritual. Por toda a eternidade, nós vamos ser gratos por esse paraíso que Jeová criou especialmente para nós. Se uma pessoa quiser se sentir contente, calma e segura é só fazer parte do paraíso espiritual e nunca sair dele. Mas cuidado! Satanás continua fazendo de tudo para nos enganar e nos tirar de lá. (1 Ped. 5:8; Apo. 12:9) Não vamos deixar que ele faça isso. Queremos fazer o nosso melhor para proteger a beleza, a pureza e a paz que temos no paraíso espiritual.",
                 examineFonte: "w24.04 24-25 §§ 18-19",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.04+24",
-                resumo: "Focar nas boas qualidades dos irmãos, perdoar liberalmente e resolver desentendimentos com amor preserva a paz e a segurança do paraíso espiritual criado por Jeová.",
-                comentario: "Satanás tenta usar pequenos atritos entre irmãos imperfeitos para abalar nossa união; quando escolhemos perdoar com ternura, protegemos a nós mesmos e mantemos o ambiente acolhedor da congregação.",
-                curiosidade: "A expressão grega traduzida como 'perdoando liberalmente' em Efésios 4:32 deriva da mesma raiz da palavra 'graça' ou 'bondade imerecida', indicando um perdão generoso e gratuito, sem exigir compensação.",
-                bomExemplo: "O apóstolo Paulo e Barnabé e Marcos, que mesmo após terem tido um desacordo no passado, superaram a questão e voltaram a trabalhar juntos com apreço mútuo.",
-                mauExemplo: "Evódia e Síntique, duas irmãs zelosas em Filipos que permitiram que um desentendimento pessoal ameaçasse a paz entre elas, precisando ser aconselhadas a 'ter a mesma mentalidade'.",
-                sobreJeova: "Jeová criou um paraíso espiritual seguro para Seu povo e nos ensina a perdoar liberalmente assim como Ele nos perdoa por meio de Cristo.",
-                paraMeditacao: "Tenho procurado enxergar as boas qualidades dos irmãos em vez de focar nas imperfeições deles? Há alguma mágoa que eu precise perdoar liberalmente hoje?",
-                aplicacaoPessoal: "Resolver prontamente qualquer atrito com brandura e elogiar sinceramente as qualidades dos irmãos na congregação.",
-                aplicacaoMinisterio: "Mostrar às pessoas cansadas da hostilidade deste mundo como o amor e o perdão genuínos unem o povo de Jeová em toda a Terra.",
-                fraseImpacto: "Quando focamos nas qualidades dos irmãos e perdoamos com amor, protegemos o nosso paraíso espiritual!",
-                videoTitle: "Proteja a paz e a união da congregação",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201908_11_VIDEO"
+                examineFonteLink: "https://wol.jw.org/pt/wol/d/r5/lp-t/2024361#h=26:0-28:632",
+                resumo: "Jeová nos deu um paraíso espiritual, um ambiente de paz entre seus servos. Nós ajudamos a proteger esse lugar quando olhamos para as qualidades dos irmãos, e não para as imperfeições, e resolvemos os problemas com amor e perdão. Satanás quer nos tirar de lá, mas não vamos permitir.",
+                comentario: "Paulo não falou só de perdoar. Antes disso, ele mandou jogar fora o ressentimento, a ira, a gritaria e as palavras ofensivas (Efésios 4:31). Faz sentido: não dá para encher um vaso de água limpa sem tirar primeiro a água suja. Depois ele mostrou o que colocar no lugar: bondade, compaixão e perdão generoso, “assim como Deus os perdoou liberalmente por Cristo” (Efésios 4:32).\n\nO perdão também não exige que a outra pessoa não tenha errado. Paulo reconheceu que, às vezes, existe mesmo “razão para queixa” (Colossenses 3:13). É justamente nesses casos que o perdão mostra o seu valor. Quem visita uma congregação onde os irmãos se tratam assim percebe algo diferente, e isso atrai pessoas sinceras. Cada mágoa que deixamos para trás torna o paraíso espiritual um pouco mais bonito.",
+                curiosidade: "A palavra grega que Paulo usou para “perdoar liberalmente” não é a mais comum para perdão. Ela está relacionada com kháris, termo muitas vezes traduzido como “bondade imerecida” ou “favor”. A ideia é perdoar com generosidade, como quem dá um presente. E presente de verdade não se cobra depois.",
+                bomExemplo: "Estêvão. Enquanto era apedrejado injustamente, ele se ajoelhou e orou pelos seus assassinos: “Jeová, não os condenes por este pecado” (Atos 7:60). Se ele conseguiu pensar assim numa hora dessas, com a ajuda de Jeová nós também conseguimos perdoar as ofensas bem menores do dia a dia.",
+                mauExemplo: "Jonas, quando Nínive foi poupada. Ele sabia que Jeová era compassivo e misericordioso, mas ficou irado justamente por causa disso (Jonas 4:1, 2). Teve mais pena de uma planta do que de uma cidade inteira (Jonas 4:10, 11). O exemplo dele avisa: conhecer a misericórdia de Jeová não basta, é preciso querer que os outros também a recebam.",
+                sobreJeova: "Jeová escolhe ver o que há de bom em seus servos. Ele sabe que somos pó e, por isso, trata com misericórdia os que o temem (Salmo 103:13, 14). Ele não força ninguém a servi-lo: atrai as pessoas com bondade (João 6:44). O ambiente de paz que existe entre seus servos é um reflexo de quem ele é.",
+                paraMeditacao: "Quando penso em certo irmão, o que me vem primeiro à mente: uma qualidade ou um defeito? Existe uma mágoa que estou guardando como se fosse um direito meu? Minhas palavras ajudam a manter a paz na congregação ou alimentam problemas?",
+                aplicacaoPessoal: "Pense em alguém que costuma irritar você e escreva três qualidades dessa pessoa. Na próxima reunião, vá até ela e converse. Se for necessário resolver um problema, escolha um momento calmo e fale com bondade. Em família, combinem de não ir dormir deixando uma discussão sem resolver.",
+                aplicacaoMinisterio: "Fale sobre a união do povo de Jeová com quem está cansado de brigas e divisões. Você pode dizer: “Já pensou em viver num lugar onde as pessoas se perdoam de verdade?” Leia Efésios 4:32 e convide a pessoa para uma reunião. Lá, o modo como nos tratamos vai confirmar o que você disse.",
+                fraseImpacto: "Cada vez que perdoamos, o paraíso espiritual fica mais bonito!",
+                videoTitle: "“Continuem a suportar uns aos outros”",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201811_7_VIDEO"
             },
             {
                 date: "2026-12-26",
@@ -758,22 +763,22 @@
                 textoBiblicoRef: "Mateus 6:33",
                 textoBiblico: "Busquem primeiro o Reino.",
                 linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/40/6#v=40006033",
-                termoPesquisaSugerido: "Rotina espiritual filhos",
+                termoPesquisaSugerido: "Filhos exemplo Reino",
                 examine: "Os pais podem ajudar seus filhos a desenvolver um forte desejo de servir a Jeová. Mostre pelas suas palavras e pelo seu exemplo que a coisa mais importante na vida deve ser nossa rotina espiritual, ou seja, estudar a Bíblia, ir às reuniões e participar na pregação. Se você não fizer isso, seus filhos podem começar a pensar que ser uma Testemunha de Jeová é apenas seguir a “religião da família”. Por causa disso, eles podem acabar colocando a adoração verdadeira em segundo lugar na vida ou até mesmo parar completamente de servir a Jeová. Mas e se uma pessoa deixou de servir a Jeová, será que ela é um caso perdido? Claro que não. Ela ainda pode se arrepender e voltar a adorar a Jeová da maneira correta. Para fazer isso, talvez ela precise deixar seu orgulho para trás e aceitar a ajuda dos anciãos da congregação. (Tia. 5:14) Para voltar a ter o favor de Jeová, qualquer esforço vale muito a pena!",
                 examineFonte: "w24.07 25 §§ 18-19",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.07+25",
-                resumo: "O exemplo coerente dos pais ao priorizar o estudo, as reuniões e a pregação ensina aos filhos a amar a Jeová de coração, e os que se afastaram sempre podem retornar com humildade.",
-                comentario: "As crianças aprendem o que realmente importa observando as prioridades dos pais; ao mesmo tempo, a misericórdia de Jeová e o apoio amoroso dos anciãos mantêm a porta aberta para quem deseja voltar.",
-                curiosidade: "Em Deuteronômio 6:6, 7, Jeová instruiu os pais israelitas a primeiro terem Suas palavras no próprio coração antes de inculcá-las nos filhos, mostrando que o exemplo genuíno dos pais é o alicerce do ensino.",
-                bomExemplo: "José e Maria, pais terrestres de Jesus, que mantinham uma rotina espiritual fiel e levavam regularmente a família para adorar a Jeová em Jerusalém.",
-                mauExemplo: "O rei Ezequias em seus últimos anos ou reis infiéis de Judá que não transmitiram a seus filhos o mesmo zelo pela adoração pura de Jeová.",
-                sobreJeova: "Jeová deseja que famílias inteiras O sirvam com alegria e está sempre pronto a acolher de volta quem se arrepende com humildade.",
-                paraMeditacao: "As minhas atitudes diárias mostram claramente aos mais jovens que servir a Jeová é a maior alegria e prioridade da minha vida?",
-                aplicacaoPessoal: "Manter firme a rotina de estudo pessoal, Adoração em Família, reuniões e pregação, dando um exemplo alegre e coerente.",
-                aplicacaoMinisterio: "Incentivar pessoas afastadas ou inativas que encontramos no território ou na família a buscar a ajuda amorosa dos anciãos e voltar para Jeová.",
-                fraseImpacto: "O exemplo vivo dos pais ao buscar primeiro o Reino planta no coração dos filhos o amor verdadeiro por Jeová!",
-                videoTitle: "Ensine seus filhos a amar a Jeová",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201807_10_VIDEO"
+                examineFonteLink: "https://wol.jw.org/pt/wol/d/r5/lp-t/2024486#h=27:0-28:365",
+                resumo: "Os filhos aprendem a amar a Jeová vendo o que os pais colocam em primeiro lugar. Quando a rotina espiritual da família é firme, a fé deixa de ser só um costume de casa. E quem se afastou de Jeová não é um caso perdido: com humildade e a ajuda dos anciãos, pode voltar.",
+                comentario: "A ordem de Deuteronômio 6:5-7 tem uma sequência importante. Primeiro, os pais deviam amar a Jeová de todo o coração. Depois, guardar as palavras dele no próprio coração. Só então vinha a parte de ensinar os filhos: em casa, na estrada, ao se deitar e ao se levantar. Ou seja, as crianças aprendem com conversas naturais e com aquilo que veem todos os dias. Elas percebem rápido quando algo é importante de verdade para os pais.\n\nMas e quando alguém já se afastou? O rei Manassés foi um dos piores reis de Judá. Na aflição, ele se humilhou profundamente e orou, e Jeová “se comoveu com as suas súplicas” (2 Crônicas 33:12, 13). Se houve caminho de volta para ele, há esperança para quem hoje sente saudade de Jeová. O primeiro passo costuma ser o mais difícil: deixar o orgulho de lado.",
+                curiosidade: "No grego, o verbo que Jesus usou em Mateus 6:33 indica uma ação contínua. A ideia é “sempre busquem” ou “persistam em buscar”. Os discípulos não iam buscar o Reino por um tempo e depois se concentrar em outras coisas. Para eles, o Reino seria sempre o mais importante na vida.",
+                bomExemplo: "Eunice e Loide, mãe e avó de Timóteo. Elas tinham uma “fé sem hipocrisia” e, desde a infância dele, lhe ensinaram os escritos sagrados (2 Timóteo 1:5; 3:15). Fizeram isso mesmo sem o apoio espiritual do pai, que era grego e aparentemente não era cristão. Timóteo não seguiu só a religião da família: ele foi persuadido a crer (2 Timóteo 3:14).",
+                mauExemplo: "O sumo sacerdote Eli. Seus filhos faziam coisas muito erradas no tabernáculo. Ele até falou com eles, mas não tomou uma atitude firme (1 Samuel 2:22-24). Jeová disse que Eli honrava mais os filhos do que a Ele (1 Samuel 2:29). Amar os filhos inclui ensinar, com palavras e atitudes, que Jeová vem em primeiro lugar.",
+                sobreJeova: "Jeová é um Pai que não desiste dos seus filhos. Seu convite continua aberto: “Voltem para mim, e eu voltarei para vocês” (Malaquias 3:7). Ele é firme quanto ao que é certo, mas se comove quando alguém se humilha e pede ajuda. Nenhum esforço para voltar passa despercebido por ele.",
+                paraMeditacao: "Se alguém observasse minha rotina por uma semana, o que diria que vem em primeiro lugar? Minha fé é minha mesmo ou depende da família e dos amigos? Conheço alguém que se afastou e que precisa saber que Jeová ainda o ama?",
+                aplicacaoPessoal: "Nesta semana, conte aos filhos, ou a um jovem da congregação, por que você decidiu servir a Jeová. Marque um dia e horário fixos para a Adoração em Família e proteja esse compromisso. Se você se sente fraco na fé, fale com um ancião em quem confia. Pedir ajuda não é vergonha, é coragem.",
+                aplicacaoMinisterio: "Muitos pais se preocupam com o futuro dos filhos. Você pode perguntar: “O que o senhor acha que mais ajuda uma criança a crescer bem?” Leia Deuteronômio 6:6, 7 e mostre a seção para famílias no nosso site. Se encontrar alguém que já serviu a Jeová, seja caloroso e leia Malaquias 3:7.",
+                fraseImpacto: "Os filhos esquecem muitos conselhos, mas não esquecem o que viram os pais colocar em primeiro lugar!",
+                videoTitle: "Busque primeiro o Reino",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201704_7_VIDEO"
             },
             {
                 date: "2026-12-27",
@@ -784,19 +789,19 @@
                 termoPesquisaSugerido: "Namoro limites pureza",
                 examine: "Como agradar a Jeová no namoro? Com o passar do tempo, o que vocês sentem um pelo outro vai ficar mais forte. Como vocês podem evitar fazer coisas que desagradem a Jeová? Não conversem sobre coisas imorais, não fiquem sozinhos num lugar isolado nem bebam demais. (Efé. 5:3) Essas coisas podem aumentar o desejo sexual, e vai ser mais difícil fazer o que agrada a Jeová. Então, o que acham de sempre conversar sobre como manter o respeito um pelo outro e por Jeová? (Pro. 22:3) Algumas demonstrações de carinho podem ser apropriadas conforme o amor de vocês aumenta. Mas, se a paixão começar a ficar muito forte, pode ser difícil pensar com clareza sobre a outra pessoa e tomar uma boa decisão sobre o casamento. (Cân. 1:2; 2:6) As demonstrações de afeto podem fazer com que você perca o controle da situação e acabe fazendo algo que desagrade a Jeová. (Pro. 6:27) Então, já no começo do namoro, conversem sobre que limites vocês vão colocar levando em conta os princípios da Bíblia. — 1 Tes. 4:3-7.",
                 examineFonte: "w24.05 29 §§ 10-11",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.05+29",
-                resumo: "Estabelecer limites claros desde o início do namoro, evitando isolamento, conversas impróprias e excessos, protege a pureza moral e permite uma decisão sábia sobre o casamento.",
-                comentario: "Fugir da imoralidade sexual exige prudência antecipada; quando o casal respeita os padrões de Jeová durante o namoro, constrói o casamento sobre uma base de respeito mútuo e consciência limpa.",
-                curiosidade: "O verbo grego traduzido como 'fujam' em 1 Coríntios 6:18 está no tempo presente imperativo, indicando uma ação contínua e imediata de correr para longe de qualquer situação moralmente perigosa.",
-                bomExemplo: "A jovem sulamita do livro de Cântico de Salomão, que manteve sua castidade e domínio próprio, sendo comparada a uma 'muralha' firme em seus princípios.",
-                mauExemplo: "Sansão, que ignorou os avisos e colocou-se repetidamente em situações de vulnerabilidade emocional e moral, sofrendo consequências dolorosas.",
-                sobreJeova: "Jeová estabelece padrões morais elevados porque nos ama e quer nos proteger da dor emocional e espiritual causada pela imoralidade.",
-                paraMeditacao: "Tenho sido prudente em evitar ambientes, entretenimentos ou situações que possam enfraquecer minha determinação de manter a pureza moral?",
-                aplicacaoPessoal: "Aplicar o princípio de Provérbios 22:3 identificando antecipadamente qualquer situação de risco e estabelecendo limites claros que honrem a Jeová.",
-                aplicacaoMinisterio: "Ajudar jovens e casais no ministério a ver como os padrões morais da Bíblia promovem respeito verdadeiro e relacionamentos duradouros.",
-                fraseImpacto: "Estabelecer limites bíblicos desde o início protege o coração, preserva a pureza e honra a Jeová!",
-                videoTitle: "Como ter um namoro honroso",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201811_8_VIDEO"
+                examineFonteLink: "https://wol.jw.org/pt/wol/d/r5/lp-t/2024401#h=19:0-20:753",
+                resumo: "Um namoro que agrada a Jeová precisa de limites combinados desde o começo. Evitar conversas imorais, lugares isolados e excesso de bebida protege o casal. O respeito um pelo outro e por Jeová ajuda os dois a pensar com clareza e a tomar uma boa decisão sobre o casamento.",
+                comentario: "Paulo não disse “resistam o quanto puderem” nem “tomem cuidado”. Ele disse “fujam”. Quem foge não fica por perto para testar a própria força. Provérbios ensina a mesma coisa: “Quem é prudente vê o perigo e se esconde” (Provérbios 22:3). Por isso, a hora de decidir os limites é antes da tentação, quando a cabeça está fria, e não no meio dela.\n\nColocar limites não esfria o amor. Na verdade, é uma prova de que ele é sério. Quem respeita a consciência da outra pessoa mostra que pensa no bem dela, e não só no próprio desejo. Paulo disse que cada um deve saber controlar o próprio corpo “em santidade e honra” (1 Tessalonicenses 4:4). Um casal que aprende isso no namoro leva para o casamento algo muito valioso: confiança.",
+                curiosidade: "O verbo grego que Paulo usou para “fujam” é o mesmo que aparece na Septuaginta, antiga tradução grega das Escrituras Hebraicas, quando ela conta que José fugiu da esposa de Potifar (Gênesis 39:12). Alguns acham que Paulo tinha essa história em mente. E o tempo do verbo passa a ideia de uma ação contínua, como “estejam fugindo”. É uma decisão para todos os dias.",
+                bomExemplo: "A jovem sulamita. Ela estava apaixonada, mas não queria que o amor fosse despertado antes da hora (Cântico de Salomão 2:7). Seu amado a comparou a “um jardim trancado”, e ela mesma disse: “Sou uma muralha” (Cântico de Salomão 4:12; 8:10). Ela mostrou que dá para amar intensamente e continuar pura.",
+                mauExemplo: "O jovem sem bom senso descrito em Provérbios. Ele não foi pego de surpresa: passou perto da casa da mulher imoral quando já estava escurecendo (Provérbios 7:7-9). Ouviu a conversa suave dela e, “num instante”, foi atrás, sem perceber que aquilo podia lhe custar a vida (Provérbios 7:21-23). O erro começou no caminho que ele escolheu.",
+                sobreJeova: "Jeová criou o amor e o desejo, e quer que eles tragam alegria dentro do casamento. Suas leis não são para estragar a felicidade, mas para proteger a consciência, o coração e o futuro de seus servos. Ele nos chamou para a santidade e ainda nos dá seu espírito santo para nos ajudar (1 Tessalonicenses 4:7, 8).",
+                paraMeditacao: "Eu fujo do perigo ou tento ver até onde consigo chegar sem cair? Meus limites já estão decididos ou vou decidir na hora? As músicas, séries e conversas que escolho me ajudam a continuar puro?",
+                aplicacaoPessoal: "Se você namora, conversem nesta semana sobre limites claros e escolham lugares públicos ou a companhia de amigos para os encontros. Se é casado, examine como usa o celular e as redes sociais e proteja o seu casamento. Se tem filhos adolescentes, converse com calma sobre o assunto antes que eles precisem.",
+                aplicacaoMinisterio: "Muitos jovens sofrem pressão para ter relações antes do casamento. Com jeito, você pode dizer que a Bíblia dá conselhos que evitam muita dor. Leia Provérbios 22:3 e pergunte como esse princípio se aplica ao namoro. Com um estudante da Bíblia, use 1 Tessalonicenses 4:3-5 para mostrar o ponto de vista de Jeová.",
+                fraseImpacto: "No namoro, quem foge do perigo não perde o amor, protege o amor!",
+                videoTitle: "Cuidado com o flerte e com o excesso de autoestima",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_202004_12_VIDEO"
             },
             {
                 date: "2026-12-28",
@@ -807,19 +812,19 @@
                 termoPesquisaSugerido: "Confiável cumprir promessas",
                 examine: "Nós queremos que os outros sintam que podem contar com a nossa ajuda quando passam por dificuldades. (Pro. 17:17) Mas o que podemos fazer para que os irmãos saibam que somos confiáveis? Podemos nos esforçar para imitar a Jeová todos os dias; por exemplo, cumprindo o que nós prometemos e sendo pontuais. Anciãos de confiança são um presente para a congregação. De que maneira? Quando os irmãos sabem que sempre podem contar com os anciãos, eles ficam mais tranquilos e se sentem amados. E os irmãos vão confiar ainda mais nos anciãos quando eles dão conselhos usando a Bíblia e nossas publicações, e não a própria opinião. Além disso, os irmãos procuram os anciãos que sabem guardar assuntos confidenciais e cumprem o que prometem.",
                 examineFonte: "w24.06 30 §§ 14-15",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.06+30",
-                resumo: "Cumprir a palavra dada, ser pontual, guardar confidências e basear os conselhos estritamente na Bíblia torna-nos cristãos confiáveis e fortalece a segurança da congregação.",
-                comentario: "A confiabilidade é uma qualidade essencial que reflete a fidelidade do próprio Jeová; quando nossa palavra é firme e discreta, promovemos tranquilidade e confiança mútua entre os irmãos.",
-                curiosidade: "Nos dias de Jesus, muitas pessoas faziam juramentos elaborados usando o céu, a terra ou Jerusalém para tentar dar credibilidade às suas palavras, mas Jesus ensinou que a honestidade diária de um cristão torna esses artifícios desnecessários.",
-                bomExemplo: "O profeta Daniel, que era tão digno de confiança e íntegro em suas responsabilidades que nem mesmo seus inimigos conseguiram encontrar qualquer negligência ou falha nele.",
-                mauExemplo: "Ananias e Safira, que agiram com duplicidade e falta de sinceridade perante os apóstolos e o espírito santo, perdendo a confiança e a vida.",
-                sobreJeova: "Jeová é o Deus da verdade que nunca falha em Suas promessas e guarda com lealdade a confiança de todos os que se chegam a Ele.",
-                paraMeditacao: "Sou conhecido na família e na congregação como alguém pontual, discreto e que cumpre fielmente o que promete?",
-                aplicacaoPessoal: "Revisar meus compromissos e horários desta semana para honrar cada palavra dada com pontualidade e discrição.",
-                aplicacaoMinisterio: "Cumprir rigorosamente os combinados feitos com os moradores e estudantes da Bíblia ao marcar revisitas e estudos.",
-                fraseImpacto: "A verdadeira confiabilidade nasce quando nossas ações honram fielmente cada palavra que dizemos!",
-                videoTitle: "Seja alguém de confiança",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201906_9_VIDEO"
+                examineFonteLink: "https://wol.jw.org/pt/wol/d/r5/lp-t/2024442#h=22:0-23:430",
+                resumo: "Ser confiável é imitar a Jeová nas coisas do dia a dia: cumprir o que prometemos, ser pontuais, guardar segredos e estar por perto quando alguém precisa. Anciãos assim deixam a congregação tranquila, pois os irmãos sabem com quem podem contar.",
+                comentario: "A confiança não nasce de um grande gesto. Ela é construída com coisas pequenas, repetidas muitas vezes. Jesus disse que “quem é fiel no mínimo é também fiel no muito” (Lucas 16:10). Chegar na hora, devolver o que pegou emprestado e responder quando disse que ia responder podem parecer detalhes, mas é por eles que as pessoas decidem se vão nos procurar numa hora difícil.\n\nJeová honra quem mantém a palavra até quando fica caro. Davi descreveu assim o amigo de Deus: “Não deixa de cumprir a sua promessa, mesmo com prejuízo para si” (Salmo 15:4). Isso também nos ensina a ter cuidado antes de falar. Um “não” sincero e bondoso é melhor do que um “sim” que deixa alguém esperando. E, quando um imprevisto impede mesmo, avisar logo e pedir desculpas mostra respeito.",
+                curiosidade: "Nos dias de Jesus, era comum jurar “pelo céu”, “pela terra”, “por Jerusalém” e até “pela própria cabeça” para dar mais força ao que se dizia (Mateus 5:34-36). Mas alguns achavam que juramentos feitos com base em coisas criadas não tinham o mesmo peso e podiam ser quebrados sem problema. Jesus acabou com essa brecha: a palavra simples de um servo de Deus já devia bastar.",
+                bomExemplo: "Hananias, comandante da Fortaleza em Jerusalém. Neemias colocou nas mãos dele e de Hanani a administração da cidade, porque Hananias “era um homem digno de muita confiança e temia o verdadeiro Deus mais do que muitos outros” (Neemias 7:2). As duas coisas andavam juntas: o respeito por Jeová fazia dele alguém em quem se podia confiar.",
+                mauExemplo: "O segundo filho da ilustração de Jesus sobre o vinhedo. Quando o pai pediu ajuda, ele respondeu: “Sim, senhor”, mas não foi (Mateus 21:30). A resposta foi educada, só que não valeu nada. O irmão dele, que primeiro disse não e depois se arrependeu e foi, acabou fazendo a vontade do pai.",
+                sobreJeova: "Jeová é o maior exemplo de alguém confiável. Ele não é um homem para mentir: quando fala, cumpre (Números 23:19). Depois que Israel entrou na Terra Prometida, ficou claro que “nem uma única promessa falhou” (Josué 21:45). É por isso que podemos construir a vida inteira sobre a palavra dele.",
+                paraMeditacao: "As pessoas precisam me lembrar do que prometi? Quando alguém me conta um assunto particular, ele fica só comigo? Eu digo “sim” por vontade de ajudar ou só para não desagradar?",
+                aplicacaoPessoal: "Faça uma lista do que você prometeu e ainda não cumpriu: uma ligação, um favor, uma visita. Resolva um item hoje. Passe a anotar os compromissos na agenda do celular e programe-se para chegar dez minutos antes. E, se não puder fazer algo, diga isso com bondade desde o começo.",
+                aplicacaoMinisterio: "Se você combinou uma revisita, volte no dia e na hora marcados. Isso, sozinho, já dá um bom testemunho. Muita gente está cansada de promessas vazias, e você pode aproveitar essa ideia: “Em quem dá para confiar hoje em dia?” Leia Josué 21:45 e mostre que Deus nunca falhou com a palavra dele.",
+                fraseImpacto: "Quem cumpre a palavra nas coisas pequenas vira abrigo nas horas grandes!",
+                videoTitle: "Cumpra suas promessas e seja abençoado",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201804_13_VIDEO"
             },
             {
                 date: "2026-12-29",
@@ -827,22 +832,22 @@
                 textoBiblicoRef: "Isaías 26:3",
                 textoBiblico: "Tu lhes darás contínua paz, porque é em ti que eles confiam.",
                 linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/23/26#v=23026003",
-                termoPesquisaSugerido: "Paz interior confiança",
+                termoPesquisaSugerido: "Paz confiança Jeová",
                 examine: "É verdade que hoje não podemos esperar que Jeová elimine todos os nossos problemas. Mas nós podemos sim contar com ele para nos ajudar e nos apoiar. (Sal. 41:3) Usando o seu espírito santo, Jeová nos dá força, sabedoria e paz interior para lidar com qualquer situação. (Pro. 18:14; Fil. 4:13) Outra maneira de Jeová nos fortalecer é por meio da nossa esperança de que todas as doenças serão eliminadas e ninguém mais ficará doente. (Isa. 33:24) Jeová deixou na Bíblia muitos textos que nos tranquilizam e nos animam quando enfrentamos situações ruins. (Rom. 15:4) Veja o exemplo de uma irmã na África que chorava muito por ter sido diagnosticada com câncer. Ela conta: “Um texto que é muito consolador para mim é o de Isaías 26:3. Esse versículo me lembra que Jeová pode nos dar uma paz interior que nos ajuda a controlar nossa reação ao lidar com desafios.” Existe algum texto que te tranquiliza quando você está enfrentando uma situação muito difícil e que parece não ter saída?",
                 examineFonte: "w24.12 24 §§ 17-18",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.12+24",
-                resumo: "Embora ainda enfrentemos doenças e aflições neste sistema, confiar plenamente em Jeová por meio da oração, do espírito santo e das promessas bíblicas nos concede contínua paz interior.",
-                comentario: "A paz que Jeová oferece não depende da ausência imediata de problemas, mas da certeza de que Ele nos sustenta agora e em breve eliminará todas as enfermidades para sempre.",
-                curiosidade: "No texto hebraico original de Isaías 26:3, a palavra 'paz' (shalóm) aparece repetida duas vezes ('shalóm shalóm'), um recurso idiomático hebraico para enfatizar uma paz completa, profunda e ininterrupta.",
-                bomExemplo: "O apóstolo Paulo, que mesmo enfrentando um 'espinho na carne' e diversas tribulações, encontrou consolo e serenidade no poder de Deus que se aperfeiçoa na fraqueza.",
-                mauExemplo: "O rei Asa em seus últimos anos, que ao contrair uma doença grave nos pés deixou de buscar a ajuda de Jeová e confiou exclusivamente nos médicos humanos.",
-                sobreJeova: "Jeová é o Deus de todo o consolo que nos fortalece com Seu espírito santo e nos sustenta no leito de enfermidade.",
-                paraMeditacao: "Quais versículos bíblicos eu tenho guardados no coração para ler e meditar quando enfrento ansiedade ou problemas de saúde?",
-                aplicacaoPessoal: "Escolher e anotar dois ou três textos bíblicos consoladores, como Isaías 26:3 e Filipenses 4:6, 7, para reler e meditar em momentos de aflição.",
-                aplicacaoMinisterio: "Levar o consolo de Isaías 33:24 e Isaías 26:3 às pessoas que sofrem com doenças crônicas ou preocupações, mostrando o cuidado amoroso de Deus.",
-                fraseImpacto: "A confiança plena em Jeová acalma o coração e nos dá uma paz que nenhuma tempestade pode tirar!",
-                videoTitle: "Jeová dá paz aos que confiam nele",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_202003_8_VIDEO"
+                examineFonteLink: "https://wol.jw.org/pt/wol/d/r5/lp-t/2024681#h=26:0-27:717",
+                resumo: "Jeová não promete eliminar agora todos os nossos problemas, mas garante apoio. Com o espírito santo, a esperança de um mundo sem doenças e os textos da Bíblia que nos acalmam, ele nos dá paz por dentro, mesmo quando a situação por fora continua difícil.",
+                comentario: "A paz de que Isaías fala não depende de tudo estar bem. Ela depende de em quem confiamos. O versículo seguinte explica o motivo: Jeová “é a Rocha eterna” (Isaías 26:4). Quem está em cima de uma rocha ainda sente o vento e a chuva, mas o chão não sai do lugar. Por isso, dois servos de Deus podem passar pelo mesmo tipo de problema, com a mesma dor, e ainda assim encontrar calma.\n\nPaulo, preso em Roma, mostrou como essa paz chega até nós: por meio de orações e súplicas, junto com agradecimentos. Aí a paz de Deus “guardará o seu coração e a sua mente” (Filipenses 4:6, 7). Não é força de pensamento nem esforço pessoal, é algo que Jeová dá. Nem sempre conseguimos controlar a situação, mas com a ajuda dele conseguimos lidar com a nossa reação.",
+                curiosidade: "As palavras de Isaías 26:3 fazem parte da letra de um cântico. A profecia dizia que ele seria cantado “na terra de Judá” e começaria assim: “Temos uma cidade forte” (Isaías 26:1). Logo depois vem a expressão “Jah Jeová” (Isaías 26:4). “Jah” é uma forma reduzida do nome Jeová. Ou seja, a confiança em Deus era tema de música para o povo inteiro cantar junto.",
+                bomExemplo: "O rei Ezequias. Aos 39 anos, ele soube que ia morrer por causa de uma doença grave. Virou o rosto para a parede, orou e chorou muito. Jeová respondeu: “Ouvi a sua oração; vi as suas lágrimas” (2 Reis 20:1-6). Ele ganhou mais 15 anos de vida. Hoje não esperamos uma cura milagrosa, mas o mesmo Deus continua ouvindo e consolando.",
+                mauExemplo: "O rei Asa, no fim da vida. Quando era mais jovem, ele confiou em Jeová e venceu um exército enorme. Mas depois ficou gravemente doente e “não recorreu a Jeová, mas sim aos médicos” (2 Crônicas 16:8, 12). Cuidar da saúde é importante, mas Asa deixou de fora justamente quem mais podia lhe dar força e paz.",
+                sobreJeova: "Jeová é “o Deus de todo o consolo”, e o carinho dele aparece num detalhe do Salmo 41:3: ele ampara o doente no leito de enfermidade. É a imagem de alguém que fica ao lado da cama. Ele também já marcou o fim do sofrimento, pois virá o dia em que ninguém dirá: “Estou doente” (Isaías 33:24).",
+                paraMeditacao: "Minha paz depende das circunstâncias ou da minha confiança em Jeová? Que texto da Bíblia me acalma quando parece não haver saída? Nas minhas orações, eu também agradeço ou só conto os problemas?",
+                aplicacaoPessoal: "Escolha um texto que o tranquiliza, como Isaías 26:3, e deixe-o à vista: na tela do celular, na geladeira ou na agenda. Memorize as palavras para usar quando a ansiedade apertar. Se você conhece alguém doente, mande hoje esse versículo junto com uma mensagem carinhosa e ofereça uma ajuda prática.",
+                aplicacaoMinisterio: "Com uma pessoa doente ou ansiosa, fale pouco e escute bastante. Depois, pergunte se pode ler um texto curto que traz calma e leia Isaías 26:3. Se ela quiser ouvir mais, leia Isaías 33:24 e fale da promessa de um mundo sem doenças. Não prometa cura: mostre que Deus se importa.",
+                fraseImpacto: "A paz de Jeová não espera a tempestade passar para entrar no coração!",
+                videoTitle: "‘A Paz de Deus está além de compreensão’",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb-110_7_VIDEO"
             },
             {
                 date: "2026-12-30",
@@ -850,22 +855,22 @@
                 textoBiblicoRef: "Lucas 15:20",
                 textoBiblico: "Enquanto ele ainda estava longe, seu pai o avistou e teve pena; então correu, e o abraçou e beijou ternamente.",
                 linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/42/15#v=42015020",
-                termoPesquisaSugerido: "Filho pródigo compaixão",
+                termoPesquisaSugerido: "Ovelha perdida arrependimento",
                 examine: "Os anciãos se esforçam para mostrar uma atitude perdoadora com aqueles que se afastaram da congregação. Eles querem que a ovelhinha perdida volte para casa. (Luc. 15:22-24, 32) Quando um pecador se arrepende, Jeová, Jesus e os anjos ficam muito felizes, e é assim que toda a congregação também se sente! (Luc. 15:7) Fica claro que Jeová não aceita que um pecador continue na congregação se ele não se arrepender. Mas isso não significa que Jeová vira as costas para ele. Jeová quer que ele retorne. Oseias 14:4 deixa claro como Jeová se sente com relação aos pecadores que se arrependem. Jeová diz: “Vou curá-los da sua infidelidade. Vou amá-los de livre e espontânea vontade, porque a minha ira se afastou.” Os anciãos, sabendo quais são os sentimentos de Jeová, vão ficar atentos a qualquer sinal de que a pessoa está começando a se arrepender. E, para aqueles que abandonaram a Jeová, essas palavras são uma garantia de que ele os ama muito e quer que retornem para a congregação o quanto antes.",
                 examineFonte: "w24.08 28 §§ 8-9",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.08+28",
-                resumo: "Assim como o pai amoroso da parábola do filho pródigo, Jeová aguarda ansiosamente o retorno dos que se afastaram e os acolhe com terna compaixão e perdão completo.",
-                comentario: "A alegria no céu e na congregação quando uma ovelha perdida retorna reflete o coração compassivo de Jeová, que nunca desiste de desejar a recuperação espiritual de seus filhos.",
-                curiosidade: "Na cultura judaica do primeiro século, era considerado pouco digno para um chefe de família idoso correr em público erguendo suas vestes longas; o gesto do pai na parábola de Jesus enfatiza o amor urgente e sem reservas de Jeová.",
-                bomExemplo: "O pai da parábola de Jesus em Lucas 15, que avistou seu filho de longe, correu ao seu encontro e o recebeu com abraços, beijos e festa.",
-                mauExemplo: "O filho mais velho da mesma parábola, que ficou ressentido e recusou-se a entrar na festa para celebrar o retorno do seu irmão arrependido.",
-                sobreJeova: "Jeová é um Pai amoroso que observa o horizonte esperando o retorno de quem se afastou e está pronto a curar sua infidelidade de livre vontade.",
-                paraMeditacao: "Reflito a alegria e a misericórdia de Jeová quando alguém que estava afastado volta para a congregação? Oro por aqueles que deixaram de servir a Deus?",
-                aplicacaoPessoal: "Acolher com caloroso amor cristão qualquer pessoa readmitida ou que esteja voltando a assistir às reuniões no Salão do Reino.",
-                aplicacaoMinisterio: "Compartilhar Lucas 15:20 e Oseias 14:4 com pessoas que já estudaram ou serviram a Jeová no passado, assegurando-lhes que Ele as ama e deseja seu retorno.",
-                fraseImpacto: "Jeová nunca vira as costas para quem deseja voltar: Ele corre ao encontro do arrependido com abraços de amor!",
-                videoTitle: "Volte para Jeová",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201606_3_VIDEO"
+                examineFonteLink: "https://wol.jw.org/pt/wol/d/r5/lp-t/2024534#h=16:0-17:709",
+                resumo: "Jeová não aprova o pecado, mas também não vira as costas para quem pecou. Ele quer que a pessoa se arrependa e volte, e o céu inteiro se alegra quando isso acontece. Os anciãos e toda a congregação imitam esse sentimento, prontos para receber com carinho quem retorna.",
+                comentario: "O filho pródigo voltou para casa com um discurso preparado. Ele ia dizer que não merecia mais ser chamado de filho e pedir para ser tratado como empregado (Lucas 15:18, 19). O pai nem deixou a conversa chegar a esse ponto. Viu o filho de longe, teve pena, correu, abraçou e beijou. Só depois o filho conseguiu falar (Lucas 15:20, 21). O abraço veio antes das explicações.\n\nFoi assim que Jeová tratou Israel. Antes mesmo de o povo mostrar arrependimento, ele já fazia o convite: “Volte para mim, rebelde Israel” (Jeremias 3:12). E a promessa de amar “de livre e espontânea vontade” mostra que ele não recebe ninguém de má vontade (Oseias 14:4). Para quem está longe, a mensagem é clara: a porta está aberta. Para quem está dentro, também: vamos ajudar a fazer a festa.",
+                curiosidade: "Os presentes que o pai deu ao filho tinham um significado forte (Lucas 15:22). A veste comprida era a melhor da casa, do tipo que se dava a um convidado muito especial. O anel mostrava o amor e a aprovação do pai. E os escravos não costumavam usar anéis nem sandálias. Com esses três itens, o pai estava dizendo a todos: ele não voltou como empregado, voltou como filho.",
+                bomExemplo: "O profeta Oseias. A esposa dele foi infiel, e mesmo assim Jeová pediu que ele a amasse de novo, “assim como Jeová ama o povo de Israel” (Oseias 3:1). Oseias obedeceu. Na própria vida, ele sentiu um pouco do que Jeová sente quando seus servos o abandonam, e também o que significa perdoar e receber de volta.",
+                mauExemplo: "O irmão mais velho do filho pródigo. Quando soube da festa, ele ficou irado e se recusou a entrar. Falou de tudo o que tinha feito pelo pai e nem chamou o outro de irmão, mas de “esse seu filho” (Lucas 15:28-30). Ele morava na casa do pai, mas não tinha aprendido a sentir como o pai.",
+                sobreJeova: "Jeová procura quem se perdeu. Ele disse: “Procurarei a perdida, trarei de volta a desgarrada” (Ezequiel 34:16). Não tem prazer na morte de ninguém e prefere que a pessoa mude e viva (Ezequiel 18:23). Sua justiça não permite fingir que o pecado não existe, mas seu amor faz com que ele corra ao encontro de quem volta.",
+                paraMeditacao: "Quando alguém volta para a congregação, eu festejo como o pai ou fico de longe como o irmão mais velho? Será que já considerei alguém um caso perdido? Se eu me sinto distante de Jeová, o que me impede de dar o primeiro passo?",
+                aplicacaoPessoal: "Pense num irmão que está fraco ou inativo e tome a iniciativa: uma ligação, uma visita curta ou um convite para irem juntos à reunião. Quando alguém for readmitido, seja um dos primeiros a dar as boas-vindas. E, se é você que está longe, fale com Jeová hoje mesmo e procure os anciãos.",
+                aplicacaoMinisterio: "Você pode encontrar no território alguém que já foi Testemunha de Jeová. Seja caloroso, não faça perguntas que constranjam e avise os anciãos. Leia Lucas 15:20 e pergunte: “O que esse pai sentia?” Para qualquer morador que pensa que errou demais, esse texto mostra como Deus recebe quem se arrepende.",
+                fraseImpacto: "Para quem decide voltar, Jeová não espera na porta, ele corre para o abraço!",
+                videoTitle: "Ame as Ovelhas Perdidas de Jeová",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwbvod26_55_VIDEO"
             },
             {
                 date: "2026-12-31",
@@ -873,22 +878,22 @@
                 textoBiblicoRef: "Colossenses 3:15",
                 textoBiblico: "Mostrem-se gratos.",
                 linkBiblia: "https://wol.jw.org/pt/wol/b/r5/lp-t/nwtsty/51/3#v=51003015",
-                termoPesquisaSugerido: "Generosidade alegria dar",
+                termoPesquisaSugerido: "Gratidão generosidade alegria",
                 examine: "Reconhecemos que nem sempre as pessoas vão dar valor ao que fazemos. Algumas vezes, podemos perceber que a pessoa não deu o mínimo valor ao tempo, energia ou recursos que gastamos. Se isso acontecer, o que podemos fazer para não perder a alegria? Lembre-se, a nossa felicidade não depende de as pessoas darem ou não valor ao que fazemos. (Atos 20:35) Nós ainda podemos escolher ajudar outros, mesmo que eles não sejam gratos por isso. Como? Concentre-se em imitar a Jeová. Jeová dá coisas boas às pessoas, apesar de nem sempre elas serem gratas por isso. (Mat. 5:43-48) Jeová promete que, se fizermos coisas boas pelos outros ‘sem esperar nada de volta, a nossa recompensa será grande’. (Luc. 6:35) Então não fique desapontado se a pessoa nem sequer agradecer o que você fez. Jeová vai nos recompensar pelas coisas boas que fazemos por outros e por ‘darmos com alegria’. — 2 Cor. 9:7; Pro. 19:17.",
                 examineFonte: "w24.09 29 §§ 14-16",
-                examineFonteLink: "https://wol.jw.org/pt/wol/l/r5/lp-t?q=w24.09+29",
-                resumo: "Nossa alegria em fazer o bem não depende do reconhecimento humano, pois imitamos a generosidade de Jeová e sabemos que Ele mesmo nos recompensará por darmos com alegria.",
-                comentario: "Ao encerrar o ano meditando na generosidade divina, lembramos que Jeová faz o sol nascer sobre justos e injustos e jamais se esquece de qualquer ato de bondade praticado em favor do próximo.",
-                curiosidade: "Em Provérbios 19:17, a Bíblia afirma que quem mostra favor ao de condição humilde 'empresta a Jeová', indicando que o próprio Criador assume a responsabilidade de recompensar generosamente tal bondade.",
-                bomExemplo: "O apóstolo Paulo, que se dispôs a gastar e ser completamente gasto pelas almas dos irmãos em Corinto, mesmo quando alguns não retribuíam seu amor na mesma medida.",
-                mauExemplo: "Os nove leprosos curados por Jesus que seguiram seu caminho sem voltar para agradecer a Deus e a Jesus pela cura milagrosa recebida.",
-                sobreJeova: "Jeová é supremamente generoso e observador; Ele vê cada ato de bondade que fazemos e garante uma grande recompensa a quem dá com alegria.",
-                paraMeditacao: "Continuo ajudando os outros com alegria mesmo quando não recebo agradecimento? Lembro-me sempre de expressar minha própria gratidão a Jeová e aos irmãos?",
-                aplicacaoPessoal: "Ao encerrar este ano, agradecer a Jeová por todas as bênçãos recebidas e expressar gratidão sincera aos familiares e irmãos que me apoiaram.",
-                aplicacaoMinisterio: "Perseverar no ministério com alegria e generosidade, mesmo diante da indiferença de muitos moradores, sabendo que Jeová recompensa nosso esforço.",
-                fraseImpacto: "Fazer o bem sem esperar nada em troca imita a Jeová e garante uma recompensa eterna!",
-                videoTitle: "Sempre agradeça a Jeová",
-                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_201911_9_VIDEO"
+                examineFonteLink: "https://wol.jw.org/pt/wol/d/r5/lp-t/2024567#h=22:0-24:479",
+                resumo: "Nem todo mundo vai agradecer o que fazemos, mas a nossa alegria não depende disso. Jeová dá coisas boas até a quem não agradece, e nós podemos imitá-lo. Ele vê cada gesto feito com alegria e promete recompensar. Ao mesmo tempo, queremos ser pessoas que sabem dizer obrigado.",
+                comentario: "A gratidão tem dois lados. De um lado, somos nós que recebemos, e aí o conselho é direto: “Mostrem-se gratos” (Colossenses 3:15). Não basta sentir, é preciso mostrar. Do outro lado, somos nós que damos, e nem sempre ouvimos um obrigado. Jesus sabia como é isso. Ele disse que a felicidade maior está “em dar”, e não em ser reconhecido (Atos 20:35).\n\nTambém vale a pena não pensar mal dos outros. Às vezes a pessoa se esqueceu, ficou com vergonha ou não sabe expressar o que sente. E a gratidão pode demorar: o pão lançado sobre as águas é achado “depois de muitos dias” (Eclesiastes 11:1). Enquanto isso, quem faz o bem já tem algo garantido. Para Jeová, ajudar o pobre é como emprestar a Ele, e Ele mesmo se encarrega de recompensar (Provérbios 19:17).",
+                curiosidade: "No mesmo versículo, Paulo diz: “Que a paz do Cristo reine no seu coração” (Colossenses 3:15). O verbo grego traduzido como “reine” está relacionado com a palavra usada para o árbitro das competições atléticas antigas, aquele que controlava as provas e entregava o prêmio. Nas nossas decisões, a paz do Cristo deve ser como um juiz que aponta a escolha que mais contribui para a união.",
+                bomExemplo: "O samaritano curado de lepra. Jesus curou dez homens, mas só um voltou. Ele glorificou a Deus em alta voz e se prostrou aos pés de Jesus para agradecer (Lucas 17:15, 16). Jesus notou a ausência dos outros nove, mas não deixou de fazer o bem por causa deles. O relato ensina a agradecer e também a ajudar sem depender do obrigado.",
+                mauExemplo: "O rei Jeoás, de Judá. Ele devia muito ao sacerdote Jeoiada, que o protegeu e orientou. Mas, depois que Jeoiada morreu, Jeoás “não se lembrou do amor leal” que tinha recebido e mandou matar Zacarias, filho daquele homem bom (2 Crônicas 24:20-22). A ingratidão fez com que ele se esquecesse de quem mais o ajudou.",
+                sobreJeova: "Jeová é generoso com todos. Ele faz o sol nascer “sobre os maus e sobre os bons” (Mateus 5:45) e “é bondoso com os ingratos” (Lucas 6:35). Ele não dá para receber aplausos, dá porque ama. E, diferente das pessoas, nunca se esquece do que fazemos: não seria justo da parte dele, e Jeová é sempre justo (Hebreus 6:10).",
+                paraMeditacao: "Quando faço algo por alguém, fico esperando elogio ou retribuição? A quem eu devo um “muito obrigado” que ainda não disse? Olhando para este ano, que presentes de Jeová eu recebi sem perceber?",
+                aplicacaoPessoal: "Aproveite o último dia do ano para escrever dez motivos de gratidão a Jeová e agradecer por eles em oração. Depois, mande uma mensagem para alguém que ajudou você neste ano, dizendo exatamente o que ele fez e como isso foi importante. E faça uma boa ação em segredo, sem contar para ninguém.",
+                aplicacaoMinisterio: "Muitas pessoas não vão agradecer a nossa visita, e algumas serão até grosseiras. Lembre que Jeová valoriza o seu esforço do mesmo jeito. Nesta época, você pode dizer: “No fim do ano, muita gente pensa no que tem para agradecer. O que o senhor incluiria na lista?” Depois, leia Tiago 1:17.",
+                fraseImpacto: "Quem dá para agradar a Jeová já foi visto por quem mais importa!",
+                videoTitle: "Imite a generosidade de Jeová",
+                videoLink: "https://www.jw.org/pt/biblioteca/videos/#pt/mediaitems/VODPgmEvtMorningWorship/pub-jwb_202001_26_VIDEO"
             }
         ];
 
@@ -967,20 +972,30 @@
 
         // Vocabulário restrito de palavras pouco comuns no cotidiano para link de significado no Google
         const UNCOMMON_WORDS_DICT = {
-            "acróstico": "poema ou texto em que as letras iniciais de cada verso formam uma palavra ou sequência alfabética",
-            "expiatório": "que serve para reparar uma culpa ou purificar pecados mediante sacrifício",
-            "idiomático": "próprio e característico da estrutura natural de um idioma específico",
-            "indolente": "preguiçoso, apático, que evita esforço ou trabalho",
-            "interdependência": "dependência mútua entre pessoas ou partes que precisam umas das outras",
-            "monopolizavam": "detinham com exclusividade o controle ou acesso a algo",
-            "negligência": "falta de cuidado, desleixo ou omissão no cumprimento de um dever",
-            "obrigação": "dever moral ou compromisso que precisa ser cumprido",
-            "parcialidade": "favoritismo injusto que trata pessoas de modo desigual",
-            "perspicácia": "capacidade de compreender profundamente as coisas com clareza e discernimento",
-            "proeminência": "posição de destaque, superioridade ou importância acima dos outros",
-            "sulamita": "jovem natural de Suném (ou Sulém), protagonista do livro bíblico de Cântico de Salomão",
-            "suborno": "dinheiro ou vantagem oferecida ilegalmente para corromper alguém",
-            "tabernáculo": "tenda sagrada portátil usada pelos israelitas como centro de adoração antes do templo"
+            "abnegado": "que se dedica a outros sem pensar em si",
+            "acróstico": "composição em que as iniciais dos versos seguem uma ordem, como a do alfabeto",
+            "anelo": "desejo intenso",
+            "benignidade": "bondade",
+            "contrição": "arrependimento profundo",
+            "desenlace": "desfecho, final",
+            "despótica": "tirana, opressora",
+            "duplicidade": "falsidade, fingimento",
+            "estéril": "que não pode ter filhos; que não produz",
+            "expiatório": "que serve para reparar uma culpa ou pecado",
+            "extorsão": "ato de obter algo à força ou por ameaça",
+            "fratricídio": "assassinato de irmão ou irmã",
+            "idiomático": "próprio de um idioma",
+            "indolente": "preguiçoso",
+            "infalivelmente": "sem falhar, com certeza",
+            "interdependência": "dependência mútua",
+            "messiânica": "relativa ao Messias",
+            "mosaica": "relativa a Moisés",
+            "odre": "recipiente feito de pele de animal, usado para guardar líquidos",
+            "perspicácia": "capacidade de entender as coisas com profundidade",
+            "pródigo": "que gasta de modo exagerado, esbanjador",
+            "proeminência": "posição de destaque",
+            "solicitude": "cuidado atencioso",
+            "sulamita": "jovem de Suném, do livro de Cântico de Salomão"
         };
 
         const RARE_WORD_KEYS_SORTED = Object.keys(UNCOMMON_WORDS_DICT).sort((a, b) => b.length - a.length);
@@ -1047,13 +1062,21 @@
         function convertAllBibleRefsInTextForSpeech(text) {
             if (!text) return "";
             const inlineRefRegex = new RegExp(
-                `\\b(${BOOK_PATTERN_STR})\\.?\\s+(\\d+[:;]\\d+(?:\\s*[-–—]\\s*\\d+[:;]\\d+|(?:\\s*[-–—]\\s*\\d+|\\s*,\\s*\\d+)*))`,
+                `(^|[^A-Za-zÀ-ÿ0-9])((?:${BOOK_PATTERN_STR})\\.?\\s+\\d+[:;]\\d+(?:\\s*[-–—]\\s*\\d+[:;]\\d+|(?:\\s*[-–—]\\s*\\d+|\\s*,\\s*\\d+)*))`,
                 "g"
             );
-            return text.replace(inlineRefRegex, (fullMatch) => {
-                return formatBiblicalReferenceForSpeech(fullMatch);
-            });
+            return text
+                .replace(inlineRefRegex, (fullMatch, before, ref) => before + formatBiblicalReferenceForSpeech(ref))
+                // Varredura final: nenhum "12:25" chega cru ao sintetizador
+                .replace(/(\d+)[:;](\d+)/g, "Capítulo $1, Versículo $2");
         }
+
+        // Citações após travessão, mesmo com várias referências (ex.: "— 1 Sam. 1:19, 20; 2:21." ou "— Mat. 6:33; Heb. 13:5.")
+        const VERSES_PATTERN_STR = `\\d+[:;]\\d+[a-z]?(?:\\s*[-–—]\\s*\\d+[:;]\\d+|(?:\\s*[-–—]\\s*\\d+|\\s*,\\s*\\d+)*)[a-z]?`;
+        const DASH_REFS_REGEX = new RegExp(
+            `\\s*[—–]\\s*(?:${BOOK_PATTERN_STR})\\.?\\s+${VERSES_PATTERN_STR}(?:\\s*;\\s*(?:(?:${BOOK_PATTERN_STR})\\.?\\s+)?${VERSES_PATTERN_STR})*\\.?`,
+            "g"
+        );
 
         // Remove parênteses e citações de referência para leitura em voz limpa e converte referências restantes
         function cleanTextForSpeech(text) {
@@ -1062,7 +1085,7 @@
             // Remove todo conteúdo entre parênteses (incluindo citações bíblicas)
             cleaned = cleaned.replace(/\s*\([^)]*\)/g, "");
             // Remove citações de referência após travessão no final de frases/parágrafos
-            cleaned = cleaned.replace(/\s*[—–-]\s*(?:[1-3]\s+)?[A-Za-zÀ-ÿ]+\.?\s*\d+[:;][\d\s,;\-–—a-zA-ZÀ-ÿ]*\.?/g, "");
+            cleaned = cleaned.replace(DASH_REFS_REGEX, "");
             // Remove eventuais códigos de revistas isolados
             cleaned = cleaned.replace(/\b[wgi]\d{2}(?:\.\d{2})?\s+\d+(?:-\d+)?\s*§§?\s*[\d,\s-]+/g, "");
             // Converte qualquer referência bíblica no meio das frases para não ser lida como horário
@@ -1193,6 +1216,16 @@
             }
         }
 
+        // Seções de prosa: separa parágrafos e cria links apenas para os textos bíblicos citados
+        function renderRichText(containerEl, text) {
+            text.split("\n\n").forEach(paragraph => {
+                const p = document.createElement("p");
+                p.className = "section-paragraph";
+                renderExamineWithBibleLinks(p, paragraph);
+                containerEl.appendChild(p);
+            });
+        }
+
         // Garante no máximo 2 ou 3 palavras-chave sem artigos ou preposições
         function sanitizeSuggestedKeywords(rawTerm) {
             if (!rawTerm) return "";
@@ -1235,6 +1268,8 @@
         }
 
         function stopAudio() {
+            speechSession++;
+            speechIndex = 0;
             if (synth) {
                 synth.cancel();
             }
@@ -1243,71 +1278,87 @@
             updateAudioUI("stopped");
         }
 
-        function buildAudioText(dayData) {
-            const spokenRef = formatBiblicalReferenceForSpeech(dayData.textoBiblicoRef);
-            const spokenBiblicalText = cleanTextForSpeech(dayData.textoBiblico);
-            const spokenExamine = cleanTextForSpeech(dayData.examine);
-            const spokenResumo = cleanTextForSpeech(dayData.resumo);
-            const spokenComentario = cleanTextForSpeech(dayData.comentario);
-            const spokenCuriosidade = cleanTextForSpeech(dayData.curiosidade);
-            const spokenBomExemplo = cleanTextForSpeech(dayData.bomExemplo);
-            const spokenMauExemplo = cleanTextForSpeech(dayData.mauExemplo);
-            const spokenSobreJeova = cleanTextForSpeech(dayData.sobreJeova);
-            const spokenParaMeditacao = cleanTextForSpeech(dayData.paraMeditacao);
-            const spokenAplicacaoPessoal = cleanTextForSpeech(dayData.aplicacaoPessoal);
-            const spokenAplicacaoMinisterio = cleanTextForSpeech(dayData.aplicacaoMinisterio);
-            const spokenFraseImpacto = cleanTextForSpeech(dayData.fraseImpacto);
-
-            return `Examinando as Escrituras Diariamente. ${dayData.displayDate}. ` +
-                   `Texto Bíblico: ${spokenRef}. ${spokenBiblicalText}. ` +
-                   `Examine: ${spokenExamine}. ` +
-                   `Resumo: ${spokenResumo}. ` +
-                   `Comentário: ${spokenComentario}. ` +
-                   `Curiosidade: ${spokenCuriosidade}. ` +
-                   `Bom exemplo: ${spokenBomExemplo}. ` +
-                   `Mau exemplo: ${spokenMauExemplo}. ` +
-                   `Sobre Jeová: ${spokenSobreJeova}. ` +
-                   `Para meditação: ${spokenParaMeditacao}. ` +
-                   `Aplicação pessoal: ${spokenAplicacaoPessoal}. ` +
-                   `Aplicação para o ministério: ${spokenAplicacaoMinisterio}. ` +
-                   `Frase de impacto: ${spokenFraseImpacto}.`;
+        // Divide o conteúdo em trechos curtos: textos longos são cortados por alguns navegadores (limite no Android)
+        function buildAudioChunks(dayData) {
+            const sections = [
+                `Examinando as Escrituras Diariamente. ${dayData.displayDate}.`,
+                `Texto Bíblico: ${formatBiblicalReferenceForSpeech(dayData.textoBiblicoRef)}.`,
+                cleanTextForSpeech(dayData.textoBiblico),
+                "Examine: " + cleanTextForSpeech(dayData.examine),
+                "Resumo: " + cleanTextForSpeech(dayData.resumo),
+                "Comentário: " + cleanTextForSpeech(dayData.comentario),
+                "Curiosidade: " + cleanTextForSpeech(dayData.curiosidade),
+                "Bom exemplo: " + cleanTextForSpeech(dayData.bomExemplo),
+                "Mau exemplo: " + cleanTextForSpeech(dayData.mauExemplo),
+                "Sobre Jeová: " + cleanTextForSpeech(dayData.sobreJeova),
+                "Para meditação: " + cleanTextForSpeech(dayData.paraMeditacao),
+                "Aplicação pessoal: " + cleanTextForSpeech(dayData.aplicacaoPessoal),
+                "Aplicação para o ministério: " + cleanTextForSpeech(dayData.aplicacaoMinisterio),
+                "Frase de impacto: " + cleanTextForSpeech(dayData.fraseImpacto)
+            ];
+            const chunks = [];
+            sections.forEach(section => {
+                const sentences = section.match(/[^.!?]+[.!?]+[”’"')]*\s*|[^.!?]+$/g) || [section];
+                sentences.forEach(sentence => {
+                    let rest = sentence.trim();
+                    while (rest.length > 180) {
+                        let cut = rest.lastIndexOf(", ", 180);
+                        if (cut < 60) cut = rest.lastIndexOf(" ", 180);
+                        if (cut < 1) break;
+                        chunks.push(rest.slice(0, cut + 1).trim());
+                        rest = rest.slice(cut + 1).trim();
+                    }
+                    if (rest) chunks.push(rest);
+                });
+            });
+            return chunks;
         }
 
-        function startSpeechPlayback() {
-            if (!currentSelectedData) return;
+        let speechChunks = [];
+        let speechIndex = 0;
+        let speechSession = 0;      // invalida eventos de leituras já canceladas
+        let currentUtterance = null;
 
-            synth.cancel();
-            const textToRead = buildAudioText(currentSelectedData);
-            const utterance = new SpeechSynthesisUtterance(textToRead);
+        function speakCurrentChunk(session) {
+            if (session !== speechSession) return;
+            if (speechIndex >= speechChunks.length) {
+                stopAudio();
+                return;
+            }
+            const utterance = new SpeechSynthesisUtterance(speechChunks[speechIndex]);
             utterance.lang = "pt-BR";
             utterance.rate = currentSpeechRate;
             utterance.pitch = 1.0;
 
-            const voices = synth.getVoices();
-            const ptBrVoice = voices.find(v => v.lang === "pt-BR" || v.lang === "pt_BR");
+            const ptBrVoice = synth.getVoices().find(v => v.lang === "pt-BR" || v.lang === "pt_BR");
             if (ptBrVoice) {
                 utterance.voice = ptBrVoice;
             }
-
-            utterance.onstart = () => {
-                isSpeaking = true;
-                isPaused = false;
-                updateAudioUI("playing");
-            };
-
             utterance.onend = () => {
-                isSpeaking = false;
-                isPaused = false;
-                updateAudioUI("stopped");
+                if (session !== speechSession) return;
+                speechIndex++;
+                speakCurrentChunk(session);
             };
-
             utterance.onerror = () => {
-                isSpeaking = false;
-                isPaused = false;
-                updateAudioUI("stopped");
+                if (session === speechSession) stopAudio();
             };
-
+            currentUtterance = utterance;
             synth.speak(utterance);
+        }
+
+        // Lê a partir do trecho atual (usado ao iniciar, continuar e trocar a velocidade)
+        function playFromCurrentChunk() {
+            const session = ++speechSession;
+            const wasBusy = synth.speaking || synth.pending;
+            isSpeaking = true;
+            isPaused = false;
+            updateAudioUI("playing");
+            if (wasBusy) {
+                synth.cancel();
+                setTimeout(() => speakCurrentChunk(session), 80);
+            } else {
+                speakCurrentChunk(session);
+            }
         }
 
         function toggleAudioPlayback() {
@@ -1317,20 +1368,19 @@
             }
 
             if (isSpeaking && !isPaused) {
-                synth.pause();
+                speechSession++;
+                synth.cancel();
                 isPaused = true;
                 updateAudioUI("paused");
                 return;
             }
 
-            if (isSpeaking && isPaused) {
-                synth.resume();
-                isPaused = false;
-                updateAudioUI("playing");
-                return;
+            if (!isPaused) {
+                if (!currentSelectedData) return;
+                speechChunks = buildAudioChunks(currentSelectedData);
+                speechIndex = 0;
             }
-
-            startSpeechPlayback();
+            playFromCurrentChunk();
         }
 
         function formatDateToISO(d) {
@@ -1419,18 +1469,15 @@
                 }
             });
 
-            // Fallback apenas caso a data atual do dispositivo esteja fora do intervalo cadastrado
-            const daysToUse = availableDays.length > 0 ? availableDays : appData.slice(0, 3).map((d, i) => {
-                const shortDate = `${d.displayDate.split(" de ")[0]}/${d.date.split("-")[1]}`;
-                const tag = i === 1 ? "HOJE" : (i === 0 ? "ONTEM" : "AMANHÃ");
-                return {
-                    label: `${tag} (${shortDate})`,
-                    dayData: d,
-                    isToday: i === 1
-                };
-            });
+            // Data do dispositivo fora do período cadastrado: mostra só as datas, sem rotular como HOJE
+            const daysToUse = availableDays.length > 0 ? availableDays : appData.map(d => ({
+                label: `${d.date.split("-")[2]}/${d.date.split("-")[1]}`,
+                dayData: d,
+                isToday: false
+            }));
 
-            let defaultDayObj = daysToUse.find(d => d.isToday) || daysToUse[0];
+            const isAfterPeriod = todayIsoDate > appData[appData.length - 1].date;
+            const defaultDayObj = daysToUse.find(d => d.isToday) || daysToUse[isAfterPeriod ? daysToUse.length - 1 : 0];
 
             daysToUse.forEach((item, index) => {
                 const option = document.createElement("option");
@@ -1457,7 +1504,7 @@
             audioSpeedSelect.addEventListener("change", (e) => {
                 currentSpeechRate = parseFloat(e.target.value) || 1.0;
                 if (isSpeaking && !isPaused) {
-                    startSpeechPlayback();
+                    playFromCurrentChunk();
                 }
             });
 
@@ -1569,7 +1616,7 @@
 
                 contentEl.appendChild(actionsContainer);
             } else {
-                appendTextWithRareWordLinks(contentEl, content);
+                renderRichText(contentEl, content);
             }
 
             card.appendChild(contentEl);
@@ -1678,6 +1725,7 @@
             linkEl.className = "video-link";
             linkEl.textContent = "Vídeo Recomendado";
             linkEl.target = "_blank";
+            linkEl.rel = "noopener noreferrer";
             vContent.appendChild(linkEl);
             
             const codeBlock = document.createElement("pre");
